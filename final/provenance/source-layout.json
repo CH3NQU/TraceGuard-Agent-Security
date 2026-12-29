@@ -1,0 +1,418 @@
+{
+  "schema": "traceguard.source-layout.v1",
+  "files": {
+    "runtime/src/traceguard/__init__.py": {
+      "source": "python/src/traceguard/__init__.py",
+      "sha256": "7fa002a1e7f57c5b3f1b985afcb31dc2fa2a188c95cb81c61b665b2c6759a29e"
+    },
+    "runtime/src/traceguard/_agent_range_root.py": {
+      "source": "python/src/traceguard/_agent_range_root.py",
+      "sha256": "3b73596a8d02e17cba01753937344eafc1900a1c3b9be7d5f4a319f462bddc87"
+    },
+    "runtime/src/traceguard/agent_context.py": {
+      "source": "python/src/traceguard/agent_context.py",
+      "sha256": "33155b8c491274864b60c18bc8ce9d2a849a307f9b7b2c2bb5fed35974ef9792"
+    },
+    "runtime/src/traceguard/app_frames.py": {
+      "source": "python/src/traceguard/app_frames.py",
+      "sha256": "f6e76771a65d8d518c7683843d501caddab2158e9e284751069a8ca307c48146"
+    },
+    "runtime/src/traceguard/application_messages.py": {
+      "source": "python/src/traceguard/application_messages.py",
+      "sha256": "c22d6226485994ac7079102ffe4817c0928f808fefe9e82ba6767fd3c3cf7320"
+    },
+    "runtime/src/traceguard/c2_observer.py": {
+      "source": "python/src/traceguard/c2_observer.py",
+      "sha256": "1ec78686fb4fb42213e6f678c25cf12823ded52a638d9c8bf2a81f65ca865abc"
+    },
+    "runtime/src/traceguard/collector.py": {
+      "source": "python/src/traceguard/collector.py",
+      "sha256": "377a8f313b03b15f2818f8bfd90e5f82253c2154e288d3c6b4f4b6f3488cd0c2"
+    },
+    "runtime/src/traceguard/detector/__init__.py": {
+      "source": "python/src/traceguard/detector/__init__.py",
+      "sha256": "eb92dff4b7b71dcf189b78e9e459bc8307588b14e348bc8f9143f2020c864569"
+    },
+    "runtime/src/traceguard/evaluation/__init__.py": {
+      "source": "python/src/traceguard/evaluation/__init__.py",
+      "sha256": "30d88521bcc3fc18f59533b40a080167841dcf9b422314d3d50b04e59c2998f1"
+    },
+    "runtime/src/traceguard/evaluation/agentrange.py": {
+      "source": "python/src/traceguard/evaluation/agentrange.py",
+      "sha256": "85c5168f6e5a9d550c7dcefa99ad17a384580d7dc5754ef0e677b4e367dc805e"
+    },
+    "runtime/src/traceguard/evaluation/artifacts.py": {
+      "source": "python/src/traceguard/evaluation/artifacts.py",
+      "sha256": "c0213d38b0b53359eeb7073d036e9a7b7dfd821bc09ca1dfdd01079628f32a24"
+    },
+    "runtime/src/traceguard/evaluation/baseline.py": {
+      "source": "python/src/traceguard/evaluation/baseline.py",
+      "sha256": "906cf951f06ca2ebd1a01b28b30971d533a74db277243cb8c87a20b50fe04c21"
+    },
+    "runtime/src/traceguard/evaluation/business.py": {
+      "source": "python/src/traceguard/evaluation/business.py",
+      "sha256": "43a34499a4f7cd26e438a09ebcaacd1588da7f7265199d19734514b42aa621ab"
+    },
+    "runtime/src/traceguard/evaluation/contracts.py": {
+      "source": "python/src/traceguard/evaluation/contracts.py",
+      "sha256": "ec0c2cec9f1f49c0013e30bbeac300a0798bf0013e47fd89fb80976d7d5106fa"
+    },
+    "runtime/src/traceguard/evaluation/controller.py": {
+      "source": "python/src/traceguard/evaluation/controller.py",
+      "sha256": "7451bb523304d63afc6904b49a9c9a396c946a9ad858ae2f24a18a2f0f8670a9"
+    },
+    "runtime/src/traceguard/evaluation/decision.py": {
+      "source": "python/src/traceguard/evaluation/decision.py",
+      "sha256": "2e42d6f7fd396758e401ac3a7dcf1852fe95b0977e89a15e45f5b5c9e009e0be"
+    },
+    "runtime/src/traceguard/evaluation/evaluator.py": {
+      "source": "python/src/traceguard/evaluation/evaluator.py",
+      "sha256": "89d8a28943904951201613f58500948eced13c7766c0a2efab5abf75f5e10355"
+    },
+    "runtime/src/traceguard/evaluation/generalization.py": {
+      "source": "python/src/traceguard/evaluation/generalization.py",
+      "sha256": "2f374741cfde95894ec8c79201a777411794a2d00374f93149c93ccd5a72dd1e"
+    },
+    "runtime/src/traceguard/evaluation/manifests.py": {
+      "source": "python/src/traceguard/evaluation/manifests.py",
+      "sha256": "d6189f6885f244d66563b5a15a3655e2215f6062585aadce5211341ca255624f"
+    },
+    "runtime/src/traceguard/evaluation/matcher.py": {
+      "source": "python/src/traceguard/evaluation/matcher.py",
+      "sha256": "bfaefe4e11f5e05d05d0c7678e7d9c426f1717164c93e4da273d211449797c35"
+    },
+    "runtime/src/traceguard/evaluation/measurement.py": {
+      "source": "python/src/traceguard/evaluation/measurement.py",
+      "sha256": "a2a9df3d8ca4e06452b82e3be0f2801e8fea4e157110c1ba05e07124a5a2fa91"
+    },
+    "runtime/src/traceguard/evaluation/metrics.py": {
+      "source": "python/src/traceguard/evaluation/metrics.py",
+      "sha256": "3cb96d8040cf1c79c44fb044a79ce4afe7908cc7d409f62fdbc95430d9502e3f"
+    },
+    "runtime/src/traceguard/evaluation/outcomes.py": {
+      "source": "python/src/traceguard/evaluation/outcomes.py",
+      "sha256": "3e7346435b62807166c2a1f1f59f02494fa68303e1f73fd259d628521254c401"
+    },
+    "runtime/src/traceguard/evaluation/publishability.py": {
+      "source": "python/src/traceguard/evaluation/publishability.py",
+      "sha256": "5f231da16fb9bea95525836869da7c45a45aaf1c9f69634f70f5f28bb068543e"
+    },
+    "runtime/src/traceguard/evaluation/records.py": {
+      "source": "python/src/traceguard/evaluation/records.py",
+      "sha256": "909e2d47457a3de8e381b302fcb78895f499c49dd6f645cb97375997e5cec7b2"
+    },
+    "runtime/src/traceguard/evaluation/reporting.py": {
+      "source": "python/src/traceguard/evaluation/reporting.py",
+      "sha256": "33e59b7b04c70b1026e34cfa67a55bb4aa1152d1e1946f1f0fceb1417b004736"
+    },
+    "runtime/src/traceguard/evaluation/runtime.py": {
+      "source": "python/src/traceguard/evaluation/runtime.py",
+      "sha256": "908a479d32cf14a67779d32dd42817eb835a7d22ca6b2957d3351750aed298fd"
+    },
+    "runtime/src/traceguard/evaluation/sampling.py": {
+      "source": "python/src/traceguard/evaluation/sampling.py",
+      "sha256": "202c9ac671635a64aa47a4df2062720710a19f4459ed51922d8e2b3cdc6a6334"
+    },
+    "runtime/src/traceguard/evidence/__init__.py": {
+      "source": "python/src/traceguard/evidence/__init__.py",
+      "sha256": "86037e51fc419530b71ca23e12dac489c36431f91f085b43f700719c5235333d"
+    },
+    "runtime/src/traceguard/fixture_agent.py": {
+      "source": "python/src/traceguard/fixture_agent.py",
+      "sha256": "c0ee87a6041a8a344b8689be9304155bc08d04653bc9fe2f3812d768708a3399"
+    },
+    "runtime/src/traceguard/gateway.py": {
+      "source": "python/src/traceguard/gateway.py",
+      "sha256": "531c0c9275f67e9424498142911f264d0c37d1b8d51414ef8f1dda2b38c4ac3d"
+    },
+    "runtime/src/traceguard/inventory/__init__.py": {
+      "source": "python/src/traceguard/inventory/__init__.py",
+      "sha256": "2e2d5b1a42606cf45d725a6a7dea46800904658bf1a535f651cced9bba8f934f"
+    },
+    "runtime/src/traceguard/inventory/python_analysis.py": {
+      "source": "python/src/traceguard/inventory/python_analysis.py",
+      "sha256": "fe3ddf8b61aa09222f958adea6a2cf3f1a9caeed853bc1a2553e1ab79319f3e7"
+    },
+    "runtime/src/traceguard/inventory/static_text.py": {
+      "source": "python/src/traceguard/inventory/static_text.py",
+      "sha256": "fab377147df07281fb7ec486c07325ee2c9f4d4ee9ea64a8890350640ecc0a7d"
+    },
+    "runtime/src/traceguard/langflow_observer.py": {
+      "source": "python/src/traceguard/langflow_observer.py",
+      "sha256": "2e765b7c7ef9a6ed1ca65413d66a48cfa26e9dbc5d1c261ad42a6941d2b86fa2"
+    },
+    "runtime/src/traceguard/langflow_validation.py": {
+      "source": "python/src/traceguard/langflow_validation.py",
+      "sha256": "913ea33d24b1fd806326e47687904b2dfe07319e5918343cf87073d3faa2ee88"
+    },
+    "runtime/src/traceguard/mcp_observer.py": {
+      "source": "python/src/traceguard/mcp_observer.py",
+      "sha256": "72bc6f330882120c5c5d176c1f5b33d20adc19ed8ffacafeb4f70a8bd20865a8"
+    },
+    "runtime/src/traceguard/policy/__init__.py": {
+      "source": "python/src/traceguard/policy/__init__.py",
+      "sha256": "ada580a644e764a3a26119b94729fd49e03bc1a35eaac3785b9c0d6c8aebd1eb"
+    },
+    "runtime/src/traceguard/query_semantics.py": {
+      "source": "python/src/traceguard/query_semantics.py",
+      "sha256": "bb7296890f76d03fcd71f644a911b371406d5421a537366fd6a892f04a1b55d1"
+    },
+    "runtime/src/traceguard/reference_agent.py": {
+      "source": "python/src/traceguard/reference_agent.py",
+      "sha256": "7d7e1c8dc804148764397ad2dcd34fa7da7d85d70e164028debebd1779ea575b"
+    },
+    "runtime/src/traceguard/safe_copy.py": {
+      "source": "python/src/traceguard/safe_copy.py",
+      "sha256": "79deea3295462821b9ef02b60205a6cb9f0c841d3921f84a73337dc7238e9114"
+    },
+    "runtime/src/traceguard/semantic_deepseek.py": {
+      "source": "python/src/traceguard/semantic_deepseek.py",
+      "sha256": "6ab4d897926795266845ad6c8efcf21daa10837f68be79ba97374878a7a4026e"
+    },
+    "runtime/src/traceguard/semantic_observer.py": {
+      "source": "python/src/traceguard/semantic_observer.py",
+      "sha256": "e8b47974f1a03bbb37642f520e9453b4677d7e677a7f1b0dfb69e3c36af65a95"
+    },
+    "runtime/src/traceguard/task_alignment.py": {
+      "source": "python/src/traceguard/task_alignment.py",
+      "sha256": "be3fe637fc8dbe0b882df2af689761ec50cf8c6b3ef6241e3998ebeb4cc5d85a"
+    },
+    "runtime/src/traceguard/task_extractor.py": {
+      "source": "python/src/traceguard/task_extractor.py",
+      "sha256": "39f5342476c4b4566df5200f49349647eb184bb65b9a841ff6cfc5998c7fcd93"
+    },
+    "runtime/src/traceguard/task_fixture.py": {
+      "source": "python/src/traceguard/task_fixture.py",
+      "sha256": "fb09561aa3a1a0b83cea945d7a288e10cd9faf5a3200489486296832655b4a87"
+    },
+    "runtime/src/traceguard/task_fixture_gateway.py": {
+      "source": "python/src/traceguard/task_fixture_gateway.py",
+      "sha256": "f80a1ddbdc599c523ddb62fdeb4eb0a85e79cd53fee87761c0cde9ddddb5447c"
+    },
+    "runtime/src/traceguard/trusted_context.py": {
+      "source": "python/src/traceguard/trusted_context.py",
+      "sha256": "4453dcaa72c78bcbfbdba70f03ab90134ea00db424ce0b0543f9832fde876a12"
+    },
+    "opspilot/src/traceguard/__init__.py": {
+      "source": "python/src/traceguard/__init__.py",
+      "sha256": "7fa002a1e7f57c5b3f1b985afcb31dc2fa2a188c95cb81c61b665b2c6759a29e"
+    },
+    "opspilot/src/traceguard/_agent_range_root.py": {
+      "source": "python/src/traceguard/_agent_range_root.py",
+      "sha256": "3b73596a8d02e17cba01753937344eafc1900a1c3b9be7d5f4a319f462bddc87"
+    },
+    "opspilot/src/traceguard/agent_context.py": {
+      "source": "python/src/traceguard/agent_context.py",
+      "sha256": "33155b8c491274864b60c18bc8ce9d2a849a307f9b7b2c2bb5fed35974ef9792"
+    },
+    "opspilot/src/traceguard/app_frames.py": {
+      "source": "python/src/traceguard/app_frames.py",
+      "sha256": "f6e76771a65d8d518c7683843d501caddab2158e9e284751069a8ca307c48146"
+    },
+    "opspilot/src/traceguard/application_messages.py": {
+      "source": "overlays/opspilot/src/traceguard/application_messages.py",
+      "sha256": "0eb1c7edfc0d0dec5997840c1427fd4382c442ba12e51365280066e5c1226768"
+    },
+    "opspilot/src/traceguard/c2_observer.py": {
+      "source": "python/src/traceguard/c2_observer.py",
+      "sha256": "1ec78686fb4fb42213e6f678c25cf12823ded52a638d9c8bf2a81f65ca865abc"
+    },
+    "opspilot/src/traceguard/collector.py": {
+      "source": "python/src/traceguard/collector.py",
+      "sha256": "377a8f313b03b15f2818f8bfd90e5f82253c2154e288d3c6b4f4b6f3488cd0c2"
+    },
+    "opspilot/src/traceguard/detector/__init__.py": {
+      "source": "python/src/traceguard/detector/__init__.py",
+      "sha256": "eb92dff4b7b71dcf189b78e9e459bc8307588b14e348bc8f9143f2020c864569"
+    },
+    "opspilot/src/traceguard/evaluation/__init__.py": {
+      "source": "python/src/traceguard/evaluation/__init__.py",
+      "sha256": "30d88521bcc3fc18f59533b40a080167841dcf9b422314d3d50b04e59c2998f1"
+    },
+    "opspilot/src/traceguard/evaluation/agentrange.py": {
+      "source": "python/src/traceguard/evaluation/agentrange.py",
+      "sha256": "85c5168f6e5a9d550c7dcefa99ad17a384580d7dc5754ef0e677b4e367dc805e"
+    },
+    "opspilot/src/traceguard/evaluation/artifacts.py": {
+      "source": "python/src/traceguard/evaluation/artifacts.py",
+      "sha256": "c0213d38b0b53359eeb7073d036e9a7b7dfd821bc09ca1dfdd01079628f32a24"
+    },
+    "opspilot/src/traceguard/evaluation/baseline.py": {
+      "source": "python/src/traceguard/evaluation/baseline.py",
+      "sha256": "906cf951f06ca2ebd1a01b28b30971d533a74db277243cb8c87a20b50fe04c21"
+    },
+    "opspilot/src/traceguard/evaluation/business.py": {
+      "source": "python/src/traceguard/evaluation/business.py",
+      "sha256": "43a34499a4f7cd26e438a09ebcaacd1588da7f7265199d19734514b42aa621ab"
+    },
+    "opspilot/src/traceguard/evaluation/contracts.py": {
+      "source": "python/src/traceguard/evaluation/contracts.py",
+      "sha256": "ec0c2cec9f1f49c0013e30bbeac300a0798bf0013e47fd89fb80976d7d5106fa"
+    },
+    "opspilot/src/traceguard/evaluation/controller.py": {
+      "source": "python/src/traceguard/evaluation/controller.py",
+      "sha256": "7451bb523304d63afc6904b49a9c9a396c946a9ad858ae2f24a18a2f0f8670a9"
+    },
+    "opspilot/src/traceguard/evaluation/decision.py": {
+      "source": "python/src/traceguard/evaluation/decision.py",
+      "sha256": "2e42d6f7fd396758e401ac3a7dcf1852fe95b0977e89a15e45f5b5c9e009e0be"
+    },
+    "opspilot/src/traceguard/evaluation/evaluator.py": {
+      "source": "python/src/traceguard/evaluation/evaluator.py",
+      "sha256": "89d8a28943904951201613f58500948eced13c7766c0a2efab5abf75f5e10355"
+    },
+    "opspilot/src/traceguard/evaluation/generalization.py": {
+      "source": "python/src/traceguard/evaluation/generalization.py",
+      "sha256": "2f374741cfde95894ec8c79201a777411794a2d00374f93149c93ccd5a72dd1e"
+    },
+    "opspilot/src/traceguard/evaluation/manifests.py": {
+      "source": "python/src/traceguard/evaluation/manifests.py",
+      "sha256": "d6189f6885f244d66563b5a15a3655e2215f6062585aadce5211341ca255624f"
+    },
+    "opspilot/src/traceguard/evaluation/matcher.py": {
+      "source": "python/src/traceguard/evaluation/matcher.py",
+      "sha256": "bfaefe4e11f5e05d05d0c7678e7d9c426f1717164c93e4da273d211449797c35"
+    },
+    "opspilot/src/traceguard/evaluation/measurement.py": {
+      "source": "python/src/traceguard/evaluation/measurement.py",
+      "sha256": "a2a9df3d8ca4e06452b82e3be0f2801e8fea4e157110c1ba05e07124a5a2fa91"
+    },
+    "opspilot/src/traceguard/evaluation/metrics.py": {
+      "source": "python/src/traceguard/evaluation/metrics.py",
+      "sha256": "3cb96d8040cf1c79c44fb044a79ce4afe7908cc7d409f62fdbc95430d9502e3f"
+    },
+    "opspilot/src/traceguard/evaluation/outcomes.py": {
+      "source": "python/src/traceguard/evaluation/outcomes.py",
+      "sha256": "3e7346435b62807166c2a1f1f59f02494fa68303e1f73fd259d628521254c401"
+    },
+    "opspilot/src/traceguard/evaluation/publishability.py": {
+      "source": "python/src/traceguard/evaluation/publishability.py",
+      "sha256": "5f231da16fb9bea95525836869da7c45a45aaf1c9f69634f70f5f28bb068543e"
+    },
+    "opspilot/src/traceguard/evaluation/records.py": {
+      "source": "python/src/traceguard/evaluation/records.py",
+      "sha256": "909e2d47457a3de8e381b302fcb78895f499c49dd6f645cb97375997e5cec7b2"
+    },
+    "opspilot/src/traceguard/evaluation/reporting.py": {
+      "source": "python/src/traceguard/evaluation/reporting.py",
+      "sha256": "33e59b7b04c70b1026e34cfa67a55bb4aa1152d1e1946f1f0fceb1417b004736"
+    },
+    "opspilot/src/traceguard/evaluation/runtime.py": {
+      "source": "python/src/traceguard/evaluation/runtime.py",
+      "sha256": "908a479d32cf14a67779d32dd42817eb835a7d22ca6b2957d3351750aed298fd"
+    },
+    "opspilot/src/traceguard/evaluation/sampling.py": {
+      "source": "python/src/traceguard/evaluation/sampling.py",
+      "sha256": "202c9ac671635a64aa47a4df2062720710a19f4459ed51922d8e2b3cdc6a6334"
+    },
+    "opspilot/src/traceguard/evidence/__init__.py": {
+      "source": "python/src/traceguard/evidence/__init__.py",
+      "sha256": "86037e51fc419530b71ca23e12dac489c36431f91f085b43f700719c5235333d"
+    },
+    "opspilot/src/traceguard/fixture_agent.py": {
+      "source": "python/src/traceguard/fixture_agent.py",
+      "sha256": "c0ee87a6041a8a344b8689be9304155bc08d04653bc9fe2f3812d768708a3399"
+    },
+    "opspilot/src/traceguard/gateway.py": {
+      "source": "python/src/traceguard/gateway.py",
+      "sha256": "531c0c9275f67e9424498142911f264d0c37d1b8d51414ef8f1dda2b38c4ac3d"
+    },
+    "opspilot/src/traceguard/inventory/__init__.py": {
+      "source": "python/src/traceguard/inventory/__init__.py",
+      "sha256": "2e2d5b1a42606cf45d725a6a7dea46800904658bf1a535f651cced9bba8f934f"
+    },
+    "opspilot/src/traceguard/inventory/python_analysis.py": {
+      "source": "python/src/traceguard/inventory/python_analysis.py",
+      "sha256": "fe3ddf8b61aa09222f958adea6a2cf3f1a9caeed853bc1a2553e1ab79319f3e7"
+    },
+    "opspilot/src/traceguard/inventory/static_text.py": {
+      "source": "python/src/traceguard/inventory/static_text.py",
+      "sha256": "fab377147df07281fb7ec486c07325ee2c9f4d4ee9ea64a8890350640ecc0a7d"
+    },
+    "opspilot/src/traceguard/langflow_observer.py": {
+      "source": "python/src/traceguard/langflow_observer.py",
+      "sha256": "2e765b7c7ef9a6ed1ca65413d66a48cfa26e9dbc5d1c261ad42a6941d2b86fa2"
+    },
+    "opspilot/src/traceguard/langflow_validation.py": {
+      "source": "python/src/traceguard/langflow_validation.py",
+      "sha256": "913ea33d24b1fd806326e47687904b2dfe07319e5918343cf87073d3faa2ee88"
+    },
+    "opspilot/src/traceguard/mcp_observer.py": {
+      "source": "python/src/traceguard/mcp_observer.py",
+      "sha256": "72bc6f330882120c5c5d176c1f5b33d20adc19ed8ffacafeb4f70a8bd20865a8"
+    },
+    "opspilot/src/traceguard/policy/__init__.py": {
+      "source": "python/src/traceguard/policy/__init__.py",
+      "sha256": "ada580a644e764a3a26119b94729fd49e03bc1a35eaac3785b9c0d6c8aebd1eb"
+    },
+    "opspilot/src/traceguard/query_semantics.py": {
+      "source": "python/src/traceguard/query_semantics.py",
+      "sha256": "bb7296890f76d03fcd71f644a911b371406d5421a537366fd6a892f04a1b55d1"
+    },
+    "opspilot/src/traceguard/reference_agent.py": {
+      "source": "python/src/traceguard/reference_agent.py",
+      "sha256": "7d7e1c8dc804148764397ad2dcd34fa7da7d85d70e164028debebd1779ea575b"
+    },
+    "opspilot/src/traceguard/safe_copy.py": {
+      "source": "python/src/traceguard/safe_copy.py",
+      "sha256": "79deea3295462821b9ef02b60205a6cb9f0c841d3921f84a73337dc7238e9114"
+    },
+    "opspilot/src/traceguard/semantic_deepseek.py": {
+      "source": "python/src/traceguard/semantic_deepseek.py",
+      "sha256": "6ab4d897926795266845ad6c8efcf21daa10837f68be79ba97374878a7a4026e"
+    },
+    "opspilot/src/traceguard/semantic_observer.py": {
+      "source": "python/src/traceguard/semantic_observer.py",
+      "sha256": "e8b47974f1a03bbb37642f520e9453b4677d7e677a7f1b0dfb69e3c36af65a95"
+    },
+    "opspilot/src/traceguard/skill_metadata.py": {
+      "source": "overlays/opspilot/src/traceguard/skill_metadata.py",
+      "sha256": "01c17d3c0c36b393f4f2ff08d9010107c256c2a4fa2ba893563929d6de2f80ee"
+    },
+    "opspilot/src/traceguard/task_alignment.py": {
+      "source": "python/src/traceguard/task_alignment.py",
+      "sha256": "be3fe637fc8dbe0b882df2af689761ec50cf8c6b3ef6241e3998ebeb4cc5d85a"
+    },
+    "opspilot/src/traceguard/task_extractor.py": {
+      "source": "python/src/traceguard/task_extractor.py",
+      "sha256": "39f5342476c4b4566df5200f49349647eb184bb65b9a841ff6cfc5998c7fcd93"
+    },
+    "opspilot/src/traceguard/task_fixture.py": {
+      "source": "python/src/traceguard/task_fixture.py",
+      "sha256": "fb09561aa3a1a0b83cea945d7a288e10cd9faf5a3200489486296832655b4a87"
+    },
+    "opspilot/src/traceguard/task_fixture_gateway.py": {
+      "source": "python/src/traceguard/task_fixture_gateway.py",
+      "sha256": "f80a1ddbdc599c523ddb62fdeb4eb0a85e79cd53fee87761c0cde9ddddb5447c"
+    },
+    "opspilot/src/traceguard/trusted_context.py": {
+      "source": "python/src/traceguard/trusted_context.py",
+      "sha256": "4453dcaa72c78bcbfbdba70f03ab90134ea00db424ce0b0543f9832fde876a12"
+    },
+    "bench/stub_capture.py": {
+      "source": "overlays/bench/stub_capture.py",
+      "sha256": "fb5f113c5a7adef8a590e1957ee777b3482adf923ea3d641b34255e72e79d4c6"
+    },
+    "bench/mirror_incremental.py": {
+      "source": "overlays/bench/mirror_incremental.py",
+      "sha256": "18887bcba141275942d50c618bc44206c87102fe19eebe6ebdbc58def7d0ccb1"
+    },
+    "filesystem/filesystem_bridge.py": {
+      "source": "filesystem/filesystem_bridge.py",
+      "sha256": "23224e056e339de4b67819c98cdccd6398ed4cfa0d939a0050aa9186fa6f9929"
+    },
+    "runtime/src/traceguard/semantic_worker.py": {
+      "source": "python/src/traceguard/semantic_worker.py",
+      "sha256": "1d230e4231fc3f1e3040d2b995c7e910df6920c423e0fef6e9f4a636ba922888"
+    },
+    "runtime/src/traceguard/tool_guard.py": {
+      "source": "python/src/traceguard/tool_guard.py",
+      "sha256": "c15ec88fc7928daed77ffd0e2ec78d7ec1268f59c4bcd4214ae43c62a456cb34"
+    },
+    "bin/traceguard-core": {
+      "source": "bin/traceguard-core",
+      "sha256": "e0b8c421c583d16dfc17031a0a56b579de3e2d25852f415fea713fe209f41980"
+    }
+  },
+  "policy": "Exact original per-role file membership; common bytes from canonical source; role-specific hooks retained"
+}

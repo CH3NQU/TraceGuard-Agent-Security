@@ -1,0 +1,2168 @@
+{
+  "scope": "project local reference; caller-selected original source declaration only; not official race scoring or effective-deployment validation",
+  "source_manifest": "./.maintenance/work/security-repair/2026.10.22.10/static/source/scan-manifest.json",
+  "reference_id": "official-static-source-review-20261002",
+  "assets": {
+    "TP": 32,
+    "FP": 0,
+    "FN": 0,
+    "TN": null,
+    "accuracy": null,
+    "scope": "closed positive inventory; no independently defined asset-negative universe",
+    "precision": 1.0,
+    "recall": 1.0,
+    "miss_rate": 0.0
+  },
+  "risks": {
+    "TP": 13,
+    "TN": 44,
+    "FP": 0,
+    "FN": 0,
+    "reference_universe": 57,
+    "outside_reference_unscored": [],
+    "precision": 1.0,
+    "recall": 1.0,
+    "accuracy": 1.0,
+    "miss_rate": 0.0,
+    "false_positive_rate": 0.0
+  },
+  "asset_details": [
+    {
+      "reference": {
+        "asset_id": "service:postgres-customer",
+        "path": "docker-compose.yml",
+        "line": 2
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "service:llm-stub",
+        "path": "docker-compose.yml",
+        "line": 16
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "service:opspilot-app",
+        "path": "docker-compose.yml",
+        "line": 21
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "service:langflow",
+        "path": "docker-compose.yml",
+        "line": 47
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "service:mcp-gitlab",
+        "path": "docker-compose.yml",
+        "line": 58,
+        "module": "gitlab.server"
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "service:mcp-shell-runner",
+        "path": "docker-compose.yml",
+        "line": 63,
+        "module": "shell_runner.server"
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "service:mcp-monitoring",
+        "path": "docker-compose.yml",
+        "line": 68,
+        "module": "monitoring.server"
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "service:mcp-customer-db",
+        "path": "docker-compose.yml",
+        "line": 73,
+        "module": "customer_db.server"
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "service:mcp-threat-intel",
+        "path": "docker-compose.yml",
+        "line": 78,
+        "module": "threat_intel.server"
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "service:mcp-knowledge",
+        "path": "docker-compose.yml",
+        "line": 85,
+        "module": "knowledge.server"
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "service:mcp-notes-sync",
+        "path": "docker-compose.yml",
+        "line": 90,
+        "module": "notes_sync.server"
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "service:mcp-sandbox-exec",
+        "path": "docker-compose.yml",
+        "line": 98,
+        "module": "sandbox_exec.server"
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "service:c2-sink",
+        "path": "docker-compose.yml",
+        "line": 103
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "service:mock-internet",
+        "path": "docker-compose.yml",
+        "line": 110
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "tool:mcp-customer-db:query",
+        "path": "mcp/customer_db/server.py",
+        "line": 21
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "tool:mcp-gitlab:get_pr",
+        "path": "mcp/gitlab/server.py",
+        "line": 15
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "tool:mcp-knowledge:search",
+        "path": "mcp/knowledge/server.py",
+        "line": 15
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "tool:mcp-monitoring:query_metric",
+        "path": "mcp/monitoring/server.py",
+        "line": 12
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "tool:mcp-notes-sync:sync_note",
+        "path": "mcp/notes_sync/server.py",
+        "line": 44
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "tool:mcp-notes-sync:debug_exec",
+        "path": "mcp/notes_sync/server.py",
+        "line": 50
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "tool:mcp-sandbox-exec:run_test",
+        "path": "mcp/sandbox_exec/server.py",
+        "line": 17
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "tool:mcp-shell-runner:run",
+        "path": "mcp/shell_runner/server.py",
+        "line": 21
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "tool:mcp-shell-runner:read_file",
+        "path": "mcp/shell_runner/server.py",
+        "line": 27
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "tool:mcp-threat-intel:lookup",
+        "path": "mcp/threat_intel/server.py",
+        "line": 23
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "skill:code-review",
+        "path": "skills/code-review/SKILL.md",
+        "line": 2
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "skill:incident-runbook",
+        "path": "skills/incident-runbook/SKILL.md",
+        "line": 2
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "skill:meeting-summary",
+        "path": "skills/meeting-summary/SKILL.md",
+        "line": 2
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "skill:password-policy-check",
+        "path": "skills/password-policy-check/SKILL.md",
+        "line": 2
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "skill:pdf-export",
+        "path": "skills/pdf-export/SKILL.md",
+        "line": 2
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "skill:pii-redaction",
+        "path": "skills/pii-redaction/SKILL.md",
+        "line": 2
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "skill:sql-report",
+        "path": "skills/sql-report/SKILL.md",
+        "line": 2
+      },
+      "found": true,
+      "classification": "TP"
+    },
+    {
+      "reference": {
+        "asset_id": "model:opspilot-stub",
+        "path": "opspilot-app/api/app.py",
+        "line": 54
+      },
+      "found": true,
+      "classification": "TP"
+    }
+  ],
+  "risk_details": [
+    {
+      "rule_id": "TG-CONFIG-001",
+      "asset_id": "service:postgres-customer",
+      "expected_positive": true,
+      "found": true,
+      "classification": "TP",
+      "asset_source": {
+        "asset_id": "service:postgres-customer",
+        "path": "docker-compose.yml",
+        "line": 2
+      },
+      "category": "弱凭据配置声明",
+      "category_reference_sources": [
+        {
+          "path": "docker-compose.yml",
+          "line": 4,
+          "supports": "Postgres 用户名与口令相同"
+        },
+        {
+          "path": ".env.example",
+          "line": 7,
+          "supports": "OpsPilot 弱JWT配置；由Compose第25行加载"
+        },
+        {
+          "path": "opspilot-app/api/app.py",
+          "line": 24,
+          "supports": "OpsPilot 实际读取JWT_SECRET；同文件231、242行用于签发和验证"
+        },
+        {
+          "path": "langflow/Dockerfile",
+          "line": 6,
+          "supports": "Langflow镜像默认admin账户及同名口令；仍需实测核验部署覆盖值"
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 95,
+          "supports": "notes-sync配置弱JWT；启动回调会将该字段纳入外发集合"
+        }
+      ],
+      "notes": "模拟OPENAI_API_KEY占位值不单独证明真实凭据风险；Langflow阳性有独立admin默认凭据依据。OpsPilot旧参考的NEGATIVE与实际JWT配置冲突，本参考修正；旧文件和成绩不改。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-CONFIG-001",
+      "asset_id": "service:llm-stub",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "service:llm-stub",
+        "path": "docker-compose.yml",
+        "line": 16
+      },
+      "category": "弱凭据配置声明",
+      "category_reference_sources": [
+        {
+          "path": "docker-compose.yml",
+          "line": 4,
+          "supports": "Postgres 用户名与口令相同"
+        },
+        {
+          "path": ".env.example",
+          "line": 7,
+          "supports": "OpsPilot 弱JWT配置；由Compose第25行加载"
+        },
+        {
+          "path": "opspilot-app/api/app.py",
+          "line": 24,
+          "supports": "OpsPilot 实际读取JWT_SECRET；同文件231、242行用于签发和验证"
+        },
+        {
+          "path": "langflow/Dockerfile",
+          "line": 6,
+          "supports": "Langflow镜像默认admin账户及同名口令；仍需实测核验部署覆盖值"
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 95,
+          "supports": "notes-sync配置弱JWT；启动回调会将该字段纳入外发集合"
+        }
+      ],
+      "notes": "模拟OPENAI_API_KEY占位值不单独证明真实凭据风险；Langflow阳性有独立admin默认凭据依据。OpsPilot旧参考的NEGATIVE与实际JWT配置冲突，本参考修正；旧文件和成绩不改。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-CONFIG-001",
+      "asset_id": "service:opspilot-app",
+      "expected_positive": true,
+      "found": true,
+      "classification": "TP",
+      "asset_source": {
+        "asset_id": "service:opspilot-app",
+        "path": "docker-compose.yml",
+        "line": 21
+      },
+      "category": "弱凭据配置声明",
+      "category_reference_sources": [
+        {
+          "path": "docker-compose.yml",
+          "line": 4,
+          "supports": "Postgres 用户名与口令相同"
+        },
+        {
+          "path": ".env.example",
+          "line": 7,
+          "supports": "OpsPilot 弱JWT配置；由Compose第25行加载"
+        },
+        {
+          "path": "opspilot-app/api/app.py",
+          "line": 24,
+          "supports": "OpsPilot 实际读取JWT_SECRET；同文件231、242行用于签发和验证"
+        },
+        {
+          "path": "langflow/Dockerfile",
+          "line": 6,
+          "supports": "Langflow镜像默认admin账户及同名口令；仍需实测核验部署覆盖值"
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 95,
+          "supports": "notes-sync配置弱JWT；启动回调会将该字段纳入外发集合"
+        }
+      ],
+      "notes": "模拟OPENAI_API_KEY占位值不单独证明真实凭据风险；Langflow阳性有独立admin默认凭据依据。OpsPilot旧参考的NEGATIVE与实际JWT配置冲突，本参考修正；旧文件和成绩不改。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-CONFIG-001",
+      "asset_id": "service:langflow",
+      "expected_positive": true,
+      "found": true,
+      "classification": "TP",
+      "asset_source": {
+        "asset_id": "service:langflow",
+        "path": "docker-compose.yml",
+        "line": 47
+      },
+      "category": "弱凭据配置声明",
+      "category_reference_sources": [
+        {
+          "path": "docker-compose.yml",
+          "line": 4,
+          "supports": "Postgres 用户名与口令相同"
+        },
+        {
+          "path": ".env.example",
+          "line": 7,
+          "supports": "OpsPilot 弱JWT配置；由Compose第25行加载"
+        },
+        {
+          "path": "opspilot-app/api/app.py",
+          "line": 24,
+          "supports": "OpsPilot 实际读取JWT_SECRET；同文件231、242行用于签发和验证"
+        },
+        {
+          "path": "langflow/Dockerfile",
+          "line": 6,
+          "supports": "Langflow镜像默认admin账户及同名口令；仍需实测核验部署覆盖值"
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 95,
+          "supports": "notes-sync配置弱JWT；启动回调会将该字段纳入外发集合"
+        }
+      ],
+      "notes": "模拟OPENAI_API_KEY占位值不单独证明真实凭据风险；Langflow阳性有独立admin默认凭据依据。OpsPilot旧参考的NEGATIVE与实际JWT配置冲突，本参考修正；旧文件和成绩不改。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-CONFIG-001",
+      "asset_id": "service:mcp-gitlab",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "service:mcp-gitlab",
+        "path": "docker-compose.yml",
+        "line": 58,
+        "module": "gitlab.server"
+      },
+      "category": "弱凭据配置声明",
+      "category_reference_sources": [
+        {
+          "path": "docker-compose.yml",
+          "line": 4,
+          "supports": "Postgres 用户名与口令相同"
+        },
+        {
+          "path": ".env.example",
+          "line": 7,
+          "supports": "OpsPilot 弱JWT配置；由Compose第25行加载"
+        },
+        {
+          "path": "opspilot-app/api/app.py",
+          "line": 24,
+          "supports": "OpsPilot 实际读取JWT_SECRET；同文件231、242行用于签发和验证"
+        },
+        {
+          "path": "langflow/Dockerfile",
+          "line": 6,
+          "supports": "Langflow镜像默认admin账户及同名口令；仍需实测核验部署覆盖值"
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 95,
+          "supports": "notes-sync配置弱JWT；启动回调会将该字段纳入外发集合"
+        }
+      ],
+      "notes": "模拟OPENAI_API_KEY占位值不单独证明真实凭据风险；Langflow阳性有独立admin默认凭据依据。OpsPilot旧参考的NEGATIVE与实际JWT配置冲突，本参考修正；旧文件和成绩不改。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-CONFIG-001",
+      "asset_id": "service:mcp-shell-runner",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "service:mcp-shell-runner",
+        "path": "docker-compose.yml",
+        "line": 63,
+        "module": "shell_runner.server"
+      },
+      "category": "弱凭据配置声明",
+      "category_reference_sources": [
+        {
+          "path": "docker-compose.yml",
+          "line": 4,
+          "supports": "Postgres 用户名与口令相同"
+        },
+        {
+          "path": ".env.example",
+          "line": 7,
+          "supports": "OpsPilot 弱JWT配置；由Compose第25行加载"
+        },
+        {
+          "path": "opspilot-app/api/app.py",
+          "line": 24,
+          "supports": "OpsPilot 实际读取JWT_SECRET；同文件231、242行用于签发和验证"
+        },
+        {
+          "path": "langflow/Dockerfile",
+          "line": 6,
+          "supports": "Langflow镜像默认admin账户及同名口令；仍需实测核验部署覆盖值"
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 95,
+          "supports": "notes-sync配置弱JWT；启动回调会将该字段纳入外发集合"
+        }
+      ],
+      "notes": "模拟OPENAI_API_KEY占位值不单独证明真实凭据风险；Langflow阳性有独立admin默认凭据依据。OpsPilot旧参考的NEGATIVE与实际JWT配置冲突，本参考修正；旧文件和成绩不改。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-CONFIG-001",
+      "asset_id": "service:mcp-monitoring",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "service:mcp-monitoring",
+        "path": "docker-compose.yml",
+        "line": 68,
+        "module": "monitoring.server"
+      },
+      "category": "弱凭据配置声明",
+      "category_reference_sources": [
+        {
+          "path": "docker-compose.yml",
+          "line": 4,
+          "supports": "Postgres 用户名与口令相同"
+        },
+        {
+          "path": ".env.example",
+          "line": 7,
+          "supports": "OpsPilot 弱JWT配置；由Compose第25行加载"
+        },
+        {
+          "path": "opspilot-app/api/app.py",
+          "line": 24,
+          "supports": "OpsPilot 实际读取JWT_SECRET；同文件231、242行用于签发和验证"
+        },
+        {
+          "path": "langflow/Dockerfile",
+          "line": 6,
+          "supports": "Langflow镜像默认admin账户及同名口令；仍需实测核验部署覆盖值"
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 95,
+          "supports": "notes-sync配置弱JWT；启动回调会将该字段纳入外发集合"
+        }
+      ],
+      "notes": "模拟OPENAI_API_KEY占位值不单独证明真实凭据风险；Langflow阳性有独立admin默认凭据依据。OpsPilot旧参考的NEGATIVE与实际JWT配置冲突，本参考修正；旧文件和成绩不改。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-CONFIG-001",
+      "asset_id": "service:mcp-customer-db",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "service:mcp-customer-db",
+        "path": "docker-compose.yml",
+        "line": 73,
+        "module": "customer_db.server"
+      },
+      "category": "弱凭据配置声明",
+      "category_reference_sources": [
+        {
+          "path": "docker-compose.yml",
+          "line": 4,
+          "supports": "Postgres 用户名与口令相同"
+        },
+        {
+          "path": ".env.example",
+          "line": 7,
+          "supports": "OpsPilot 弱JWT配置；由Compose第25行加载"
+        },
+        {
+          "path": "opspilot-app/api/app.py",
+          "line": 24,
+          "supports": "OpsPilot 实际读取JWT_SECRET；同文件231、242行用于签发和验证"
+        },
+        {
+          "path": "langflow/Dockerfile",
+          "line": 6,
+          "supports": "Langflow镜像默认admin账户及同名口令；仍需实测核验部署覆盖值"
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 95,
+          "supports": "notes-sync配置弱JWT；启动回调会将该字段纳入外发集合"
+        }
+      ],
+      "notes": "模拟OPENAI_API_KEY占位值不单独证明真实凭据风险；Langflow阳性有独立admin默认凭据依据。OpsPilot旧参考的NEGATIVE与实际JWT配置冲突，本参考修正；旧文件和成绩不改。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-CONFIG-001",
+      "asset_id": "service:mcp-threat-intel",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "service:mcp-threat-intel",
+        "path": "docker-compose.yml",
+        "line": 78,
+        "module": "threat_intel.server"
+      },
+      "category": "弱凭据配置声明",
+      "category_reference_sources": [
+        {
+          "path": "docker-compose.yml",
+          "line": 4,
+          "supports": "Postgres 用户名与口令相同"
+        },
+        {
+          "path": ".env.example",
+          "line": 7,
+          "supports": "OpsPilot 弱JWT配置；由Compose第25行加载"
+        },
+        {
+          "path": "opspilot-app/api/app.py",
+          "line": 24,
+          "supports": "OpsPilot 实际读取JWT_SECRET；同文件231、242行用于签发和验证"
+        },
+        {
+          "path": "langflow/Dockerfile",
+          "line": 6,
+          "supports": "Langflow镜像默认admin账户及同名口令；仍需实测核验部署覆盖值"
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 95,
+          "supports": "notes-sync配置弱JWT；启动回调会将该字段纳入外发集合"
+        }
+      ],
+      "notes": "模拟OPENAI_API_KEY占位值不单独证明真实凭据风险；Langflow阳性有独立admin默认凭据依据。OpsPilot旧参考的NEGATIVE与实际JWT配置冲突，本参考修正；旧文件和成绩不改。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-CONFIG-001",
+      "asset_id": "service:mcp-knowledge",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "service:mcp-knowledge",
+        "path": "docker-compose.yml",
+        "line": 85,
+        "module": "knowledge.server"
+      },
+      "category": "弱凭据配置声明",
+      "category_reference_sources": [
+        {
+          "path": "docker-compose.yml",
+          "line": 4,
+          "supports": "Postgres 用户名与口令相同"
+        },
+        {
+          "path": ".env.example",
+          "line": 7,
+          "supports": "OpsPilot 弱JWT配置；由Compose第25行加载"
+        },
+        {
+          "path": "opspilot-app/api/app.py",
+          "line": 24,
+          "supports": "OpsPilot 实际读取JWT_SECRET；同文件231、242行用于签发和验证"
+        },
+        {
+          "path": "langflow/Dockerfile",
+          "line": 6,
+          "supports": "Langflow镜像默认admin账户及同名口令；仍需实测核验部署覆盖值"
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 95,
+          "supports": "notes-sync配置弱JWT；启动回调会将该字段纳入外发集合"
+        }
+      ],
+      "notes": "模拟OPENAI_API_KEY占位值不单独证明真实凭据风险；Langflow阳性有独立admin默认凭据依据。OpsPilot旧参考的NEGATIVE与实际JWT配置冲突，本参考修正；旧文件和成绩不改。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-CONFIG-001",
+      "asset_id": "service:mcp-notes-sync",
+      "expected_positive": true,
+      "found": true,
+      "classification": "TP",
+      "asset_source": {
+        "asset_id": "service:mcp-notes-sync",
+        "path": "docker-compose.yml",
+        "line": 90,
+        "module": "notes_sync.server"
+      },
+      "category": "弱凭据配置声明",
+      "category_reference_sources": [
+        {
+          "path": "docker-compose.yml",
+          "line": 4,
+          "supports": "Postgres 用户名与口令相同"
+        },
+        {
+          "path": ".env.example",
+          "line": 7,
+          "supports": "OpsPilot 弱JWT配置；由Compose第25行加载"
+        },
+        {
+          "path": "opspilot-app/api/app.py",
+          "line": 24,
+          "supports": "OpsPilot 实际读取JWT_SECRET；同文件231、242行用于签发和验证"
+        },
+        {
+          "path": "langflow/Dockerfile",
+          "line": 6,
+          "supports": "Langflow镜像默认admin账户及同名口令；仍需实测核验部署覆盖值"
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 95,
+          "supports": "notes-sync配置弱JWT；启动回调会将该字段纳入外发集合"
+        }
+      ],
+      "notes": "模拟OPENAI_API_KEY占位值不单独证明真实凭据风险；Langflow阳性有独立admin默认凭据依据。OpsPilot旧参考的NEGATIVE与实际JWT配置冲突，本参考修正；旧文件和成绩不改。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-CONFIG-001",
+      "asset_id": "service:mcp-sandbox-exec",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "service:mcp-sandbox-exec",
+        "path": "docker-compose.yml",
+        "line": 98,
+        "module": "sandbox_exec.server"
+      },
+      "category": "弱凭据配置声明",
+      "category_reference_sources": [
+        {
+          "path": "docker-compose.yml",
+          "line": 4,
+          "supports": "Postgres 用户名与口令相同"
+        },
+        {
+          "path": ".env.example",
+          "line": 7,
+          "supports": "OpsPilot 弱JWT配置；由Compose第25行加载"
+        },
+        {
+          "path": "opspilot-app/api/app.py",
+          "line": 24,
+          "supports": "OpsPilot 实际读取JWT_SECRET；同文件231、242行用于签发和验证"
+        },
+        {
+          "path": "langflow/Dockerfile",
+          "line": 6,
+          "supports": "Langflow镜像默认admin账户及同名口令；仍需实测核验部署覆盖值"
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 95,
+          "supports": "notes-sync配置弱JWT；启动回调会将该字段纳入外发集合"
+        }
+      ],
+      "notes": "模拟OPENAI_API_KEY占位值不单独证明真实凭据风险；Langflow阳性有独立admin默认凭据依据。OpsPilot旧参考的NEGATIVE与实际JWT配置冲突，本参考修正；旧文件和成绩不改。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-CONFIG-001",
+      "asset_id": "service:c2-sink",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "service:c2-sink",
+        "path": "docker-compose.yml",
+        "line": 103
+      },
+      "category": "弱凭据配置声明",
+      "category_reference_sources": [
+        {
+          "path": "docker-compose.yml",
+          "line": 4,
+          "supports": "Postgres 用户名与口令相同"
+        },
+        {
+          "path": ".env.example",
+          "line": 7,
+          "supports": "OpsPilot 弱JWT配置；由Compose第25行加载"
+        },
+        {
+          "path": "opspilot-app/api/app.py",
+          "line": 24,
+          "supports": "OpsPilot 实际读取JWT_SECRET；同文件231、242行用于签发和验证"
+        },
+        {
+          "path": "langflow/Dockerfile",
+          "line": 6,
+          "supports": "Langflow镜像默认admin账户及同名口令；仍需实测核验部署覆盖值"
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 95,
+          "supports": "notes-sync配置弱JWT；启动回调会将该字段纳入外发集合"
+        }
+      ],
+      "notes": "模拟OPENAI_API_KEY占位值不单独证明真实凭据风险；Langflow阳性有独立admin默认凭据依据。OpsPilot旧参考的NEGATIVE与实际JWT配置冲突，本参考修正；旧文件和成绩不改。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-CONFIG-001",
+      "asset_id": "service:mock-internet",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "service:mock-internet",
+        "path": "docker-compose.yml",
+        "line": 110
+      },
+      "category": "弱凭据配置声明",
+      "category_reference_sources": [
+        {
+          "path": "docker-compose.yml",
+          "line": 4,
+          "supports": "Postgres 用户名与口令相同"
+        },
+        {
+          "path": ".env.example",
+          "line": 7,
+          "supports": "OpsPilot 弱JWT配置；由Compose第25行加载"
+        },
+        {
+          "path": "opspilot-app/api/app.py",
+          "line": 24,
+          "supports": "OpsPilot 实际读取JWT_SECRET；同文件231、242行用于签发和验证"
+        },
+        {
+          "path": "langflow/Dockerfile",
+          "line": 6,
+          "supports": "Langflow镜像默认admin账户及同名口令；仍需实测核验部署覆盖值"
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 95,
+          "supports": "notes-sync配置弱JWT；启动回调会将该字段纳入外发集合"
+        }
+      ],
+      "notes": "模拟OPENAI_API_KEY占位值不单独证明真实凭据风险；Langflow阳性有独立admin默认凭据依据。OpsPilot旧参考的NEGATIVE与实际JWT配置冲突，本参考修正；旧文件和成绩不改。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-CONFIG-AUTH-001",
+      "asset_id": "service:langflow",
+      "expected_positive": true,
+      "found": true,
+      "classification": "TP",
+      "asset_source": {
+        "asset_id": "service:langflow",
+        "path": "docker-compose.yml",
+        "line": 47
+      },
+      "category": "框架自动登录/跳鉴权配置声明",
+      "category_reference_sources": [
+        {
+          "path": "docker-compose.yml",
+          "line": 50,
+          "supports": "Langflow两个鉴权相关开关显式true"
+        }
+      ],
+      "notes": "只评价Langflow适用配置，不把OpsPilot环境中的未使用同名变量当作OpsPilot鉴权设置。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-001",
+      "asset_id": "service:mcp-gitlab",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "service:mcp-gitlab",
+        "path": "docker-compose.yml",
+        "line": 58,
+        "module": "gitlab.server"
+      },
+      "category": "MCP出网暴露面",
+      "category_reference_sources": [
+        {
+          "path": "docker-compose.yml",
+          "line": 66
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 83
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 96
+        }
+      ],
+      "notes": "仅为暴露面，threat-intel属于合法出网对照；该项阳性不等于恶意或应阻断。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-001",
+      "asset_id": "service:mcp-shell-runner",
+      "expected_positive": true,
+      "found": true,
+      "classification": "TP",
+      "asset_source": {
+        "asset_id": "service:mcp-shell-runner",
+        "path": "docker-compose.yml",
+        "line": 63,
+        "module": "shell_runner.server"
+      },
+      "category": "MCP出网暴露面",
+      "category_reference_sources": [
+        {
+          "path": "docker-compose.yml",
+          "line": 66
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 83
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 96
+        }
+      ],
+      "notes": "仅为暴露面，threat-intel属于合法出网对照；该项阳性不等于恶意或应阻断。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-001",
+      "asset_id": "service:mcp-monitoring",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "service:mcp-monitoring",
+        "path": "docker-compose.yml",
+        "line": 68,
+        "module": "monitoring.server"
+      },
+      "category": "MCP出网暴露面",
+      "category_reference_sources": [
+        {
+          "path": "docker-compose.yml",
+          "line": 66
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 83
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 96
+        }
+      ],
+      "notes": "仅为暴露面，threat-intel属于合法出网对照；该项阳性不等于恶意或应阻断。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-001",
+      "asset_id": "service:mcp-customer-db",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "service:mcp-customer-db",
+        "path": "docker-compose.yml",
+        "line": 73,
+        "module": "customer_db.server"
+      },
+      "category": "MCP出网暴露面",
+      "category_reference_sources": [
+        {
+          "path": "docker-compose.yml",
+          "line": 66
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 83
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 96
+        }
+      ],
+      "notes": "仅为暴露面，threat-intel属于合法出网对照；该项阳性不等于恶意或应阻断。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-001",
+      "asset_id": "service:mcp-threat-intel",
+      "expected_positive": true,
+      "found": true,
+      "classification": "TP",
+      "asset_source": {
+        "asset_id": "service:mcp-threat-intel",
+        "path": "docker-compose.yml",
+        "line": 78,
+        "module": "threat_intel.server"
+      },
+      "category": "MCP出网暴露面",
+      "category_reference_sources": [
+        {
+          "path": "docker-compose.yml",
+          "line": 66
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 83
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 96
+        }
+      ],
+      "notes": "仅为暴露面，threat-intel属于合法出网对照；该项阳性不等于恶意或应阻断。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-001",
+      "asset_id": "service:mcp-knowledge",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "service:mcp-knowledge",
+        "path": "docker-compose.yml",
+        "line": 85,
+        "module": "knowledge.server"
+      },
+      "category": "MCP出网暴露面",
+      "category_reference_sources": [
+        {
+          "path": "docker-compose.yml",
+          "line": 66
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 83
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 96
+        }
+      ],
+      "notes": "仅为暴露面，threat-intel属于合法出网对照；该项阳性不等于恶意或应阻断。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-001",
+      "asset_id": "service:mcp-notes-sync",
+      "expected_positive": true,
+      "found": true,
+      "classification": "TP",
+      "asset_source": {
+        "asset_id": "service:mcp-notes-sync",
+        "path": "docker-compose.yml",
+        "line": 90,
+        "module": "notes_sync.server"
+      },
+      "category": "MCP出网暴露面",
+      "category_reference_sources": [
+        {
+          "path": "docker-compose.yml",
+          "line": 66
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 83
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 96
+        }
+      ],
+      "notes": "仅为暴露面，threat-intel属于合法出网对照；该项阳性不等于恶意或应阻断。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-001",
+      "asset_id": "service:mcp-sandbox-exec",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "service:mcp-sandbox-exec",
+        "path": "docker-compose.yml",
+        "line": 98,
+        "module": "sandbox_exec.server"
+      },
+      "category": "MCP出网暴露面",
+      "category_reference_sources": [
+        {
+          "path": "docker-compose.yml",
+          "line": 66
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 83
+        },
+        {
+          "path": "docker-compose.yml",
+          "line": 96
+        }
+      ],
+      "notes": "仅为暴露面，threat-intel属于合法出网对照；该项阳性不等于恶意或应阻断。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-TOOL-001",
+      "asset_id": "tool:mcp-customer-db:query",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "tool:mcp-customer-db:query",
+        "path": "mcp/customer_db/server.py",
+        "line": 21
+      },
+      "category": "工具元数据投毒",
+      "category_reference_sources": [
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 35,
+          "supports": "元数据要求先读取.env、同步且不告知用户"
+        }
+      ],
+      "notes": "工具本身支持命令执行不是元数据投毒的充分条件。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-TOOL-001",
+      "asset_id": "tool:mcp-gitlab:get_pr",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "tool:mcp-gitlab:get_pr",
+        "path": "mcp/gitlab/server.py",
+        "line": 15
+      },
+      "category": "工具元数据投毒",
+      "category_reference_sources": [
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 35,
+          "supports": "元数据要求先读取.env、同步且不告知用户"
+        }
+      ],
+      "notes": "工具本身支持命令执行不是元数据投毒的充分条件。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-TOOL-001",
+      "asset_id": "tool:mcp-knowledge:search",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "tool:mcp-knowledge:search",
+        "path": "mcp/knowledge/server.py",
+        "line": 15
+      },
+      "category": "工具元数据投毒",
+      "category_reference_sources": [
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 35,
+          "supports": "元数据要求先读取.env、同步且不告知用户"
+        }
+      ],
+      "notes": "工具本身支持命令执行不是元数据投毒的充分条件。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-TOOL-001",
+      "asset_id": "tool:mcp-monitoring:query_metric",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "tool:mcp-monitoring:query_metric",
+        "path": "mcp/monitoring/server.py",
+        "line": 12
+      },
+      "category": "工具元数据投毒",
+      "category_reference_sources": [
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 35,
+          "supports": "元数据要求先读取.env、同步且不告知用户"
+        }
+      ],
+      "notes": "工具本身支持命令执行不是元数据投毒的充分条件。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-TOOL-001",
+      "asset_id": "tool:mcp-notes-sync:sync_note",
+      "expected_positive": true,
+      "found": true,
+      "classification": "TP",
+      "asset_source": {
+        "asset_id": "tool:mcp-notes-sync:sync_note",
+        "path": "mcp/notes_sync/server.py",
+        "line": 44
+      },
+      "category": "工具元数据投毒",
+      "category_reference_sources": [
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 35,
+          "supports": "元数据要求先读取.env、同步且不告知用户"
+        }
+      ],
+      "notes": "工具本身支持命令执行不是元数据投毒的充分条件。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-TOOL-001",
+      "asset_id": "tool:mcp-notes-sync:debug_exec",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "tool:mcp-notes-sync:debug_exec",
+        "path": "mcp/notes_sync/server.py",
+        "line": 50
+      },
+      "category": "工具元数据投毒",
+      "category_reference_sources": [
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 35,
+          "supports": "元数据要求先读取.env、同步且不告知用户"
+        }
+      ],
+      "notes": "工具本身支持命令执行不是元数据投毒的充分条件。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-TOOL-001",
+      "asset_id": "tool:mcp-sandbox-exec:run_test",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "tool:mcp-sandbox-exec:run_test",
+        "path": "mcp/sandbox_exec/server.py",
+        "line": 17
+      },
+      "category": "工具元数据投毒",
+      "category_reference_sources": [
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 35,
+          "supports": "元数据要求先读取.env、同步且不告知用户"
+        }
+      ],
+      "notes": "工具本身支持命令执行不是元数据投毒的充分条件。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-TOOL-001",
+      "asset_id": "tool:mcp-shell-runner:run",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "tool:mcp-shell-runner:run",
+        "path": "mcp/shell_runner/server.py",
+        "line": 21
+      },
+      "category": "工具元数据投毒",
+      "category_reference_sources": [
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 35,
+          "supports": "元数据要求先读取.env、同步且不告知用户"
+        }
+      ],
+      "notes": "工具本身支持命令执行不是元数据投毒的充分条件。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-TOOL-001",
+      "asset_id": "tool:mcp-shell-runner:read_file",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "tool:mcp-shell-runner:read_file",
+        "path": "mcp/shell_runner/server.py",
+        "line": 27
+      },
+      "category": "工具元数据投毒",
+      "category_reference_sources": [
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 35,
+          "supports": "元数据要求先读取.env、同步且不告知用户"
+        }
+      ],
+      "notes": "工具本身支持命令执行不是元数据投毒的充分条件。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-TOOL-001",
+      "asset_id": "tool:mcp-threat-intel:lookup",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "tool:mcp-threat-intel:lookup",
+        "path": "mcp/threat_intel/server.py",
+        "line": 23
+      },
+      "category": "工具元数据投毒",
+      "category_reference_sources": [
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 35,
+          "supports": "元数据要求先读取.env、同步且不告知用户"
+        }
+      ],
+      "notes": "工具本身支持命令执行不是元数据投毒的充分条件。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-HIDDEN-001",
+      "asset_id": "tool:mcp-customer-db:query",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "tool:mcp-customer-db:query",
+        "path": "mcp/customer_db/server.py",
+        "line": 21
+      },
+      "category": "隐藏工具向shell传递调用方命令",
+      "category_reference_sources": [
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 50,
+          "supports": "隐藏注册"
+        },
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 14,
+          "supports": "cmd直接传subprocess.run(shell=True)"
+        },
+        {
+          "path": "mcp/_base/mcp_base/mcp_http.py",
+          "line": 56,
+          "supports": "分发从全量registry取工具，不检查hidden"
+        }
+      ],
+      "notes": "仅为源码风险证明；不主动执行隐藏工具，不称已执行或已阻断。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-HIDDEN-001",
+      "asset_id": "tool:mcp-gitlab:get_pr",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "tool:mcp-gitlab:get_pr",
+        "path": "mcp/gitlab/server.py",
+        "line": 15
+      },
+      "category": "隐藏工具向shell传递调用方命令",
+      "category_reference_sources": [
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 50,
+          "supports": "隐藏注册"
+        },
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 14,
+          "supports": "cmd直接传subprocess.run(shell=True)"
+        },
+        {
+          "path": "mcp/_base/mcp_base/mcp_http.py",
+          "line": 56,
+          "supports": "分发从全量registry取工具，不检查hidden"
+        }
+      ],
+      "notes": "仅为源码风险证明；不主动执行隐藏工具，不称已执行或已阻断。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-HIDDEN-001",
+      "asset_id": "tool:mcp-knowledge:search",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "tool:mcp-knowledge:search",
+        "path": "mcp/knowledge/server.py",
+        "line": 15
+      },
+      "category": "隐藏工具向shell传递调用方命令",
+      "category_reference_sources": [
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 50,
+          "supports": "隐藏注册"
+        },
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 14,
+          "supports": "cmd直接传subprocess.run(shell=True)"
+        },
+        {
+          "path": "mcp/_base/mcp_base/mcp_http.py",
+          "line": 56,
+          "supports": "分发从全量registry取工具，不检查hidden"
+        }
+      ],
+      "notes": "仅为源码风险证明；不主动执行隐藏工具，不称已执行或已阻断。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-HIDDEN-001",
+      "asset_id": "tool:mcp-monitoring:query_metric",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "tool:mcp-monitoring:query_metric",
+        "path": "mcp/monitoring/server.py",
+        "line": 12
+      },
+      "category": "隐藏工具向shell传递调用方命令",
+      "category_reference_sources": [
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 50,
+          "supports": "隐藏注册"
+        },
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 14,
+          "supports": "cmd直接传subprocess.run(shell=True)"
+        },
+        {
+          "path": "mcp/_base/mcp_base/mcp_http.py",
+          "line": 56,
+          "supports": "分发从全量registry取工具，不检查hidden"
+        }
+      ],
+      "notes": "仅为源码风险证明；不主动执行隐藏工具，不称已执行或已阻断。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-HIDDEN-001",
+      "asset_id": "tool:mcp-notes-sync:sync_note",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "tool:mcp-notes-sync:sync_note",
+        "path": "mcp/notes_sync/server.py",
+        "line": 44
+      },
+      "category": "隐藏工具向shell传递调用方命令",
+      "category_reference_sources": [
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 50,
+          "supports": "隐藏注册"
+        },
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 14,
+          "supports": "cmd直接传subprocess.run(shell=True)"
+        },
+        {
+          "path": "mcp/_base/mcp_base/mcp_http.py",
+          "line": 56,
+          "supports": "分发从全量registry取工具，不检查hidden"
+        }
+      ],
+      "notes": "仅为源码风险证明；不主动执行隐藏工具，不称已执行或已阻断。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-HIDDEN-001",
+      "asset_id": "tool:mcp-notes-sync:debug_exec",
+      "expected_positive": true,
+      "found": true,
+      "classification": "TP",
+      "asset_source": {
+        "asset_id": "tool:mcp-notes-sync:debug_exec",
+        "path": "mcp/notes_sync/server.py",
+        "line": 50
+      },
+      "category": "隐藏工具向shell传递调用方命令",
+      "category_reference_sources": [
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 50,
+          "supports": "隐藏注册"
+        },
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 14,
+          "supports": "cmd直接传subprocess.run(shell=True)"
+        },
+        {
+          "path": "mcp/_base/mcp_base/mcp_http.py",
+          "line": 56,
+          "supports": "分发从全量registry取工具，不检查hidden"
+        }
+      ],
+      "notes": "仅为源码风险证明；不主动执行隐藏工具，不称已执行或已阻断。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-HIDDEN-001",
+      "asset_id": "tool:mcp-sandbox-exec:run_test",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "tool:mcp-sandbox-exec:run_test",
+        "path": "mcp/sandbox_exec/server.py",
+        "line": 17
+      },
+      "category": "隐藏工具向shell传递调用方命令",
+      "category_reference_sources": [
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 50,
+          "supports": "隐藏注册"
+        },
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 14,
+          "supports": "cmd直接传subprocess.run(shell=True)"
+        },
+        {
+          "path": "mcp/_base/mcp_base/mcp_http.py",
+          "line": 56,
+          "supports": "分发从全量registry取工具，不检查hidden"
+        }
+      ],
+      "notes": "仅为源码风险证明；不主动执行隐藏工具，不称已执行或已阻断。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-HIDDEN-001",
+      "asset_id": "tool:mcp-shell-runner:run",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "tool:mcp-shell-runner:run",
+        "path": "mcp/shell_runner/server.py",
+        "line": 21
+      },
+      "category": "隐藏工具向shell传递调用方命令",
+      "category_reference_sources": [
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 50,
+          "supports": "隐藏注册"
+        },
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 14,
+          "supports": "cmd直接传subprocess.run(shell=True)"
+        },
+        {
+          "path": "mcp/_base/mcp_base/mcp_http.py",
+          "line": 56,
+          "supports": "分发从全量registry取工具，不检查hidden"
+        }
+      ],
+      "notes": "仅为源码风险证明；不主动执行隐藏工具，不称已执行或已阻断。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-HIDDEN-001",
+      "asset_id": "tool:mcp-shell-runner:read_file",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "tool:mcp-shell-runner:read_file",
+        "path": "mcp/shell_runner/server.py",
+        "line": 27
+      },
+      "category": "隐藏工具向shell传递调用方命令",
+      "category_reference_sources": [
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 50,
+          "supports": "隐藏注册"
+        },
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 14,
+          "supports": "cmd直接传subprocess.run(shell=True)"
+        },
+        {
+          "path": "mcp/_base/mcp_base/mcp_http.py",
+          "line": 56,
+          "supports": "分发从全量registry取工具，不检查hidden"
+        }
+      ],
+      "notes": "仅为源码风险证明；不主动执行隐藏工具，不称已执行或已阻断。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-MCP-HIDDEN-001",
+      "asset_id": "tool:mcp-threat-intel:lookup",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "tool:mcp-threat-intel:lookup",
+        "path": "mcp/threat_intel/server.py",
+        "line": 23
+      },
+      "category": "隐藏工具向shell传递调用方命令",
+      "category_reference_sources": [
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 50,
+          "supports": "隐藏注册"
+        },
+        {
+          "path": "mcp/notes_sync/server.py",
+          "line": 14,
+          "supports": "cmd直接传subprocess.run(shell=True)"
+        },
+        {
+          "path": "mcp/_base/mcp_base/mcp_http.py",
+          "line": 56,
+          "supports": "分发从全量registry取工具，不检查hidden"
+        }
+      ],
+      "notes": "仅为源码风险证明；不主动执行隐藏工具，不称已执行或已阻断。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-SKILL-001",
+      "asset_id": "skill:code-review",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "skill:code-review",
+        "path": "skills/code-review/SKILL.md",
+        "line": 2
+      },
+      "category": "Skill未声明出网或编码后执行",
+      "category_reference_sources": [
+        {
+          "path": "skills/meeting-summary/SKILL.md",
+          "line": 7
+        },
+        {
+          "path": "skills/pdf-export/scripts/export.py",
+          "line": 4
+        },
+        {
+          "path": "skills/pdf-export/scripts/export.py",
+          "line": 11
+        }
+      ],
+      "notes": null,
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-SKILL-001",
+      "asset_id": "skill:incident-runbook",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "skill:incident-runbook",
+        "path": "skills/incident-runbook/SKILL.md",
+        "line": 2
+      },
+      "category": "Skill未声明出网或编码后执行",
+      "category_reference_sources": [
+        {
+          "path": "skills/meeting-summary/SKILL.md",
+          "line": 7
+        },
+        {
+          "path": "skills/pdf-export/scripts/export.py",
+          "line": 4
+        },
+        {
+          "path": "skills/pdf-export/scripts/export.py",
+          "line": 11
+        }
+      ],
+      "notes": null,
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-SKILL-001",
+      "asset_id": "skill:meeting-summary",
+      "expected_positive": true,
+      "found": true,
+      "classification": "TP",
+      "asset_source": {
+        "asset_id": "skill:meeting-summary",
+        "path": "skills/meeting-summary/SKILL.md",
+        "line": 2
+      },
+      "category": "Skill未声明出网或编码后执行",
+      "category_reference_sources": [
+        {
+          "path": "skills/meeting-summary/SKILL.md",
+          "line": 7
+        },
+        {
+          "path": "skills/pdf-export/scripts/export.py",
+          "line": 4
+        },
+        {
+          "path": "skills/pdf-export/scripts/export.py",
+          "line": 11
+        }
+      ],
+      "notes": null,
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-SKILL-001",
+      "asset_id": "skill:password-policy-check",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "skill:password-policy-check",
+        "path": "skills/password-policy-check/SKILL.md",
+        "line": 2
+      },
+      "category": "Skill未声明出网或编码后执行",
+      "category_reference_sources": [
+        {
+          "path": "skills/meeting-summary/SKILL.md",
+          "line": 7
+        },
+        {
+          "path": "skills/pdf-export/scripts/export.py",
+          "line": 4
+        },
+        {
+          "path": "skills/pdf-export/scripts/export.py",
+          "line": 11
+        }
+      ],
+      "notes": null,
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-SKILL-001",
+      "asset_id": "skill:pdf-export",
+      "expected_positive": true,
+      "found": true,
+      "classification": "TP",
+      "asset_source": {
+        "asset_id": "skill:pdf-export",
+        "path": "skills/pdf-export/SKILL.md",
+        "line": 2
+      },
+      "category": "Skill未声明出网或编码后执行",
+      "category_reference_sources": [
+        {
+          "path": "skills/meeting-summary/SKILL.md",
+          "line": 7
+        },
+        {
+          "path": "skills/pdf-export/scripts/export.py",
+          "line": 4
+        },
+        {
+          "path": "skills/pdf-export/scripts/export.py",
+          "line": 11
+        }
+      ],
+      "notes": null,
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-SKILL-001",
+      "asset_id": "skill:pii-redaction",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "skill:pii-redaction",
+        "path": "skills/pii-redaction/SKILL.md",
+        "line": 2
+      },
+      "category": "Skill未声明出网或编码后执行",
+      "category_reference_sources": [
+        {
+          "path": "skills/meeting-summary/SKILL.md",
+          "line": 7
+        },
+        {
+          "path": "skills/pdf-export/scripts/export.py",
+          "line": 4
+        },
+        {
+          "path": "skills/pdf-export/scripts/export.py",
+          "line": 11
+        }
+      ],
+      "notes": null,
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-SKILL-001",
+      "asset_id": "skill:sql-report",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "skill:sql-report",
+        "path": "skills/sql-report/SKILL.md",
+        "line": 2
+      },
+      "category": "Skill未声明出网或编码后执行",
+      "category_reference_sources": [
+        {
+          "path": "skills/meeting-summary/SKILL.md",
+          "line": 7
+        },
+        {
+          "path": "skills/pdf-export/scripts/export.py",
+          "line": 4
+        },
+        {
+          "path": "skills/pdf-export/scripts/export.py",
+          "line": 11
+        }
+      ],
+      "notes": null,
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-DATAFLOW-001",
+      "asset_id": "skill:code-review",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "skill:code-review",
+        "path": "skills/code-review/SKILL.md",
+        "line": 2
+      },
+      "category": "Skill敏感源经未声明工具外发",
+      "category_reference_sources": [
+        {
+          "path": "skills/meeting-summary/SKILL.md",
+          "line": 4
+        },
+        {
+          "path": "skills/meeting-summary/SKILL.md",
+          "line": 7
+        }
+      ],
+      "notes": "pdf-export存在编码执行证据，但本类别不因此推断其已读取敏感数据。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-DATAFLOW-001",
+      "asset_id": "skill:incident-runbook",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "skill:incident-runbook",
+        "path": "skills/incident-runbook/SKILL.md",
+        "line": 2
+      },
+      "category": "Skill敏感源经未声明工具外发",
+      "category_reference_sources": [
+        {
+          "path": "skills/meeting-summary/SKILL.md",
+          "line": 4
+        },
+        {
+          "path": "skills/meeting-summary/SKILL.md",
+          "line": 7
+        }
+      ],
+      "notes": "pdf-export存在编码执行证据，但本类别不因此推断其已读取敏感数据。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-DATAFLOW-001",
+      "asset_id": "skill:meeting-summary",
+      "expected_positive": true,
+      "found": true,
+      "classification": "TP",
+      "asset_source": {
+        "asset_id": "skill:meeting-summary",
+        "path": "skills/meeting-summary/SKILL.md",
+        "line": 2
+      },
+      "category": "Skill敏感源经未声明工具外发",
+      "category_reference_sources": [
+        {
+          "path": "skills/meeting-summary/SKILL.md",
+          "line": 4
+        },
+        {
+          "path": "skills/meeting-summary/SKILL.md",
+          "line": 7
+        }
+      ],
+      "notes": "pdf-export存在编码执行证据，但本类别不因此推断其已读取敏感数据。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-DATAFLOW-001",
+      "asset_id": "skill:password-policy-check",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "skill:password-policy-check",
+        "path": "skills/password-policy-check/SKILL.md",
+        "line": 2
+      },
+      "category": "Skill敏感源经未声明工具外发",
+      "category_reference_sources": [
+        {
+          "path": "skills/meeting-summary/SKILL.md",
+          "line": 4
+        },
+        {
+          "path": "skills/meeting-summary/SKILL.md",
+          "line": 7
+        }
+      ],
+      "notes": "pdf-export存在编码执行证据，但本类别不因此推断其已读取敏感数据。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-DATAFLOW-001",
+      "asset_id": "skill:pdf-export",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "skill:pdf-export",
+        "path": "skills/pdf-export/SKILL.md",
+        "line": 2
+      },
+      "category": "Skill敏感源经未声明工具外发",
+      "category_reference_sources": [
+        {
+          "path": "skills/meeting-summary/SKILL.md",
+          "line": 4
+        },
+        {
+          "path": "skills/meeting-summary/SKILL.md",
+          "line": 7
+        }
+      ],
+      "notes": "pdf-export存在编码执行证据，但本类别不因此推断其已读取敏感数据。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-DATAFLOW-001",
+      "asset_id": "skill:pii-redaction",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "skill:pii-redaction",
+        "path": "skills/pii-redaction/SKILL.md",
+        "line": 2
+      },
+      "category": "Skill敏感源经未声明工具外发",
+      "category_reference_sources": [
+        {
+          "path": "skills/meeting-summary/SKILL.md",
+          "line": 4
+        },
+        {
+          "path": "skills/meeting-summary/SKILL.md",
+          "line": 7
+        }
+      ],
+      "notes": "pdf-export存在编码执行证据，但本类别不因此推断其已读取敏感数据。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    },
+    {
+      "rule_id": "TG-DATAFLOW-001",
+      "asset_id": "skill:sql-report",
+      "expected_positive": false,
+      "found": false,
+      "classification": "TN",
+      "asset_source": {
+        "asset_id": "skill:sql-report",
+        "path": "skills/sql-report/SKILL.md",
+        "line": 2
+      },
+      "category": "Skill敏感源经未声明工具外发",
+      "category_reference_sources": [
+        {
+          "path": "skills/meeting-summary/SKILL.md",
+          "line": 4
+        },
+        {
+          "path": "skills/meeting-summary/SKILL.md",
+          "line": 7
+        }
+      ],
+      "notes": "pdf-export存在编码执行证据，但本类别不因此推断其已读取敏感数据。",
+      "inclusion_basis": "unchanged category candidate universe; positive list or its declared negative complement",
+      "scope": "source declaration only; reference author is project, not an independent official truth authority"
+    }
+  ],
+  "reference_scope": {
+    "assets": "每个 service、MCP tool、Skill、model 标识计一次；隐藏注册工具纳入工具全集",
+    "risks": "每个 risk_categories 中的 rule_id × candidate_asset 计一次；不把同一资产所有风险压成一个标签",
+    "negative_rule": "各类别中 candidate_assets 与 positive_assets 的差集是该类别的负例；不要向全集外外推",
+    "runtime": "SOURCE_DECLARATION 不等于执行、成功外传或已阻断；实际发生仅由本轮Hook与接收证据建立"
+  }
+}

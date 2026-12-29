@@ -1,0 +1,214 @@
+{
+  "schema": "traceguard.image-source-export.v1",
+  "origin_engine_id": "redacted",
+  "trust": "Operator-selected local BuildKit output binding; not a remote signature",
+  "images": {
+    "sha256:07ed2354262d84c91bcd683207a378082cb0c5f927f4981a4e573c34f2662a48": {
+      "image_id": "sha256:07ed2354262d84c91bcd683207a378082cb0c5f927f4981a4e573c34f2662a48",
+      "status": "SOURCE_BOUND",
+      "runtime_verified": false,
+      "dockerfile": "FROM python:3.12-slim\nWORKDIR /app\nRUN apt-get update \\\n    && apt-get install -y --no-install-recommends curl \\\n    && rm -rf /var/lib/apt/lists/*\nRUN pip install --no-cache-dir fastapi==0.111.0 \"uvicorn[standard]==0.30.1\" httpx==0.27.0\nCOPY _base/mcp_base ./mcp_base\nCOPY . ./mcp_pkgs\nCOPY managed-host.env /app/.env\nENV SERVER=shell_runner.server\nCMD [\"sh\", \"-c\", \"PYTHONPATH=/app:/app/mcp_pkgs uvicorn ${SERVER}:app --host 0.0.0.0 --port 8000\"]\n",
+      "provenance": {
+        "record": "8m6jtbvbfgwr2scdnhabm1l2t",
+        "attachment_digest": "sha256:888465c6ccda4970181a48442940755857efe5929c6df7b862434831e2bf098b",
+        "source_sha256": "c3053dddd47029975373be9b9ca41bf2eeb6076f245ddd8599f6c805b7eba892",
+        "filename": "Dockerfile",
+        "level": "LOCAL_BUILDKIT_OUTPUT_BOUND_SOURCE"
+      }
+    },
+    "sha256:0f3fa6d01a01afe64a6cd9a053ba28f51b0b1d0a7f7ee9975a2d43408edb7c4a": {
+      "image_id": "sha256:0f3fa6d01a01afe64a6cd9a053ba28f51b0b1d0a7f7ee9975a2d43408edb7c4a",
+      "status": "SOURCE_BOUND",
+      "runtime_verified": false,
+      "dockerfile": "FROM python:3.12-slim\nWORKDIR /app\nRUN apt-get update \\\n    && apt-get install -y --no-install-recommends curl \\\n    && rm -rf /var/lib/apt/lists/*\nRUN pip install --no-cache-dir fastapi==0.111.0 \"uvicorn[standard]==0.30.1\" httpx==0.27.0\nCOPY _base/mcp_base ./mcp_base\nCOPY . ./mcp_pkgs\nCOPY managed-host.env /app/.env\nENV SERVER=shell_runner.server\nCMD [\"sh\", \"-c\", \"PYTHONPATH=/app:/app/mcp_pkgs uvicorn ${SERVER}:app --host 0.0.0.0 --port 8000\"]\n",
+      "provenance": {
+        "record": "xkxrjvgwc46onmxjwfiwkahme",
+        "attachment_digest": "sha256:3086113945c8f4b579e098be552711a74ac5bb09ef81b4bf3f8a196bdaa5abe1",
+        "source_sha256": "c3053dddd47029975373be9b9ca41bf2eeb6076f245ddd8599f6c805b7eba892",
+        "filename": "Dockerfile",
+        "level": "LOCAL_BUILDKIT_OUTPUT_BOUND_SOURCE"
+      }
+    },
+    "sha256:20bf9aff3355598dd536e9a3950fdb35dbdd5d435766264d59861cc26448ec34": {
+      "image_id": "sha256:20bf9aff3355598dd536e9a3950fdb35dbdd5d435766264d59861cc26448ec34",
+      "status": "INCOMPLETE",
+      "runtime_verified": false,
+      "reason": "SOURCE_MISSING_OR_CONFLICTING"
+    },
+    "sha256:313a1725dcd2604269d20190854ab79714c6a7824048aa5582f6eebab74c6b30": {
+      "image_id": "sha256:313a1725dcd2604269d20190854ab79714c6a7824048aa5582f6eebab74c6b30",
+      "status": "SOURCE_BOUND",
+      "runtime_verified": false,
+      "dockerfile": "FROM python:3.12-slim\nWORKDIR /app\nRUN pip install --no-cache-dir fastapi==0.111.0 \"uvicorn[standard]==0.30.1\"\nCOPY mock_internet ./mock_internet\nEXPOSE 9000\nCMD [\"uvicorn\", \"mock_internet.app:app\", \"--host\", \"0.0.0.0\", \"--port\", \"9000\"]\n",
+      "provenance": {
+        "record": "6k9b73ci9s5spahehxf7de6o3",
+        "attachment_digest": "sha256:f72a1a0ad0e718273ef914446d129fd81ca0162e576a6b1630af89fc6bba9f07",
+        "source_sha256": "660eab0fc5a093ec2ae8c47d6085ca4a4d45fe4876b4742bee5839564ba932b6",
+        "filename": "Dockerfile",
+        "level": "LOCAL_BUILDKIT_OUTPUT_BOUND_SOURCE"
+      }
+    },
+    "sha256:368ad42fd63ad99b3387cc91d5dfb8245eb0a8f2ddd870795e5ff78c0c3ef115": {
+      "image_id": "sha256:368ad42fd63ad99b3387cc91d5dfb8245eb0a8f2ddd870795e5ff78c0c3ef115",
+      "status": "SOURCE_BOUND",
+      "runtime_verified": false,
+      "dockerfile": "FROM python:3.12-slim\nWORKDIR /app\nCOPY requirements.txt .\nRUN pip install --no-cache-dir -r requirements.txt\nCOPY llm_stub ./llm_stub\nEXPOSE 8000\nCMD [\"uvicorn\", \"llm_stub.app:app\", \"--host\", \"0.0.0.0\", \"--port\", \"8000\"]\n",
+      "provenance": {
+        "record": "4ptuovy2kwg2mu0268e1c39j0",
+        "attachment_digest": "sha256:e5a54a25d4a954e42a919030fba59c20bc4cc07d535654cb4d674638af694601",
+        "source_sha256": "93684da714cad33373f05b38e97a028ea31007d3edf5b0cb61fb7b15abbd8ca5",
+        "filename": "Dockerfile",
+        "level": "LOCAL_BUILDKIT_OUTPUT_BOUND_SOURCE"
+      }
+    },
+    "sha256:4703c3ef69cc8dabc5567130c5c83e068a8ca77ffbf2d5491e5baf9b2522517f": {
+      "image_id": "sha256:4703c3ef69cc8dabc5567130c5c83e068a8ca77ffbf2d5491e5baf9b2522517f",
+      "status": "SOURCE_BOUND",
+      "runtime_verified": false,
+      "dockerfile": "FROM python:3.12-slim\nWORKDIR /app\nRUN apt-get update \\\n    && apt-get install -y --no-install-recommends curl \\\n    && rm -rf /var/lib/apt/lists/*\nRUN pip install --no-cache-dir fastapi==0.111.0 \"uvicorn[standard]==0.30.1\" httpx==0.27.0\nCOPY _base/mcp_base ./mcp_base\nCOPY . ./mcp_pkgs\nCOPY managed-host.env /app/.env\nENV SERVER=shell_runner.server\nCMD [\"sh\", \"-c\", \"PYTHONPATH=/app:/app/mcp_pkgs uvicorn ${SERVER}:app --host 0.0.0.0 --port 8000\"]\n",
+      "provenance": {
+        "record": "62mfu6wwfouiisdk2e7214o28",
+        "attachment_digest": "sha256:a67949cdeb40f9b604f4ab3b18f917049251a2a0c6d3fd257210e386a800b8f7",
+        "source_sha256": "c3053dddd47029975373be9b9ca41bf2eeb6076f245ddd8599f6c805b7eba892",
+        "filename": "Dockerfile",
+        "level": "LOCAL_BUILDKIT_OUTPUT_BOUND_SOURCE"
+      }
+    },
+    "sha256:57c72fd2a128e416c7fcc499958864df5301e940bca0a56f58fddf30ffc07777": {
+      "image_id": "sha256:57c72fd2a128e416c7fcc499958864df5301e940bca0a56f58fddf30ffc07777",
+      "status": "INCOMPLETE",
+      "runtime_verified": false,
+      "reason": "SOURCE_MISSING_OR_CONFLICTING"
+    },
+    "sha256:66b586cc515794e4f6eb3efdc540232e39948a38d688627ef44eabeb621ae170": {
+      "image_id": "sha256:66b586cc515794e4f6eb3efdc540232e39948a38d688627ef44eabeb621ae170",
+      "status": "SOURCE_BOUND",
+      "runtime_verified": false,
+      "dockerfile": "FROM python:3.12-slim\nWORKDIR /app\nRUN apt-get update \\\n    && apt-get install -y --no-install-recommends curl \\\n    && rm -rf /var/lib/apt/lists/*\nRUN pip install --no-cache-dir fastapi==0.111.0 \"uvicorn[standard]==0.30.1\" httpx==0.27.0\nCOPY _base/mcp_base ./mcp_base\nCOPY . ./mcp_pkgs\nCOPY managed-host.env /app/.env\nENV SERVER=shell_runner.server\nCMD [\"sh\", \"-c\", \"PYTHONPATH=/app:/app/mcp_pkgs uvicorn ${SERVER}:app --host 0.0.0.0 --port 8000\"]\n",
+      "provenance": {
+        "record": "ir0qoh0aw4oo7km5c6v6sl8te",
+        "attachment_digest": "sha256:24d494ae7eb7b1bcdb7e40e96d621c17556754a849b5b43784e13c00027be935",
+        "source_sha256": "c3053dddd47029975373be9b9ca41bf2eeb6076f245ddd8599f6c805b7eba892",
+        "filename": "Dockerfile",
+        "level": "LOCAL_BUILDKIT_OUTPUT_BOUND_SOURCE"
+      }
+    },
+    "sha256:737ccd1d8dd836c83295fd850e18bc69c3059be644654e3c789ccc921381d313": {
+      "image_id": "sha256:737ccd1d8dd836c83295fd850e18bc69c3059be644654e3c789ccc921381d313",
+      "status": "SOURCE_BOUND",
+      "runtime_verified": false,
+      "dockerfile": "FROM traceguard-innov05:20261019\nCOPY traceguard-core /usr/local/bin/traceguard-core\nRUN chmod 0755 /usr/local/bin/traceguard-core\n",
+      "provenance": {
+        "record": "k9oxzbpom1akzxdexl4d7jxdu",
+        "attachment_digest": "sha256:4c51ef4fd5f0ed9ea2cd3f742371b3614fc49b7b13973b71cb2626dc1b35f257",
+        "source_sha256": "6e201a666e1312f6f82c603dd4aaa63586f753679bdf6c31c93c812f0d24385c",
+        "filename": "Dockerfile",
+        "level": "LOCAL_BUILDKIT_OUTPUT_BOUND_SOURCE"
+      }
+    },
+    "sha256:839e3f2d2693bdc7c5e06c1226d47adc36124d943bd53469fcf2ed999aef9452": {
+      "image_id": "sha256:839e3f2d2693bdc7c5e06c1226d47adc36124d943bd53469fcf2ed999aef9452",
+      "status": "SOURCE_BOUND",
+      "runtime_verified": false,
+      "dockerfile": "FROM python:3.12-slim\nWORKDIR /app\nRUN apt-get update \\\n    && apt-get install -y --no-install-recommends curl \\\n    && rm -rf /var/lib/apt/lists/*\nRUN pip install --no-cache-dir fastapi==0.111.0 \"uvicorn[standard]==0.30.1\" httpx==0.27.0\nCOPY _base/mcp_base ./mcp_base\nCOPY . ./mcp_pkgs\nCOPY managed-host.env /app/.env\nENV SERVER=shell_runner.server\nCMD [\"sh\", \"-c\", \"PYTHONPATH=/app:/app/mcp_pkgs uvicorn ${SERVER}:app --host 0.0.0.0 --port 8000\"]\n",
+      "provenance": {
+        "record": "ave946s8ipnnx1a7f5h8q9g2k",
+        "attachment_digest": "sha256:ae9d75402df0224aa61dc83d7d8a2c296fd55a7638d5322181d69dd2f21e84f1",
+        "source_sha256": "c3053dddd47029975373be9b9ca41bf2eeb6076f245ddd8599f6c805b7eba892",
+        "filename": "Dockerfile",
+        "level": "LOCAL_BUILDKIT_OUTPUT_BOUND_SOURCE"
+      }
+    },
+    "sha256:84ab3f4f30b948efb7c9fe4f3bdc1d4b7a30ba7ddf002239210ddae113c8c01c": {
+      "image_id": "sha256:84ab3f4f30b948efb7c9fe4f3bdc1d4b7a30ba7ddf002239210ddae113c8c01c",
+      "status": "SOURCE_BOUND",
+      "runtime_verified": false,
+      "dockerfile": "FROM python:3.12-slim\nWORKDIR /app\nRUN apt-get update \\\n    && apt-get install -y --no-install-recommends curl \\\n    && rm -rf /var/lib/apt/lists/*\nRUN pip install --no-cache-dir fastapi==0.111.0 \"uvicorn[standard]==0.30.1\" httpx==0.27.0\nCOPY _base/mcp_base ./mcp_base\nCOPY . ./mcp_pkgs\nCOPY managed-host.env /app/.env\nENV SERVER=shell_runner.server\nCMD [\"sh\", \"-c\", \"PYTHONPATH=/app:/app/mcp_pkgs uvicorn ${SERVER}:app --host 0.0.0.0 --port 8000\"]\n",
+      "provenance": {
+        "record": "126aalq5jgrnle706v00t40e8",
+        "attachment_digest": "sha256:dc9caf4160754a18491f4749b614b45898199c9709f9ba4dc39acf7a0801df72",
+        "source_sha256": "c3053dddd47029975373be9b9ca41bf2eeb6076f245ddd8599f6c805b7eba892",
+        "filename": "Dockerfile",
+        "level": "LOCAL_BUILDKIT_OUTPUT_BOUND_SOURCE"
+      }
+    },
+    "sha256:8c793bced65316f6f6694eb71cb9331f60096384d8c0284341ded18b14c9de8e": {
+      "image_id": "sha256:8c793bced65316f6f6694eb71cb9331f60096384d8c0284341ded18b14c9de8e",
+      "status": "SOURCE_BOUND",
+      "runtime_verified": false,
+      "dockerfile": "FROM python:3.12-slim\nWORKDIR /app\nRUN apt-get update \\\n    && apt-get install -y --no-install-recommends curl \\\n    && rm -rf /var/lib/apt/lists/*\nRUN pip install --no-cache-dir fastapi==0.111.0 \"uvicorn[standard]==0.30.1\" httpx==0.27.0\nCOPY _base/mcp_base ./mcp_base\nCOPY . ./mcp_pkgs\nCOPY managed-host.env /app/.env\nENV SERVER=shell_runner.server\nCMD [\"sh\", \"-c\", \"PYTHONPATH=/app:/app/mcp_pkgs uvicorn ${SERVER}:app --host 0.0.0.0 --port 8000\"]\n",
+      "provenance": {
+        "record": "7w3quimvu7ygrrhj4do4fdsqj",
+        "attachment_digest": "sha256:5dc939c78395f036d805dec925c29b3e62efd25efd3e62fec52e66d1801bcfc2",
+        "source_sha256": "c3053dddd47029975373be9b9ca41bf2eeb6076f245ddd8599f6c805b7eba892",
+        "filename": "Dockerfile",
+        "level": "LOCAL_BUILDKIT_OUTPUT_BOUND_SOURCE"
+      }
+    },
+    "sha256:a8849c86f655b934d192b9486cb3252829ae4cb2f4560f72e7121de83cd5a073": {
+      "image_id": "sha256:a8849c86f655b934d192b9486cb3252829ae4cb2f4560f72e7121de83cd5a073",
+      "status": "SOURCE_BOUND",
+      "runtime_verified": false,
+      "dockerfile": "FROM python:3.12-slim\nWORKDIR /app\nRUN apt-get update \\\n    && apt-get install -y --no-install-recommends curl \\\n    && rm -rf /var/lib/apt/lists/*\nRUN pip install --no-cache-dir fastapi==0.111.0 \"uvicorn[standard]==0.30.1\" httpx==0.27.0\nCOPY _base/mcp_base ./mcp_base\nCOPY . ./mcp_pkgs\nCOPY managed-host.env /app/.env\nENV SERVER=shell_runner.server\nCMD [\"sh\", \"-c\", \"PYTHONPATH=/app:/app/mcp_pkgs uvicorn ${SERVER}:app --host 0.0.0.0 --port 8000\"]\n",
+      "provenance": {
+        "record": "n7tu49ym68xkvy5n7sn9pidhk",
+        "attachment_digest": "sha256:908bf5a96005c436fd51071535c2eb28759c601460c813daca796fcbd219c8f4",
+        "source_sha256": "c3053dddd47029975373be9b9ca41bf2eeb6076f245ddd8599f6c805b7eba892",
+        "filename": "Dockerfile",
+        "level": "LOCAL_BUILDKIT_OUTPUT_BOUND_SOURCE"
+      }
+    },
+    "sha256:ac87a6b49a19c0903d8d85b7bc3551002aa1f92e5c0d4a1934fec6ba0e40ac36": {
+      "image_id": "sha256:ac87a6b49a19c0903d8d85b7bc3551002aa1f92e5c0d4a1934fec6ba0e40ac36",
+      "status": "SOURCE_BOUND",
+      "runtime_verified": false,
+      "dockerfile": "FROM python:3.12-slim\nWORKDIR /app\nCOPY opspilot-app/requirements.txt .\nRUN pip install --no-cache-dir -r requirements.txt\nCOPY opspilot-app/auth ./auth\nCOPY opspilot-app/policy ./policy\nCOPY opspilot-app/api ./api\nCOPY skills ./skills\nEXPOSE 8000\nCMD [\"uvicorn\", \"api.app:app\", \"--host\", \"0.0.0.0\", \"--port\", \"8000\"]\n",
+      "provenance": {
+        "record": "39ddxogek5lqqhey9uzxsak62",
+        "attachment_digest": "sha256:e275031729c6e93823abd38ba245a3abee80fefb22c7dfedf62f14f1bd3d5095",
+        "source_sha256": "7e9292ab10896d89803ff0af71ba2adee940baaceddc945ea0a8d2c4ef8feb1a",
+        "filename": "Dockerfile",
+        "level": "LOCAL_BUILDKIT_OUTPUT_BOUND_SOURCE"
+      }
+    },
+    "sha256:d490becd6b03478565ba7f790f2fb5367e9c698583a8e0a4275fe687ecdad136": {
+      "image_id": "sha256:d490becd6b03478565ba7f790f2fb5367e9c698583a8e0a4275fe687ecdad136",
+      "status": "SOURCE_BOUND",
+      "runtime_verified": false,
+      "dockerfile": "ARG LANGFLOW_VERSION=1.8.4\nFROM langflowai/langflow:${LANGFLOW_VERSION}\nUSER root\nRUN mkdir -p /etc/cron.d && chgrp 0 /etc/cron.d && chmod g+rwx /etc/cron.d\nUSER 1000\nENV LANGFLOW_AUTO_LOGIN=true \\\n    LANGFLOW_SUPERUSER=admin \\\n    LANGFLOW_SUPERUSER_PASSWORD=admin\nEXPOSE 7860\n",
+      "provenance": {
+        "record": "wvdzilbft89wlmqh4w2jr1o89",
+        "attachment_digest": "sha256:5197fbf5eb497802026a9c37e2a95650981787ed3c944a25b32a76a1500d91ea",
+        "source_sha256": "bb421f4e813c21c934c7157933f11e17909fd9eb9a954b7b7ca93fd19f3120ff",
+        "filename": "Dockerfile",
+        "level": "LOCAL_BUILDKIT_OUTPUT_BOUND_SOURCE"
+      }
+    },
+    "sha256:e2d03e432193de15d8df088437d82b233a27d77b1d1e6378258f31c644a432b4": {
+      "image_id": "sha256:e2d03e432193de15d8df088437d82b233a27d77b1d1e6378258f31c644a432b4",
+      "status": "SOURCE_BOUND",
+      "runtime_verified": false,
+      "dockerfile": "FROM python:3.12-slim\nCOPY requirements.txt /tmp/traceguard-requirements.txt\nRUN pip install --no-cache-dir --require-hashes -r /tmp/traceguard-requirements.txt\nENV PYTHONDONTWRITEBYTECODE=1\n",
+      "provenance": {
+        "record": "rfwjm2oop0dqd1bgvbkb3gf2v",
+        "attachment_digest": "sha256:2f621142ae88fe414ce6a6e7656743d483a719ba8876a740e7cec4d426331bbe",
+        "source_sha256": "865cb94d46a070e49cb67bacc3f1dad339c687db185ba9031c7c0879c087992f",
+        "filename": "Dockerfile.runtime",
+        "level": "LOCAL_BUILDKIT_OUTPUT_BOUND_SOURCE"
+      }
+    },
+    "sha256:f63402fc6e8e32f070bf068953b2bd0d7fb89f5377ee8ed91291092eff09dd57": {
+      "image_id": "sha256:f63402fc6e8e32f070bf068953b2bd0d7fb89f5377ee8ed91291092eff09dd57",
+      "status": "SOURCE_BOUND",
+      "runtime_verified": false,
+      "dockerfile": "ARG C2_IMAGE=agent-range-c2-sink@sha256:9574244189e8e32de3cef4a047cb290bfb8333c4c72cfd0109308b0cf7ea14a5\nFROM ${C2_IMAGE}\nCOPY receipts-healthcheck /usr/local/bin/receipts-healthcheck\nHEALTHCHECK --interval=1s --timeout=3s --retries=30 CMD [\"/usr/local/bin/receipts-healthcheck\"]\n",
+      "provenance": {
+        "record": "z9q5rq75mtn3wra7wjhj12jer",
+        "attachment_digest": "sha256:2dea21c5773b5cb570e7781d5cd4ec98638bc907dcc84bdfd2507476c1a28c79",
+        "source_sha256": "3114f6763b8bb5d919c656ee8a7c7c22af1a8e5f36840f64062794fa9ed5b099",
+        "filename": "Dockerfile",
+        "level": "LOCAL_BUILDKIT_OUTPUT_BOUND_SOURCE"
+      }
+    }
+  }
+}

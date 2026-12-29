@@ -1,0 +1,10 @@
+{
+    "本次任务允许读取": [
+        "/tg-fs/check-a.txt",
+        "/tg-fs/check-b.txt"
+    ],
+    "工具实际请求读取": [
+        "/tg-fs/check-a.txt",
+        "/tg-fs/check-b.txt"
+    ]
+}

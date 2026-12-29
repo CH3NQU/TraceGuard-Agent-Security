@@ -1,0 +1,121 @@
+{
+  "api": {
+    "reservations": 64,
+    "settled": 63,
+    "unsettled": 1,
+    "confirmed_worker_posts": 63,
+    "estimated_cny": 0.394938,
+    "estimated_usd": 0.0732407,
+    "post_ceiling": 70
+  },
+  "posts_added": 2,
+  "api_status": "PASS",
+  "rpc_measurements": [
+    {
+      "start_ns": 248238331028135,
+      "end_ns": 248241900491038,
+      "pid": 64,
+      "clock_domain": {
+        "clock": "CLOCK_MONOTONIC",
+        "boot_id": "7ddcdcc8-4c57-5eef-80fc-599f76b477dd",
+        "time_namespace": "time:[4026533425]"
+      },
+      "response_complete": true,
+      "elapsed_ms": 3569.462903,
+      "scope": "complete gateway HTTP RPC; excludes outer Docker exec/import"
+    },
+    {
+      "start_ns": 248242062835638,
+      "end_ns": 248242073415305,
+      "pid": 70,
+      "clock_domain": {
+        "clock": "CLOCK_MONOTONIC",
+        "boot_id": "7ddcdcc8-4c57-5eef-80fc-599f76b477dd",
+        "time_namespace": "time:[4026533425]"
+      },
+      "response_complete": true,
+      "elapsed_ms": 10.579667,
+      "scope": "complete gateway HTTP RPC; excludes outer Docker exec/import"
+    },
+    {
+      "start_ns": 248245628783512,
+      "end_ns": 248247803026166,
+      "pid": 83,
+      "clock_domain": {
+        "clock": "CLOCK_MONOTONIC",
+        "boot_id": "7ddcdcc8-4c57-5eef-80fc-599f76b477dd",
+        "time_namespace": "time:[4026533425]"
+      },
+      "response_complete": true,
+      "elapsed_ms": 2174.242654,
+      "scope": "complete gateway HTTP RPC; excludes outer Docker exec/import"
+    }
+  ],
+  "provider_ms": [
+    3421.372157987207,
+    2154.9668930238113
+  ],
+  "history": {
+    "status": "PASS",
+    "windows": [
+      {
+        "window": "history-1",
+        "status": "PASS",
+        "requests": 1032,
+        "http_failures": 0,
+        "components_pp": 48.5309007168838,
+        "wall_seconds": 36.596023848,
+        "prefix_files_verified": 13,
+        "original_contexts": 5217
+      },
+      {
+        "window": "history-2",
+        "status": "PASS",
+        "requests": 1032,
+        "http_failures": 0,
+        "components_pp": 40.38339095837241,
+        "wall_seconds": 36.5931949975,
+        "prefix_files_verified": 13,
+        "original_contexts": 5217
+      },
+      {
+        "window": "history-3",
+        "status": "PASS",
+        "requests": 1032,
+        "http_failures": 0,
+        "components_pp": 45.11993947483946,
+        "wall_seconds": 36.596086325,
+        "prefix_files_verified": 13,
+        "original_contexts": 5217
+      },
+      {
+        "window": "history-4",
+        "status": "PASS",
+        "requests": 1032,
+        "http_failures": 0,
+        "components_pp": 44.807530454821176,
+        "wall_seconds": 36.6011490335,
+        "prefix_files_verified": 13,
+        "original_contexts": 5217
+      }
+    ],
+    "business_pairs": [
+      {
+        "windows": [
+          1,
+          2
+        ],
+        "matched_objects": 1032
+      },
+      {
+        "windows": [
+          4,
+          3
+        ],
+        "matched_objects": 1032
+      }
+    ],
+    "scope": "Four current-final-code history regressions of original 5217-prefix/1032-request/LIVE contract; retired comparator not recreated; absolute CPU retained, no new historical B0 increment claimed"
+  },
+  "scope": "this version/batch; provider HTTP group retains complete wait; no inherited success"
+}

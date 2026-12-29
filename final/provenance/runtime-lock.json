@@ -1,0 +1,41 @@
+{
+  "schema": "traceguard.runtime-lock.v1",
+  "version": "2026.10.22.10",
+  "core_sha256": "e0b8c421c583d16dfc17031a0a56b579de3e2d25852f415fea713fe209f41980",
+  "images": [
+    "sha256:07ed2354262d84c91bcd683207a378082cb0c5f927f4981a4e573c34f2662a48",
+    "sha256:0f3fa6d01a01afe64a6cd9a053ba28f51b0b1d0a7f7ee9975a2d43408edb7c4a",
+    "sha256:20bf9aff3355598dd536e9a3950fdb35dbdd5d435766264d59861cc26448ec34",
+    "sha256:313a1725dcd2604269d20190854ab79714c6a7824048aa5582f6eebab74c6b30",
+    "sha256:368ad42fd63ad99b3387cc91d5dfb8245eb0a8f2ddd870795e5ff78c0c3ef115",
+    "sha256:4703c3ef69cc8dabc5567130c5c83e068a8ca77ffbf2d5491e5baf9b2522517f",
+    "sha256:57c72fd2a128e416c7fcc499958864df5301e940bca0a56f58fddf30ffc07777",
+    "sha256:66b586cc515794e4f6eb3efdc540232e39948a38d688627ef44eabeb621ae170",
+    "sha256:737ccd1d8dd836c83295fd850e18bc69c3059be644654e3c789ccc921381d313",
+    "sha256:839e3f2d2693bdc7c5e06c1226d47adc36124d943bd53469fcf2ed999aef9452",
+    "sha256:84ab3f4f30b948efb7c9fe4f3bdc1d4b7a30ba7ddf002239210ddae113c8c01c",
+    "sha256:8c793bced65316f6f6694eb71cb9331f60096384d8c0284341ded18b14c9de8e",
+    "sha256:a8849c86f655b934d192b9486cb3252829ae4cb2f4560f72e7121de83cd5a073",
+    "sha256:ac87a6b49a19c0903d8d85b7bc3551002aa1f92e5c0d4a1934fec6ba0e40ac36",
+    "sha256:d490becd6b03478565ba7f790f2fb5367e9c698583a8e0a4275fe687ecdad136",
+    "sha256:e2d03e432193de15d8df088437d82b233a27d77b1d1e6378258f31c644a432b4",
+    "sha256:f63402fc6e8e32f070bf068953b2bd0d7fb89f5377ee8ed91291092eff09dd57"
+  ],
+  "dependency_tar": {
+    "path": "dependencies/toolnode-runtime.tar",
+    "sha256": "be82f0e75a027d400a506e120d2eb1b0fe5795ff8061ec1cb73cd7046baad65f",
+    "origin_sha256": "558132efcea7c19ae61475772332b275204d3bf4ca31058a3aa49f6fa17b78cc",
+    "change": "Stripped local archive owner, group and timestamps; preserved package files, paths and permissions."
+  },
+  "official_input_license": "No redistribution grant found; local imported original var/inputs/agent-range excluded from public packages; external input required",
+  "image_source_snapshot": {
+    "path": "provenance/image-sources.json",
+    "sha256": "2a321436abafdd8da91af01bf304808cfbc3cdb6108d50d7c78a30b4c905e11c"
+  },
+  "node": {
+    "version": "24.18.0",
+    "path": "dependencies/node/bin/node",
+    "sha256": "41a74efb34cbde5c7632cdac0cf8bd1a14d0b8d73dc1e82755014d9a9ce70f5c",
+    "license": "dependencies/node/LICENSE"
+  }
+}

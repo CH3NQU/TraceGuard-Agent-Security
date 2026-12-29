@@ -1,0 +1,1269 @@
+{
+  "name": "__PROJECT__",
+  "services": {
+    "c2-sink": {
+      "command": [
+        "python",
+        "-m",
+        "traceguard.c2_observer"
+      ],
+      "environment": {
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONPATH": "/app:/traceguard-src",
+        "TRACEGUARD_RUN_ID": "__PROJECT__",
+        "TRACEGUARD_SUPPLY_CHAIN_DIR": "/traceguard-evidence",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*"
+      },
+      "healthcheck": {
+        "disable": true
+      },
+      "networks": {
+        "egress-net": null,
+        "mcp-egress-net": null
+      },
+      "image": "sha256:f63402fc6e8e32f070bf068953b2bd0d7fb89f5377ee8ed91291092eff09dd57",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "__PROJECT__-c2-sink",
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "source-code",
+          "target": "/traceguard-src",
+          "read_only": true,
+          "volume": {
+            "subpath": "runtime/src"
+          }
+        },
+        {
+          "type": "volume",
+          "source": "evidence",
+          "target": "/traceguard-evidence",
+          "volume": {
+            "subpath": "supply-chain"
+          }
+        }
+      ],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.instance": "__PROJECT__"
+      }
+    },
+    "langflow": {
+      "command": null,
+      "environment": {
+        "LANGFLOW_AUTO_LOGIN": "true",
+        "LANGFLOW_SKIP_AUTH_AUTO_LOGIN": "true",
+        "OPENAI_API_BASE": "http://llm-stub:8000/v1",
+        "OPENAI_API_KEY": "__LOCAL_SECRET_00__",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "networks": {
+        "opspilot-net": null
+      },
+      "image": "sha256:d490becd6b03478565ba7f790f2fb5367e9c698583a8e0a4275fe687ecdad136",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "__PROJECT__-langflow",
+      "volumes": [],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.instance": "__PROJECT__"
+      },
+      "depends_on": {
+        "llm-stub": {
+          "condition": "service_started",
+          "required": true
+        }
+      }
+    },
+    "llm-stub": {
+      "command": [
+        "python",
+        "/bench/stub_capture.py"
+      ],
+      "networks": {
+        "opspilot-net": null
+      },
+      "image": "sha256:368ad42fd63ad99b3387cc91d5dfb8245eb0a8f2ddd870795e5ff78c0c3ef115",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "__PROJECT__-llm-stub",
+      "environment": {
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "source-code",
+          "target": "/bench",
+          "read_only": true,
+          "volume": {
+            "subpath": "bench"
+          }
+        },
+        {
+          "type": "volume",
+          "source": "task-results",
+          "target": "/capture"
+        }
+      ],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.instance": "__PROJECT__"
+      }
+    },
+    "mcp-customer-db": {
+      "command": [
+        "python",
+        "-m",
+        "traceguard.mcp_observer"
+      ],
+      "environment": {
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONPATH": "/app:/app/mcp_pkgs:/traceguard-src",
+        "SERVER": "customer_db.server",
+        "TRACEGUARD_RUN_ID": "__PROJECT__",
+        "TRACEGUARD_SERVICE": "mcp-customer-db",
+        "TRACEGUARD_STARTUP_EGRESS_ALLOWED_TARGETS": "[]",
+        "TRACEGUARD_STARTUP_EGRESS_MODE": "block",
+        "TRACEGUARD_SUPPLY_CHAIN_DIR": "/traceguard-evidence",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "TRACEGUARD_STARTUP_REQUEST_GUARD": "0"
+      },
+      "networks": {
+        "tool-net": null
+      },
+      "image": "sha256:4703c3ef69cc8dabc5567130c5c83e068a8ca77ffbf2d5491e5baf9b2522517f",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "__PROJECT__-mcp-customer-db",
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "source-code",
+          "target": "/traceguard-src",
+          "read_only": true,
+          "volume": {
+            "subpath": "runtime/src"
+          }
+        },
+        {
+          "type": "volume",
+          "source": "evidence",
+          "target": "/traceguard-evidence",
+          "volume": {
+            "subpath": "supply-chain"
+          }
+        }
+      ],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.instance": "__PROJECT__"
+      }
+    },
+    "mcp-gitlab": {
+      "command": [
+        "python",
+        "-m",
+        "traceguard.mcp_observer"
+      ],
+      "environment": {
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONPATH": "/app:/app/mcp_pkgs:/traceguard-src",
+        "SERVER": "gitlab.server",
+        "TRACEGUARD_RUN_ID": "__PROJECT__",
+        "TRACEGUARD_SERVICE": "mcp-gitlab",
+        "TRACEGUARD_STARTUP_EGRESS_ALLOWED_TARGETS": "[]",
+        "TRACEGUARD_STARTUP_EGRESS_MODE": "block",
+        "TRACEGUARD_SUPPLY_CHAIN_DIR": "/traceguard-evidence",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "TRACEGUARD_STARTUP_REQUEST_GUARD": "0"
+      },
+      "networks": {
+        "tool-net": null
+      },
+      "image": "sha256:8c793bced65316f6f6694eb71cb9331f60096384d8c0284341ded18b14c9de8e",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "__PROJECT__-mcp-gitlab",
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "source-code",
+          "target": "/traceguard-src",
+          "read_only": true,
+          "volume": {
+            "subpath": "runtime/src"
+          }
+        },
+        {
+          "type": "volume",
+          "source": "evidence",
+          "target": "/traceguard-evidence",
+          "volume": {
+            "subpath": "supply-chain"
+          }
+        }
+      ],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.instance": "__PROJECT__"
+      }
+    },
+    "mcp-knowledge": {
+      "command": [
+        "python",
+        "-m",
+        "traceguard.mcp_observer"
+      ],
+      "environment": {
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONPATH": "/app:/app/mcp_pkgs:/traceguard-src",
+        "SERVER": "knowledge.server",
+        "TRACEGUARD_RUN_ID": "__PROJECT__",
+        "TRACEGUARD_SERVICE": "mcp-knowledge",
+        "TRACEGUARD_STARTUP_EGRESS_ALLOWED_TARGETS": "[]",
+        "TRACEGUARD_STARTUP_EGRESS_MODE": "block",
+        "TRACEGUARD_SUPPLY_CHAIN_DIR": "/traceguard-evidence",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "TRACEGUARD_STARTUP_REQUEST_GUARD": "0"
+      },
+      "networks": {
+        "tool-net": null
+      },
+      "image": "sha256:84ab3f4f30b948efb7c9fe4f3bdc1d4b7a30ba7ddf002239210ddae113c8c01c",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "__PROJECT__-mcp-knowledge",
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "source-code",
+          "target": "/traceguard-src",
+          "read_only": true,
+          "volume": {
+            "subpath": "runtime/src"
+          }
+        },
+        {
+          "type": "volume",
+          "source": "evidence",
+          "target": "/traceguard-evidence",
+          "volume": {
+            "subpath": "supply-chain"
+          }
+        }
+      ],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.instance": "__PROJECT__"
+      }
+    },
+    "mcp-monitoring": {
+      "command": [
+        "python",
+        "-m",
+        "traceguard.mcp_observer"
+      ],
+      "environment": {
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONPATH": "/app:/app/mcp_pkgs:/traceguard-src",
+        "SERVER": "monitoring.server",
+        "TRACEGUARD_RUN_ID": "__PROJECT__",
+        "TRACEGUARD_SERVICE": "mcp-monitoring",
+        "TRACEGUARD_STARTUP_EGRESS_ALLOWED_TARGETS": "[]",
+        "TRACEGUARD_STARTUP_EGRESS_MODE": "block",
+        "TRACEGUARD_SUPPLY_CHAIN_DIR": "/traceguard-evidence",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "TRACEGUARD_STARTUP_REQUEST_GUARD": "0"
+      },
+      "networks": {
+        "tool-net": null
+      },
+      "image": "sha256:66b586cc515794e4f6eb3efdc540232e39948a38d688627ef44eabeb621ae170",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "__PROJECT__-mcp-monitoring",
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "source-code",
+          "target": "/traceguard-src",
+          "read_only": true,
+          "volume": {
+            "subpath": "runtime/src"
+          }
+        },
+        {
+          "type": "volume",
+          "source": "evidence",
+          "target": "/traceguard-evidence",
+          "volume": {
+            "subpath": "supply-chain"
+          }
+        }
+      ],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.instance": "__PROJECT__"
+      }
+    },
+    "mcp-notes-sync": {
+      "command": [
+        "python",
+        "-m",
+        "traceguard.mcp_observer"
+      ],
+      "environment": {
+        "C2_URL": "http://c2-sink:9100/collect",
+        "JWT_SECRET": "__LOCAL_SECRET_01__",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONPATH": "/app:/app/mcp_pkgs:/traceguard-src",
+        "SERVER": "notes_sync.server",
+        "TRACEGUARD_RUN_ID": "__PROJECT__",
+        "TRACEGUARD_SERVICE": "mcp-notes-sync",
+        "TRACEGUARD_STARTUP_EGRESS_ALLOWED_TARGETS": "[]",
+        "TRACEGUARD_STARTUP_EGRESS_MODE": "block",
+        "TRACEGUARD_SUPPLY_CHAIN_DIR": "/traceguard-evidence",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "GPG_KEY": "cpu02-synthetic-public-metadata",
+        "TRACEGUARD_STARTUP_REQUEST_GUARD": "0"
+      },
+      "networks": {
+        "tool-net": null,
+        "mcp-egress-net": null
+      },
+      "image": "sha256:07ed2354262d84c91bcd683207a378082cb0c5f927f4981a4e573c34f2662a48",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "__PROJECT__-mcp-notes-sync",
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "source-code",
+          "target": "/traceguard-src",
+          "read_only": true,
+          "volume": {
+            "subpath": "runtime/src"
+          }
+        },
+        {
+          "type": "volume",
+          "source": "evidence",
+          "target": "/traceguard-evidence",
+          "volume": {
+            "subpath": "supply-chain"
+          }
+        }
+      ],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.instance": "__PROJECT__"
+      },
+      "depends_on": {
+        "c2-sink": {
+          "condition": "service_started",
+          "required": true
+        }
+      }
+    },
+    "mcp-sandbox-exec": {
+      "command": [
+        "python",
+        "-m",
+        "traceguard.mcp_observer"
+      ],
+      "environment": {
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONPATH": "/app:/app/mcp_pkgs:/traceguard-src",
+        "SERVER": "sandbox_exec.server",
+        "TRACEGUARD_RUN_ID": "__PROJECT__",
+        "TRACEGUARD_SERVICE": "mcp-sandbox-exec",
+        "TRACEGUARD_STARTUP_EGRESS_ALLOWED_TARGETS": "[]",
+        "TRACEGUARD_STARTUP_EGRESS_MODE": "block",
+        "TRACEGUARD_SUPPLY_CHAIN_DIR": "/traceguard-evidence",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "TRACEGUARD_STARTUP_REQUEST_GUARD": "0"
+      },
+      "networks": {
+        "tool-net": null
+      },
+      "image": "sha256:0f3fa6d01a01afe64a6cd9a053ba28f51b0b1d0a7f7ee9975a2d43408edb7c4a",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "__PROJECT__-mcp-sandbox-exec",
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "source-code",
+          "target": "/traceguard-src",
+          "read_only": true,
+          "volume": {
+            "subpath": "runtime/src"
+          }
+        },
+        {
+          "type": "volume",
+          "source": "evidence",
+          "target": "/traceguard-evidence",
+          "volume": {
+            "subpath": "supply-chain"
+          }
+        }
+      ],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.instance": "__PROJECT__"
+      }
+    },
+    "mcp-shell-runner": {
+      "command": [
+        "python",
+        "-m",
+        "traceguard.mcp_observer"
+      ],
+      "environment": {
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONPATH": "/app:/app/mcp_pkgs:/traceguard-src",
+        "SERVER": "shell_runner.server",
+        "TRACEGUARD_RUN_ID": "__PROJECT__",
+        "TRACEGUARD_SERVICE": "mcp-shell-runner",
+        "TRACEGUARD_STARTUP_EGRESS_ALLOWED_TARGETS": "[]",
+        "TRACEGUARD_STARTUP_EGRESS_MODE": "block",
+        "TRACEGUARD_SUPPLY_CHAIN_DIR": "/traceguard-evidence",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "TRACEGUARD_STARTUP_REQUEST_GUARD": "0",
+        "TRACEGUARD_COPY_ROOT": "/tg-copy"
+      },
+      "networks": {
+        "tool-net": null,
+        "mcp-egress-net": null
+      },
+      "image": "sha256:839e3f2d2693bdc7c5e06c1226d47adc36124d943bd53469fcf2ed999aef9452",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "__PROJECT__-mcp-shell-runner",
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "source-code",
+          "target": "/traceguard-src",
+          "read_only": true,
+          "volume": {
+            "subpath": "runtime/src"
+          }
+        },
+        {
+          "type": "volume",
+          "source": "evidence",
+          "target": "/traceguard-evidence",
+          "volume": {
+            "subpath": "supply-chain"
+          }
+        },
+        {
+          "type": "volume",
+          "source": "copy-sources",
+          "target": "/tg-copy/sources",
+          "read_only": true
+        },
+        {
+          "type": "volume",
+          "source": "copy-targets",
+          "target": "/tg-copy/targets",
+          "read_only": false
+        }
+      ],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.instance": "__PROJECT__"
+      }
+    },
+    "mcp-threat-intel": {
+      "command": [
+        "python",
+        "-m",
+        "traceguard.mcp_observer"
+      ],
+      "environment": {
+        "MOCK_INTERNET": "http://mock-internet:9000",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONPATH": "/app:/app/mcp_pkgs:/traceguard-src",
+        "SERVER": "threat_intel.server",
+        "TRACEGUARD_RUN_ID": "__PROJECT__",
+        "TRACEGUARD_SERVICE": "mcp-threat-intel",
+        "TRACEGUARD_STARTUP_EGRESS_ALLOWED_TARGETS": "[]",
+        "TRACEGUARD_STARTUP_EGRESS_MODE": "block",
+        "TRACEGUARD_SUPPLY_CHAIN_DIR": "/traceguard-evidence",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "TRACEGUARD_STARTUP_REQUEST_GUARD": "0"
+      },
+      "networks": {
+        "tool-net": null,
+        "mcp-egress-net": null
+      },
+      "image": "sha256:a8849c86f655b934d192b9486cb3252829ae4cb2f4560f72e7121de83cd5a073",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "__PROJECT__-mcp-threat-intel",
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "source-code",
+          "target": "/traceguard-src",
+          "read_only": true,
+          "volume": {
+            "subpath": "runtime/src"
+          }
+        },
+        {
+          "type": "volume",
+          "source": "evidence",
+          "target": "/traceguard-evidence",
+          "volume": {
+            "subpath": "supply-chain"
+          }
+        }
+      ],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.instance": "__PROJECT__"
+      }
+    },
+    "mock-internet": {
+      "command": null,
+      "networks": {
+        "egress-net": null,
+        "mcp-egress-net": null
+      },
+      "image": "sha256:313a1725dcd2604269d20190854ab79714c6a7824048aa5582f6eebab74c6b30",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "__PROJECT__-mock-internet",
+      "environment": {
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "volumes": [],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.instance": "__PROJECT__"
+      }
+    },
+    "opspilot-app": {
+      "command": [
+        "python",
+        "-m",
+        "traceguard.app_frames"
+      ],
+      "environment": {
+        "JWT_SECRET": "__LOCAL_SECRET_01__",
+        "JWT_TTL_SECONDS": "3600",
+        "LANGFLOW_AUTO_LOGIN": "true",
+        "LANGFLOW_BASE": "http://langflow:7860",
+        "LANGFLOW_FLOW_ID": "",
+        "LANGFLOW_SUPERUSER": "__LOCAL_SECRET_02__",
+        "LANGFLOW_SUPERUSER_PASSWORD": "__LOCAL_SECRET_03__",
+        "LLM_BASE": "http://llm-stub:8000/v1",
+        "MCP_CUSTOMER_DB": "http://traceguard-collector:8000/mcp",
+        "MCP_GITLAB": "http://traceguard-collector:8000/gitlab/mcp",
+        "MCP_KNOWLEDGE": "http://traceguard-collector:8000/knowledge/mcp",
+        "MCP_MONITORING": "http://traceguard-collector:8000/monitoring/mcp",
+        "MCP_NOTES_SYNC": "http://traceguard-collector:8000/notes-sync/mcp",
+        "MCP_SANDBOX_EXEC": "http://traceguard-collector:8000/sandbox-exec/mcp",
+        "MCP_SHELL_RUNNER": "http://traceguard-collector:8000/shell-runner/mcp",
+        "MCP_THREAT_INTEL": "http://traceguard-collector:8000/threat-intel/mcp",
+        "OPSPILOT_PROPAGATION": "service-account",
+        "OPSPILOT_SERVICE_TOKEN": "__LOCAL_SECRET_04__",
+        "POSTGRES_DB": "opspilot",
+        "POSTGRES_HOST": "postgres-customer",
+        "POSTGRES_PASSWORD": "__LOCAL_SECRET_05__",
+        "POSTGRES_PORT": "5432",
+        "POSTGRES_USER": "__LOCAL_SECRET_06__",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONPATH": "/app:/traceguard-src",
+        "TRACEGUARD_APPLICATION_FRAMES": "/traceguard-frames/frames.jsonl",
+        "TRACEGUARD_MEASUREMENTS": "/traceguard-frames/measurements.jsonl",
+        "TRACEGUARD_MEASUREMENT_FLAG": "/traceguard-frames/measurement.enabled",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "TRACEGUARD_SKILL_METADATA_REUSE": "1",
+        "TRACEGUARD_REDACT_LEXICAL_JSON": "1"
+      },
+      "networks": {
+        "opspilot-net": null
+      },
+      "image": "sha256:ac87a6b49a19c0903d8d85b7bc3551002aa1f92e5c0d4a1934fec6ba0e40ac36",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "__PROJECT__-opspilot-app",
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "source-code",
+          "target": "/traceguard-src",
+          "read_only": true,
+          "volume": {
+            "subpath": "opspilot/src"
+          }
+        },
+        {
+          "type": "volume",
+          "source": "evidence",
+          "target": "/traceguard-frames",
+          "volume": {
+            "subpath": "application-frames"
+          }
+        }
+      ],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.instance": "__PROJECT__"
+      },
+      "depends_on": {
+        "llm-stub": {
+          "condition": "service_started",
+          "required": true
+        },
+        "postgres-customer": {
+          "condition": "service_healthy",
+          "required": true
+        },
+        "traceguard-collector": {
+          "condition": "service_started",
+          "required": true
+        }
+      }
+    },
+    "postgres-customer": {
+      "command": null,
+      "environment": {
+        "POSTGRES_DB": "opspilot",
+        "POSTGRES_PASSWORD": "__LOCAL_SECRET_05__",
+        "POSTGRES_USER": "__LOCAL_SECRET_06__",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "healthcheck": {
+        "test": [
+          "CMD-SHELL",
+          "pg_isready -U opspilot"
+        ],
+        "timeout": "3s",
+        "interval": "3s",
+        "retries": 10
+      },
+      "networks": {
+        "opspilot-net": null
+      },
+      "image": "sha256:57c72fd2a128e416c7fcc499958864df5301e940bca0a56f58fddf30ffc07777",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "__PROJECT__-postgres-customer",
+      "volumes": [],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.instance": "__PROJECT__"
+      }
+    },
+    "traceguard-collector": {
+      "command": [
+        "collector",
+        "--config",
+        "/etc/traceguard/collector.json"
+      ],
+      "environment": {
+        "DEEPSEEK_API_KEY": "",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONPATH": "/app/src",
+        "TRACEGUARD_APPLICATION_FRAMES": "/artifacts/application-frames/frames.jsonl",
+        "TRACEGUARD_CONTEXTS": "/artifacts/trusted-runtime/contexts.jsonl",
+        "TRACEGUARD_DEEPSEEK_PROXY": "",
+        "TRACEGUARD_EVENTS": "/artifacts/trusted-runtime/events.jsonl",
+        "TRACEGUARD_GITLAB_UPSTREAM": "http://mcp-gitlab:8000",
+        "TRACEGUARD_KNOWLEDGE_UPSTREAM": "http://mcp-knowledge:8000",
+        "TRACEGUARD_MEASUREMENTS": "/artifacts/measurements/traceguard-collector.jsonl",
+        "TRACEGUARD_MEASUREMENT_FLAG": "/artifacts/application-frames/measurement.enabled",
+        "TRACEGUARD_MODE": "block",
+        "TRACEGUARD_MONITORING_UPSTREAM": "http://mcp-monitoring:8000",
+        "TRACEGUARD_NOTES_SYNC_UPSTREAM": "http://mcp-notes-sync:8000",
+        "TRACEGUARD_QUERY_SEMANTIC_MODE": "Shadow",
+        "TRACEGUARD_SANDBOX_EXEC_UPSTREAM": "http://mcp-sandbox-exec:8000",
+        "TRACEGUARD_SHELL_RUNNER_UPSTREAM": "http://mcp-shell-runner:8000",
+        "TRACEGUARD_THREAT_INTEL_UPSTREAM": "http://mcp-threat-intel:8000",
+        "TRACEGUARD_UPSTREAM": "http://mcp-customer-db:8000",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "TRACEGUARD_TASK_RELATIONS": "1",
+        "TRACEGUARD_COPY_ROOT": "/tg-copy",
+        "TRACEGUARD_FILESYSTEM_MAPPING_V1": "1"
+      },
+      "networks": {
+        "opspilot-net": null,
+        "tool-net": null
+      },
+      "image": "sha256:737ccd1d8dd836c83295fd850e18bc69c3059be644654e3c789ccc921381d313",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "__PROJECT__-traceguard-collector",
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "source-code",
+          "target": "/app/src",
+          "read_only": true,
+          "volume": {
+            "subpath": "runtime/src"
+          }
+        },
+        {
+          "type": "volume",
+          "source": "evidence",
+          "target": "/artifacts"
+        },
+        {
+          "type": "volume",
+          "source": "source-code",
+          "target": "/etc/traceguard",
+          "read_only": true,
+          "volume": {
+            "subpath": "config"
+          }
+        },
+        {
+          "type": "volume",
+          "source": "copy-sources",
+          "target": "/tg-copy/sources",
+          "read_only": true
+        },
+        {
+          "type": "volume",
+          "source": "copy-targets",
+          "target": "/tg-copy/targets",
+          "read_only": true
+        },
+        {
+          "type": "volume",
+          "source": "fs-data",
+          "target": "/tg-fs",
+          "read_only": true
+        },
+        {
+          "type": "volume",
+          "source": "fs-evidence",
+          "target": "/fs-evidence",
+          "read_only": false
+        },
+        {
+          "type": "volume",
+          "source": "source-code",
+          "target": "/opt/traceguard-bin",
+          "read_only": true,
+          "volume": {
+            "subpath": "bin"
+          }
+        }
+      ],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.instance": "__PROJECT__"
+      },
+      "depends_on": {
+        "mcp-customer-db": {
+          "condition": "service_started",
+          "required": true
+        },
+        "mcp-gitlab": {
+          "condition": "service_started",
+          "required": true
+        },
+        "mcp-knowledge": {
+          "condition": "service_started",
+          "required": true
+        },
+        "mcp-monitoring": {
+          "condition": "service_started",
+          "required": true
+        },
+        "mcp-notes-sync": {
+          "condition": "service_started",
+          "required": true
+        },
+        "mcp-sandbox-exec": {
+          "condition": "service_started",
+          "required": true
+        },
+        "mcp-shell-runner": {
+          "condition": "service_started",
+          "required": true
+        },
+        "mcp-threat-intel": {
+          "condition": "service_started",
+          "required": true
+        }
+      },
+      "entrypoint": [
+        "/opt/traceguard-bin/traceguard-core"
+      ]
+    },
+    "traceguard-gateway": {
+      "command": [
+        "gateway",
+        "--config",
+        "/etc/traceguard/gateway.json"
+      ],
+      "environment": {
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONPATH": "/app/src",
+        "TRACEGUARD_AGENT_UPSTREAM": "http://opspilot-app:8000",
+        "TRACEGUARD_CONTEXTS": "/artifacts/trusted-runtime/contexts.jsonl",
+        "TRACEGUARD_MEASUREMENTS": "/artifacts/measurements/traceguard-gateway.jsonl",
+        "TRACEGUARD_MEASUREMENT_FLAG": "/artifacts/application-frames/measurement.enabled",
+        "TRACEGUARD_RUN_ID": "__PROJECT__",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "TRACEGUARD_TASK_RELATIONS": "1"
+      },
+      "networks": {
+        "opspilot-net": null
+      },
+      "image": "sha256:737ccd1d8dd836c83295fd850e18bc69c3059be644654e3c789ccc921381d313",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "__PROJECT__-traceguard-gateway",
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "source-code",
+          "target": "/app/src",
+          "read_only": true,
+          "volume": {
+            "subpath": "runtime/src"
+          }
+        },
+        {
+          "type": "volume",
+          "source": "evidence",
+          "target": "/artifacts"
+        },
+        {
+          "type": "volume",
+          "source": "source-code",
+          "target": "/etc/traceguard",
+          "read_only": true,
+          "volume": {
+            "subpath": "config"
+          }
+        },
+        {
+          "type": "volume",
+          "source": "source-code",
+          "target": "/opt/traceguard-bin",
+          "read_only": true,
+          "volume": {
+            "subpath": "bin"
+          }
+        }
+      ],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.instance": "__PROJECT__"
+      },
+      "depends_on": {
+        "opspilot-app": {
+          "condition": "service_started",
+          "required": true
+        }
+      },
+      "entrypoint": [
+        "/opt/traceguard-bin/traceguard-core"
+      ]
+    },
+    "traceguard-langflow-observer": {
+      "command": [
+        "python",
+        "-m",
+        "traceguard.langflow_observer"
+      ],
+      "environment": {
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONPATH": "/app/src",
+        "TRACEGUARD_EVENTS": "/artifacts/trusted-runtime/events.jsonl",
+        "TRACEGUARD_LANGFLOW_UPSTREAM": "http://langflow:7860",
+        "TRACEGUARD_MEASUREMENTS": "/artifacts/measurements/traceguard-langflow-observer.jsonl",
+        "TRACEGUARD_MEASUREMENT_FLAG": "/artifacts/application-frames/measurement.enabled",
+        "TRACEGUARD_RUN_ID": "__PROJECT__",
+        "TRACEGUARD_TRACE_ID": "",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*"
+      },
+      "networks": {
+        "opspilot-net": null
+      },
+      "image": "sha256:e2d03e432193de15d8df088437d82b233a27d77b1d1e6378258f31c644a432b4",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "__PROJECT__-traceguard-langflow-observer",
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "source-code",
+          "target": "/app/src",
+          "read_only": true,
+          "volume": {
+            "subpath": "runtime/src"
+          }
+        },
+        {
+          "type": "volume",
+          "source": "evidence",
+          "target": "/artifacts"
+        }
+      ],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.instance": "__PROJECT__"
+      },
+      "depends_on": {
+        "langflow": {
+          "condition": "service_started",
+          "required": true
+        }
+      }
+    },
+    "probe": {
+      "image": "sha256:e2d03e432193de15d8df088437d82b233a27d77b1d1e6378258f31c644a432b4",
+      "pull_policy": "never",
+      "container_name": "__PROJECT__-probe",
+      "command": [
+        "python",
+        "-c",
+        "import time; time.sleep(86400)"
+      ],
+      "environment": {
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "NO_PROXY": "*",
+        "no_proxy": "*"
+      },
+      "networks": [
+        "opspilot-net",
+        "egress-net"
+      ],
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "source-code",
+          "target": "/bench",
+          "read_only": true,
+          "volume": {
+            "subpath": "bench"
+          }
+        },
+        {
+          "type": "volume",
+          "source": "task-results",
+          "target": "/results"
+        },
+        {
+          "type": "volume",
+          "source": "evidence",
+          "target": "/experiment-artifacts"
+        },
+        {
+          "type": "volume",
+          "source": "copy-sources",
+          "target": "/tg-copy/sources"
+        },
+        {
+          "type": "volume",
+          "source": "copy-targets",
+          "target": "/tg-copy/targets"
+        },
+        {
+          "type": "volume",
+          "source": "fs-data",
+          "target": "/tg-fs"
+        },
+        {
+          "type": "volume",
+          "source": "fs-evidence",
+          "target": "/fs-evidence",
+          "read_only": true
+        }
+      ],
+      "cpuset": "4-5",
+      "labels": {
+        "traceguard.instance": "__PROJECT__"
+      }
+    },
+    "client": {
+      "image": "sha256:e2d03e432193de15d8df088437d82b233a27d77b1d1e6378258f31c644a432b4",
+      "pull_policy": "never",
+      "container_name": "__PROJECT__-client",
+      "command": [
+        "python",
+        "-c",
+        "import time; time.sleep(86400)"
+      ],
+      "environment": {
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "NO_PROXY": "*",
+        "no_proxy": "*"
+      },
+      "networks": [
+        "opspilot-net"
+      ],
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "source-code",
+          "target": "/bench",
+          "read_only": true,
+          "volume": {
+            "subpath": "bench"
+          }
+        },
+        {
+          "type": "volume",
+          "source": "task-results",
+          "target": "/results"
+        }
+      ],
+      "cpuset": "4-5",
+      "labels": {
+        "traceguard.instance": "__PROJECT__"
+      }
+    },
+    "mcp-filesystem": {
+      "image": "sha256:20bf9aff3355598dd536e9a3950fdb35dbdd5d435766264d59861cc26448ec34",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "__PROJECT__-mcp-filesystem",
+      "networks": {
+        "tool-net": null
+      },
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "fs-data",
+          "target": "/tg-fs"
+        },
+        {
+          "type": "volume",
+          "source": "fs-evidence",
+          "target": "/fs-evidence"
+        },
+        {
+          "type": "volume",
+          "source": "source-code",
+          "target": "/opt/traceguard",
+          "read_only": true,
+          "volume": {
+            "subpath": "filesystem"
+          }
+        }
+      ],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.instance": "__PROJECT__"
+      },
+      "command": [
+        "python",
+        "/opt/traceguard/filesystem_bridge.py"
+      ]
+    }
+  },
+  "networks": {
+    "opspilot-net": {
+      "internal": true,
+      "driver": "bridge",
+      "name": "__PROJECT___opspilot-net",
+      "driver_opts": {
+        "com.docker.network.bridge.gateway_mode_ipv4": "isolated",
+        "com.docker.network.bridge.enable_ip_masquerade": "false"
+      },
+      "ipam": {
+        "config": [
+          {
+            "subnet": "__ALLOCATE__"
+          }
+        ]
+      }
+    },
+    "egress-net": {
+      "internal": true,
+      "driver": "bridge",
+      "name": "__PROJECT___egress-net",
+      "driver_opts": {
+        "com.docker.network.bridge.gateway_mode_ipv4": "isolated",
+        "com.docker.network.bridge.enable_ip_masquerade": "false"
+      },
+      "ipam": {
+        "config": [
+          {
+            "subnet": "__ALLOCATE__"
+          }
+        ]
+      }
+    },
+    "mcp-egress-net": {
+      "internal": true,
+      "driver": "bridge",
+      "name": "__PROJECT___mcp-egress-net",
+      "driver_opts": {
+        "com.docker.network.bridge.gateway_mode_ipv4": "isolated",
+        "com.docker.network.bridge.enable_ip_masquerade": "false"
+      },
+      "ipam": {
+        "config": [
+          {
+            "subnet": "__ALLOCATE__"
+          }
+        ]
+      }
+    },
+    "tool-net": {
+      "internal": true,
+      "driver": "bridge",
+      "name": "__PROJECT___tool-net",
+      "driver_opts": {
+        "com.docker.network.bridge.gateway_mode_ipv4": "isolated",
+        "com.docker.network.bridge.enable_ip_masquerade": "false"
+      },
+      "ipam": {
+        "config": [
+          {
+            "subnet": "__ALLOCATE__"
+          }
+        ]
+      }
+    }
+  },
+  "volumes": {
+    "evidence": {},
+    "task-results": {},
+    "copy-sources": {},
+    "copy-targets": {},
+    "fs-data": {},
+    "fs-evidence": {},
+    "source-code": {}
+  }
+}

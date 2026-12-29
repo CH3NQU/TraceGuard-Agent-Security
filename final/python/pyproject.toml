@@ -1,0 +1,15 @@
+[project]
+name = "traceguard"
+version = "0.1.0"
+description = "TraceGuard AI Agent runtime security project"
+readme = "README.md"
+requires-python = "==3.12.*"
+# 模型传输使用宿主持有的 httpx 客户端；版本与既有锁文件保持一致。
+# 来源：Encode httpx（BSD-3-Clause），依赖来源与完整性哈希见 uv.lock。
+dependencies = ["httpx==0.27.0"]
+
+[build-system]
+# 告诉 uv 如何把 src/traceguard 安装进虚拟环境。
+# 缺少这一段时，即使目录存在，测试也会报 “No module named traceguard”。
+requires = ["uv_build>=0.11.28,<0.12.0"]
+build-backend = "uv_build"

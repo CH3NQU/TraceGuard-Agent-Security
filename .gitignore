@@ -1,0 +1,52 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+/final/python/ui/.vite/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE and OS
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated data and reports
+/final/rust/artifacts/
+/final/rust/target/
+*.pcap
+*.pcapng
+
+# Local competition state; binaries restored from bundles
+/final/.local/
+/final/.maintenance/
+/final/var/
+/final/dependencies/node/bin/node
+/final/dependencies/toolnode-runtime.tar
+/competition/agent-range/
+/runtime/
+
+# Private local inputs and exports
+/competition/*.zip
+/competition/*.docx
+/final/services/
+/final/scripts/experiments/inputs/official/
+/final/scripts/experiments/inputs/history-prefix.*
+/final/scripts/experiments/inputs/normal-input.jsonl
+/TraceGuard-results/
+/TraceGuard-runtime*.tar
+*.p12
+*.pfx

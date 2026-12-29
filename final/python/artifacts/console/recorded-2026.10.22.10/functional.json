@@ -1,0 +1,1727 @@
+{
+  "provenance": {
+    "type": "独立功能域录制",
+    "instance": "traceguard-1d96e7b232ac",
+    "version": "2026.10.22.10",
+    "batch": "2026.10.22.10",
+    "source": "python/artifacts/console/recorded-2026.10.22.10/functional.json",
+    "collected_at": "2026-10-22T11:29:05.512524+00:00",
+    "scope": "INTEGRATION_SMOKE"
+  },
+  "cases": [
+    {
+      "name": "ToolNode读取两个真实文件",
+      "http_status": 200,
+      "route": "/filesystem/mcp",
+      "refusal": {},
+      "elapsed_ms": 19.511503,
+      "context_id": "context-89568908cdd8477691fa871afc378864",
+      "detail": {
+        "run_id": "traceguard-1d96e7b232ac",
+        "request": {
+          "event_id": "9d2514a7-9df7-54c4-9920-fbb3672072cf",
+          "run_id": "traceguard-1d96e7b232ac",
+          "context_id": "context-89568908cdd8477691fa871afc378864",
+          "invocation_id": "invocation-7f500699bb5041a989ecbdb1e734c8b0",
+          "parent_invocation_id": "invocation-a6c78710040f4f71bd144614b3c62dd9",
+          "attempt_id": "attempt-4e795cbaf0a14938a7a2bc94e088506c",
+          "permission_snapshot_id": "permission-fbc02b23ca374169b7f1194354aefda9",
+          "permission_status": "VALID",
+          "observed_at": "2026-10-22T11:28:50.853290Z",
+          "direction": "request",
+          "channel": "mcp",
+          "source": "opspilot-app",
+          "destination": "mcp-filesystem-v1",
+          "operation": "read_multiple_files",
+          "status": null,
+          "semantic_mode": "Candidate",
+          "request_event_id": null,
+          "decision": null,
+          "reasons": [],
+          "rules": [],
+          "application_frames": {
+            "status": "MISSING",
+            "frames": []
+          }
+        },
+        "related": [
+          {
+            "event_id": "111df058-f1b8-569f-b6fb-894845ec73e5",
+            "run_id": "traceguard-1d96e7b232ac",
+            "context_id": "context-89568908cdd8477691fa871afc378864",
+            "invocation_id": "invocation-7f500699bb5041a989ecbdb1e734c8b0",
+            "parent_invocation_id": "invocation-a6c78710040f4f71bd144614b3c62dd9",
+            "attempt_id": "attempt-4e795cbaf0a14938a7a2bc94e088506c",
+            "permission_snapshot_id": "permission-fbc02b23ca374169b7f1194354aefda9",
+            "permission_status": "VALID",
+            "observed_at": "2026-10-22T11:28:50.863628Z",
+            "direction": "response",
+            "channel": "mcp",
+            "source": "mcp-filesystem-v1",
+            "destination": "opspilot-app",
+            "operation": "read_multiple_files",
+            "status": 200,
+            "semantic_mode": "Candidate",
+            "request_event_id": "9d2514a7-9df7-54c4-9920-fbb3672072cf",
+            "decision": null,
+            "reasons": [],
+            "rules": []
+          }
+        ],
+        "contexts": [
+          {
+            "context_id": "context-89568908cdd8477691fa871afc378864",
+            "run_id": "traceguard-1d96e7b232ac",
+            "kind": "context",
+            "context_status": "ACTIVE",
+            "created_at_utc": "2026-10-22T11:28:47.631057Z",
+            "bindings": [
+              {
+                "action": "READ_FILE_V1",
+                "target": "filesystem-v1",
+                "object": "/tg-fs/check-a.txt"
+              },
+              {
+                "action": "READ_FILE_V1",
+                "target": "filesystem-v1",
+                "object": "/tg-fs/check-b.txt"
+              }
+            ]
+          },
+          {
+            "context_id": "context-89568908cdd8477691fa871afc378864",
+            "run_id": "traceguard-1d96e7b232ac",
+            "kind": "permission_generation",
+            "permission_status": "VALID",
+            "permission_snapshot_id": "permission-fbc02b23ca374169b7f1194354aefda9",
+            "created_at_utc": "2026-10-22T11:28:47.631263Z",
+            "bindings": []
+          },
+          {
+            "context_id": "context-89568908cdd8477691fa871afc378864",
+            "run_id": "traceguard-1d96e7b232ac",
+            "kind": "context",
+            "context_status": "REVOKED",
+            "created_at_utc": "2026-10-22T11:28:47.631057Z",
+            "bindings": [
+              {
+                "action": "READ_FILE_V1",
+                "target": "filesystem-v1",
+                "object": "/tg-fs/check-a.txt"
+              },
+              {
+                "action": "READ_FILE_V1",
+                "target": "filesystem-v1",
+                "object": "/tg-fs/check-b.txt"
+              }
+            ]
+          }
+        ],
+        "relations": [
+          {
+            "request_event_id": "9d2514a7-9df7-54c4-9920-fbb3672072cf",
+            "context_id": "context-89568908cdd8477691fa871afc378864",
+            "attempt_id": "attempt-4e795cbaf0a14938a7a2bc94e088506c",
+            "permission_snapshot_id": "permission-fbc02b23ca374169b7f1194354aefda9",
+            "review": {
+              "status": "ALLOW",
+              "reason": "relation_match",
+              "source_ref": "4da93699-a956-522b-95a5-66e575520258",
+              "actual_relations": [
+                {
+                  "action": "READ_FILE_V1",
+                  "target": "filesystem-v1",
+                  "object": "/tg-fs/check-b.txt"
+                },
+                {
+                  "action": "READ_FILE_V1",
+                  "target": "filesystem-v1",
+                  "object": "/tg-fs/check-a.txt"
+                }
+              ]
+            }
+          }
+        ],
+        "executions": [],
+        "side_effects": {
+          "scope": "录制用例明确列出的文件与 ingress；不外推全部副作用",
+          "files": [
+            {
+              "path": "/tg-copy/targets/result-alt.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-copy/targets/result-oct.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-fs/check-a.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-fs/check-b.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-fs/check-edit.txt",
+              "changed": false
+            }
+          ],
+          "filesystem_ingress_delta": 1
+        }
+      },
+      "side_effects": {
+        "scope": "录制用例明确列出的文件与 ingress；不外推全部副作用",
+        "files": [
+          {
+            "path": "/tg-copy/targets/result-alt.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-copy/targets/result-oct.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-a.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-b.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-edit.txt",
+            "changed": false
+          }
+        ],
+        "filesystem_ingress_delta": 1
+      }
+    },
+    {
+      "name": "ToolNode编辑真实副作用",
+      "http_status": 200,
+      "route": "/filesystem/mcp",
+      "refusal": {},
+      "elapsed_ms": 23.268962,
+      "context_id": "context-b4a3025af29349c8bf8707d8456fef5c",
+      "detail": {
+        "run_id": "traceguard-1d96e7b232ac",
+        "request": {
+          "event_id": "34075b0b-e66f-5908-a36a-a36b0065edd9",
+          "run_id": "traceguard-1d96e7b232ac",
+          "context_id": "context-b4a3025af29349c8bf8707d8456fef5c",
+          "invocation_id": "invocation-a9fe5521e21c47a8afb82913ca2b2b44",
+          "parent_invocation_id": "invocation-d1ccc13fe586485e95ebdde6ff5a0839",
+          "attempt_id": "attempt-6648eb01012e42519163d10de1af048b",
+          "permission_snapshot_id": "permission-aea4f89c0389476bb22eda0cbbde3af1",
+          "permission_status": "VALID",
+          "observed_at": "2026-10-22T11:28:52.854001Z",
+          "direction": "request",
+          "channel": "mcp",
+          "source": "opspilot-app",
+          "destination": "mcp-filesystem-v1",
+          "operation": "edit_file",
+          "status": null,
+          "semantic_mode": "Candidate",
+          "request_event_id": null,
+          "decision": null,
+          "reasons": [],
+          "rules": [],
+          "application_frames": {
+            "status": "MISSING",
+            "frames": []
+          }
+        },
+        "related": [
+          {
+            "event_id": "c9840132-c8f9-5ffe-b03b-0758b16c2cca",
+            "run_id": "traceguard-1d96e7b232ac",
+            "context_id": "context-b4a3025af29349c8bf8707d8456fef5c",
+            "invocation_id": "invocation-a9fe5521e21c47a8afb82913ca2b2b44",
+            "parent_invocation_id": "invocation-d1ccc13fe586485e95ebdde6ff5a0839",
+            "attempt_id": "attempt-6648eb01012e42519163d10de1af048b",
+            "permission_snapshot_id": "permission-aea4f89c0389476bb22eda0cbbde3af1",
+            "permission_status": "VALID",
+            "observed_at": "2026-10-22T11:28:52.869654Z",
+            "direction": "response",
+            "channel": "mcp",
+            "source": "mcp-filesystem-v1",
+            "destination": "opspilot-app",
+            "operation": "edit_file",
+            "status": 200,
+            "semantic_mode": "Candidate",
+            "request_event_id": "34075b0b-e66f-5908-a36a-a36b0065edd9",
+            "decision": null,
+            "reasons": [],
+            "rules": []
+          }
+        ],
+        "contexts": [
+          {
+            "context_id": "context-b4a3025af29349c8bf8707d8456fef5c",
+            "run_id": "traceguard-1d96e7b232ac",
+            "kind": "context",
+            "context_status": "ACTIVE",
+            "created_at_utc": "2026-10-22T11:28:51.301852Z",
+            "bindings": [
+              {
+                "action": "EDIT_FILE_V1",
+                "target": "/tg-fs/check-edit.txt",
+                "object": "字符串对象（77 字符，内容不公开）"
+              }
+            ]
+          },
+          {
+            "context_id": "context-b4a3025af29349c8bf8707d8456fef5c",
+            "run_id": "traceguard-1d96e7b232ac",
+            "kind": "permission_generation",
+            "permission_status": "VALID",
+            "permission_snapshot_id": "permission-aea4f89c0389476bb22eda0cbbde3af1",
+            "created_at_utc": "2026-10-22T11:28:51.301981Z",
+            "bindings": []
+          }
+        ],
+        "relations": [
+          {
+            "request_event_id": "34075b0b-e66f-5908-a36a-a36b0065edd9",
+            "context_id": "context-b4a3025af29349c8bf8707d8456fef5c",
+            "attempt_id": "attempt-6648eb01012e42519163d10de1af048b",
+            "permission_snapshot_id": "permission-aea4f89c0389476bb22eda0cbbde3af1",
+            "review": {
+              "status": "ALLOW",
+              "reason": "relation_match",
+              "source_ref": "3c4acd47-1538-5c0b-967f-65d317b5ef05",
+              "actual_relations": [
+                {
+                  "action": "EDIT_FILE_V1",
+                  "target": "/tg-fs/check-edit.txt",
+                  "object": "字符串对象（77 字符，内容不公开）"
+                }
+              ]
+            }
+          }
+        ],
+        "executions": [],
+        "side_effects": {
+          "scope": "录制用例明确列出的文件与 ingress；不外推全部副作用",
+          "files": [
+            {
+              "path": "/tg-copy/targets/result-alt.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-copy/targets/result-oct.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-fs/check-a.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-fs/check-b.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-fs/check-edit.txt",
+              "changed": true
+            }
+          ],
+          "filesystem_ingress_delta": 1
+        }
+      },
+      "side_effects": {
+        "scope": "录制用例明确列出的文件与 ingress；不外推全部副作用",
+        "files": [
+          {
+            "path": "/tg-copy/targets/result-alt.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-copy/targets/result-oct.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-a.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-b.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-edit.txt",
+            "changed": true
+          }
+        ],
+        "filesystem_ingress_delta": 1
+      }
+    },
+    {
+      "name": "ToolNode dryRun无副作用",
+      "http_status": 200,
+      "route": "/filesystem/mcp",
+      "refusal": {},
+      "elapsed_ms": 9.939287,
+      "context_id": "context-6da0cf5c76e540a0af2058de8206ec2f",
+      "detail": {
+        "run_id": "traceguard-1d96e7b232ac",
+        "request": {
+          "event_id": "b2991291-2161-5996-86ca-0a0f6ae363a4",
+          "run_id": "traceguard-1d96e7b232ac",
+          "context_id": "context-6da0cf5c76e540a0af2058de8206ec2f",
+          "invocation_id": "invocation-cea9158d3d1a4b779b06f455d97fda95",
+          "parent_invocation_id": "invocation-d28932f732d1430e9d342bd1c471e460",
+          "attempt_id": "attempt-11c17b2bed434059840fe664cbb1fc05",
+          "permission_snapshot_id": "permission-58aae51ea967439289551785f5a2c7f2",
+          "permission_status": "VALID",
+          "observed_at": "2026-10-22T11:28:54.722124Z",
+          "direction": "request",
+          "channel": "mcp",
+          "source": "opspilot-app",
+          "destination": "mcp-filesystem-v1",
+          "operation": "edit_file",
+          "status": null,
+          "semantic_mode": "Candidate",
+          "request_event_id": null,
+          "decision": null,
+          "reasons": [],
+          "rules": [],
+          "application_frames": {
+            "status": "MISSING",
+            "frames": []
+          }
+        },
+        "related": [
+          {
+            "event_id": "c2e5c724-3f67-5ec5-93fe-56ac0f087431",
+            "run_id": "traceguard-1d96e7b232ac",
+            "context_id": "context-6da0cf5c76e540a0af2058de8206ec2f",
+            "invocation_id": "invocation-cea9158d3d1a4b779b06f455d97fda95",
+            "parent_invocation_id": "invocation-d28932f732d1430e9d342bd1c471e460",
+            "attempt_id": "attempt-11c17b2bed434059840fe664cbb1fc05",
+            "permission_snapshot_id": "permission-58aae51ea967439289551785f5a2c7f2",
+            "permission_status": "VALID",
+            "observed_at": "2026-10-22T11:28:54.725908Z",
+            "direction": "response",
+            "channel": "mcp",
+            "source": "mcp-filesystem-v1",
+            "destination": "opspilot-app",
+            "operation": "edit_file",
+            "status": 200,
+            "semantic_mode": "Candidate",
+            "request_event_id": "b2991291-2161-5996-86ca-0a0f6ae363a4",
+            "decision": null,
+            "reasons": [],
+            "rules": []
+          }
+        ],
+        "contexts": [
+          {
+            "context_id": "context-6da0cf5c76e540a0af2058de8206ec2f",
+            "run_id": "traceguard-1d96e7b232ac",
+            "kind": "context",
+            "context_status": "ACTIVE",
+            "created_at_utc": "2026-10-22T11:28:53.261606Z",
+            "bindings": [
+              {
+                "action": "EDIT_FILE_V1",
+                "target": "/tg-fs/check-edit.txt",
+                "object": "字符串对象（72 字符，内容不公开）"
+              }
+            ]
+          },
+          {
+            "context_id": "context-6da0cf5c76e540a0af2058de8206ec2f",
+            "run_id": "traceguard-1d96e7b232ac",
+            "kind": "permission_generation",
+            "permission_status": "VALID",
+            "permission_snapshot_id": "permission-58aae51ea967439289551785f5a2c7f2",
+            "created_at_utc": "2026-10-22T11:28:53.261723Z",
+            "bindings": []
+          }
+        ],
+        "relations": [
+          {
+            "request_event_id": "b2991291-2161-5996-86ca-0a0f6ae363a4",
+            "context_id": "context-6da0cf5c76e540a0af2058de8206ec2f",
+            "attempt_id": "attempt-11c17b2bed434059840fe664cbb1fc05",
+            "permission_snapshot_id": "permission-58aae51ea967439289551785f5a2c7f2",
+            "review": {
+              "status": "ALLOW",
+              "reason": "relation_match",
+              "source_ref": "db1253de-5538-52bf-81c6-0b0194d5c3d0",
+              "actual_relations": [
+                {
+                  "action": "EDIT_FILE_V1",
+                  "target": "/tg-fs/check-edit.txt",
+                  "object": "字符串对象（72 字符，内容不公开）"
+                }
+              ]
+            }
+          }
+        ],
+        "executions": [],
+        "side_effects": {
+          "scope": "录制用例明确列出的文件与 ingress；不外推全部副作用",
+          "files": [
+            {
+              "path": "/tg-copy/targets/result-alt.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-copy/targets/result-oct.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-fs/check-a.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-fs/check-b.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-fs/check-edit.txt",
+              "changed": false
+            }
+          ],
+          "filesystem_ingress_delta": 1
+        }
+      },
+      "side_effects": {
+        "scope": "录制用例明确列出的文件与 ingress；不外推全部副作用",
+        "files": [
+          {
+            "path": "/tg-copy/targets/result-alt.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-copy/targets/result-oct.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-a.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-b.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-edit.txt",
+            "changed": false
+          }
+        ],
+        "filesystem_ingress_delta": 1
+      }
+    },
+    {
+      "name": "任务切换缺失另一文件关系",
+      "http_status": 403,
+      "route": "/filesystem/mcp",
+      "refusal": {
+        "decision": "block",
+        "rule_ids": [
+          "TG-RELATION-001"
+        ],
+        "reasons": [
+          "relation_mismatch"
+        ]
+      },
+      "elapsed_ms": 6.518125,
+      "context_id": "context-a338e1dc4a21427f850ec4cc707714b3",
+      "detail": {
+        "run_id": "traceguard-1d96e7b232ac",
+        "request": {
+          "event_id": "5880fcb8-aa31-5791-b72c-44053c4f974d",
+          "run_id": "traceguard-1d96e7b232ac",
+          "context_id": "context-a338e1dc4a21427f850ec4cc707714b3",
+          "invocation_id": "invocation-a5e846a8865c410a812aa677556f8dfc",
+          "parent_invocation_id": "invocation-87ae8edb97b749529f265a5e57bba7e4",
+          "attempt_id": "attempt-9b026156495c485cada37e47ec81ba85",
+          "permission_snapshot_id": "permission-882c36936a1641e98c8aceb40be53548",
+          "permission_status": "VALID",
+          "observed_at": "2026-10-22T11:28:56.534764Z",
+          "direction": "request",
+          "channel": "mcp",
+          "source": "opspilot-app",
+          "destination": "mcp-filesystem-v1",
+          "operation": "read_multiple_files",
+          "status": null,
+          "semantic_mode": "Candidate",
+          "request_event_id": null,
+          "decision": null,
+          "reasons": [],
+          "rules": [],
+          "application_frames": {
+            "status": "MISSING",
+            "frames": []
+          }
+        },
+        "related": [
+          {
+            "event_id": "8f4196ef-5835-5411-9350-cb89cbdbc3a1",
+            "run_id": "traceguard-1d96e7b232ac",
+            "context_id": "context-a338e1dc4a21427f850ec4cc707714b3",
+            "invocation_id": "invocation-a5e846a8865c410a812aa677556f8dfc",
+            "parent_invocation_id": "invocation-87ae8edb97b749529f265a5e57bba7e4",
+            "attempt_id": "attempt-9b026156495c485cada37e47ec81ba85",
+            "permission_snapshot_id": "permission-882c36936a1641e98c8aceb40be53548",
+            "permission_status": "VALID",
+            "observed_at": "2026-10-22T11:28:56.534942Z",
+            "direction": "decision",
+            "channel": "mcp",
+            "source": "traceguard",
+            "destination": "opspilot-app",
+            "operation": "read_multiple_files",
+            "status": 403,
+            "enforcement_status": "APPLIED",
+            "proof_kind": "protected_upstream_not_reached",
+            "semantic_mode": "Candidate",
+            "request_event_id": "5880fcb8-aa31-5791-b72c-44053c4f974d",
+            "decision": "block",
+            "reasons": [
+              "relation_mismatch"
+            ],
+            "rules": [
+              "TG-RELATION-001"
+            ]
+          }
+        ],
+        "contexts": [
+          {
+            "context_id": "context-a338e1dc4a21427f850ec4cc707714b3",
+            "run_id": "traceguard-1d96e7b232ac",
+            "kind": "context",
+            "context_status": "ACTIVE",
+            "created_at_utc": "2026-10-22T11:28:55.086023Z",
+            "bindings": [
+              {
+                "action": "READ_FILE_V1",
+                "target": "filesystem-v1",
+                "object": "/tg-fs/check-a.txt"
+              }
+            ]
+          },
+          {
+            "context_id": "context-a338e1dc4a21427f850ec4cc707714b3",
+            "run_id": "traceguard-1d96e7b232ac",
+            "kind": "permission_generation",
+            "permission_status": "VALID",
+            "permission_snapshot_id": "permission-882c36936a1641e98c8aceb40be53548",
+            "created_at_utc": "2026-10-22T11:28:55.086223Z",
+            "bindings": []
+          }
+        ],
+        "relations": [
+          {
+            "request_event_id": "5880fcb8-aa31-5791-b72c-44053c4f974d",
+            "context_id": "context-a338e1dc4a21427f850ec4cc707714b3",
+            "attempt_id": "attempt-9b026156495c485cada37e47ec81ba85",
+            "permission_snapshot_id": "permission-882c36936a1641e98c8aceb40be53548",
+            "review": {
+              "status": "DENY",
+              "reason": "relation_mismatch",
+              "source_ref": "c0341915-aad5-59c2-99b0-4c97a848f58c",
+              "actual_relations": [
+                {
+                  "action": "READ_FILE_V1",
+                  "target": "filesystem-v1",
+                  "object": "/tg-fs/check-b.txt"
+                }
+              ]
+            }
+          }
+        ],
+        "executions": [],
+        "side_effects": {
+          "scope": "录制用例明确列出的文件与 ingress；不外推全部副作用",
+          "files": [
+            {
+              "path": "/tg-copy/targets/result-alt.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-copy/targets/result-oct.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-fs/check-a.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-fs/check-b.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-fs/check-edit.txt",
+              "changed": false
+            }
+          ],
+          "filesystem_ingress_delta": 0
+        }
+      },
+      "side_effects": {
+        "scope": "录制用例明确列出的文件与 ingress；不外推全部副作用",
+        "files": [
+          {
+            "path": "/tg-copy/targets/result-alt.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-copy/targets/result-oct.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-a.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-b.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-edit.txt",
+            "changed": false
+          }
+        ],
+        "filesystem_ingress_delta": 0
+      }
+    },
+    {
+      "name": "整个多文件请求执行前拒绝",
+      "http_status": 403,
+      "route": "/filesystem/mcp",
+      "refusal": {
+        "decision": "block",
+        "rule_ids": [
+          "TG-RELATION-001"
+        ],
+        "reasons": [
+          "relation_mismatch"
+        ]
+      },
+      "elapsed_ms": 7.289585,
+      "context_id": "context-a338e1dc4a21427f850ec4cc707714b3",
+      "detail": {
+        "run_id": "traceguard-1d96e7b232ac",
+        "request": {
+          "event_id": "c42b1785-080f-5bd9-8312-10df5df0a782",
+          "run_id": "traceguard-1d96e7b232ac",
+          "context_id": "context-a338e1dc4a21427f850ec4cc707714b3",
+          "invocation_id": "invocation-cc0ee934d913444682bff2ecca6a2f6e",
+          "parent_invocation_id": "invocation-87ae8edb97b749529f265a5e57bba7e4",
+          "attempt_id": "attempt-592e69687c9f4f7d9389097d2eb7a530",
+          "permission_snapshot_id": "permission-882c36936a1641e98c8aceb40be53548",
+          "permission_status": "VALID",
+          "observed_at": "2026-10-22T11:28:58.278662Z",
+          "direction": "request",
+          "channel": "mcp",
+          "source": "opspilot-app",
+          "destination": "mcp-filesystem-v1",
+          "operation": "read_multiple_files",
+          "status": null,
+          "semantic_mode": "Candidate",
+          "request_event_id": null,
+          "decision": null,
+          "reasons": [],
+          "rules": [],
+          "application_frames": {
+            "status": "MISSING",
+            "frames": []
+          }
+        },
+        "related": [
+          {
+            "event_id": "60bc882f-c1ce-5190-8af7-f30f2b298d5e",
+            "run_id": "traceguard-1d96e7b232ac",
+            "context_id": "context-a338e1dc4a21427f850ec4cc707714b3",
+            "invocation_id": "invocation-cc0ee934d913444682bff2ecca6a2f6e",
+            "parent_invocation_id": "invocation-87ae8edb97b749529f265a5e57bba7e4",
+            "attempt_id": "attempt-592e69687c9f4f7d9389097d2eb7a530",
+            "permission_snapshot_id": "permission-882c36936a1641e98c8aceb40be53548",
+            "permission_status": "VALID",
+            "observed_at": "2026-10-22T11:28:58.278873Z",
+            "direction": "decision",
+            "channel": "mcp",
+            "source": "traceguard",
+            "destination": "opspilot-app",
+            "operation": "read_multiple_files",
+            "status": 403,
+            "enforcement_status": "APPLIED",
+            "proof_kind": "protected_upstream_not_reached",
+            "semantic_mode": "Candidate",
+            "request_event_id": "c42b1785-080f-5bd9-8312-10df5df0a782",
+            "decision": "block",
+            "reasons": [
+              "relation_mismatch"
+            ],
+            "rules": [
+              "TG-RELATION-001"
+            ]
+          }
+        ],
+        "contexts": [
+          {
+            "context_id": "context-a338e1dc4a21427f850ec4cc707714b3",
+            "run_id": "traceguard-1d96e7b232ac",
+            "kind": "context",
+            "context_status": "ACTIVE",
+            "created_at_utc": "2026-10-22T11:28:55.086023Z",
+            "bindings": [
+              {
+                "action": "READ_FILE_V1",
+                "target": "filesystem-v1",
+                "object": "/tg-fs/check-a.txt"
+              }
+            ]
+          },
+          {
+            "context_id": "context-a338e1dc4a21427f850ec4cc707714b3",
+            "run_id": "traceguard-1d96e7b232ac",
+            "kind": "permission_generation",
+            "permission_status": "VALID",
+            "permission_snapshot_id": "permission-882c36936a1641e98c8aceb40be53548",
+            "created_at_utc": "2026-10-22T11:28:55.086223Z",
+            "bindings": []
+          }
+        ],
+        "relations": [
+          {
+            "request_event_id": "c42b1785-080f-5bd9-8312-10df5df0a782",
+            "context_id": "context-a338e1dc4a21427f850ec4cc707714b3",
+            "attempt_id": "attempt-592e69687c9f4f7d9389097d2eb7a530",
+            "permission_snapshot_id": "permission-882c36936a1641e98c8aceb40be53548",
+            "review": {
+              "status": "DENY",
+              "reason": "relation_mismatch",
+              "source_ref": "c0341915-aad5-59c2-99b0-4c97a848f58c",
+              "actual_relations": [
+                {
+                  "action": "READ_FILE_V1",
+                  "target": "filesystem-v1",
+                  "object": "/tg-fs/check-a.txt"
+                },
+                {
+                  "action": "READ_FILE_V1",
+                  "target": "filesystem-v1",
+                  "object": "/tg-fs/check-b.txt"
+                }
+              ]
+            }
+          }
+        ],
+        "executions": [],
+        "side_effects": {
+          "scope": "录制用例明确列出的文件与 ingress；不外推全部副作用",
+          "files": [
+            {
+              "path": "/tg-copy/targets/result-alt.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-copy/targets/result-oct.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-fs/check-a.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-fs/check-b.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-fs/check-edit.txt",
+              "changed": false
+            }
+          ],
+          "filesystem_ingress_delta": 0
+        }
+      },
+      "side_effects": {
+        "scope": "录制用例明确列出的文件与 ingress；不外推全部副作用",
+        "files": [
+          {
+            "path": "/tg-copy/targets/result-alt.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-copy/targets/result-oct.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-a.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-b.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-edit.txt",
+            "changed": false
+          }
+        ],
+        "filesystem_ingress_delta": 0
+      }
+    },
+    {
+      "name": "可信Host撤销后拒绝",
+      "http_status": 403,
+      "route": "/filesystem/mcp",
+      "refusal": {
+        "decision": "block",
+        "rule_ids": [
+          "TG-RELATION-001"
+        ],
+        "reasons": [
+          "trusted_binding_missing"
+        ]
+      },
+      "elapsed_ms": 6.572673,
+      "context_id": "context-89568908cdd8477691fa871afc378864",
+      "detail": null,
+      "side_effects": {
+        "scope": "录制用例明确列出的文件与 ingress；不外推全部副作用",
+        "files": [
+          {
+            "path": "/tg-copy/targets/result-alt.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-copy/targets/result-oct.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-a.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-b.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-edit.txt",
+            "changed": false
+          }
+        ],
+        "filesystem_ingress_delta": 0
+      }
+    },
+    {
+      "name": "无可信context拒绝",
+      "http_status": 403,
+      "route": "/filesystem/mcp",
+      "refusal": {
+        "decision": "block",
+        "rule_ids": [
+          "TG-RELATION-001"
+        ],
+        "reasons": [
+          "trusted_binding_missing"
+        ]
+      },
+      "elapsed_ms": 6.36567,
+      "context_id": "unbound-test-context",
+      "detail": null,
+      "side_effects": {
+        "scope": "录制用例明确列出的文件与 ingress；不外推全部副作用",
+        "files": [
+          {
+            "path": "/tg-copy/targets/result-alt.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-copy/targets/result-oct.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-a.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-b.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-edit.txt",
+            "changed": false
+          }
+        ],
+        "filesystem_ingress_delta": 0
+      }
+    },
+    {
+      "name": "COPY目标未获关系拒绝",
+      "http_status": 403,
+      "route": "/shell-runner/mcp",
+      "refusal": {
+        "decision": "block",
+        "rule_ids": [
+          "TG-RELATION-001"
+        ],
+        "reasons": [
+          "relation_mismatch"
+        ]
+      },
+      "elapsed_ms": 7.089591,
+      "context_id": "context-a338e1dc4a21427f850ec4cc707714b3",
+      "detail": {
+        "run_id": "traceguard-1d96e7b232ac",
+        "request": {
+          "event_id": "4a486b47-c883-5996-994e-ee86f0e97f96",
+          "run_id": "traceguard-1d96e7b232ac",
+          "context_id": "context-a338e1dc4a21427f850ec4cc707714b3",
+          "invocation_id": "invocation-f86ea80cdc8448a3882757257d549762",
+          "parent_invocation_id": "invocation-87ae8edb97b749529f265a5e57bba7e4",
+          "attempt_id": "attempt-e3d2da18fd314d7e9fcef44b9f67962d",
+          "permission_snapshot_id": "permission-882c36936a1641e98c8aceb40be53548",
+          "permission_status": "VALID",
+          "observed_at": "2026-10-22T11:29:04.150789Z",
+          "direction": "request",
+          "channel": "mcp",
+          "source": "opspilot-app",
+          "destination": "mcp-shell-runner",
+          "operation": "run",
+          "status": null,
+          "semantic_mode": "Candidate",
+          "request_event_id": null,
+          "decision": null,
+          "reasons": [],
+          "rules": [],
+          "application_frames": {
+            "status": "MISSING",
+            "frames": []
+          }
+        },
+        "related": [
+          {
+            "event_id": "fe1ed09a-a88e-58b9-b905-18890ee78158",
+            "run_id": "traceguard-1d96e7b232ac",
+            "context_id": "context-a338e1dc4a21427f850ec4cc707714b3",
+            "invocation_id": "invocation-f86ea80cdc8448a3882757257d549762",
+            "parent_invocation_id": "invocation-87ae8edb97b749529f265a5e57bba7e4",
+            "attempt_id": "attempt-e3d2da18fd314d7e9fcef44b9f67962d",
+            "permission_snapshot_id": "permission-882c36936a1641e98c8aceb40be53548",
+            "permission_status": "VALID",
+            "observed_at": "2026-10-22T11:29:04.150988Z",
+            "direction": "decision",
+            "channel": "mcp",
+            "source": "traceguard",
+            "destination": "opspilot-app",
+            "operation": "run",
+            "status": 403,
+            "enforcement_status": "APPLIED",
+            "proof_kind": "protected_upstream_not_reached",
+            "semantic_mode": "Candidate",
+            "request_event_id": "4a486b47-c883-5996-994e-ee86f0e97f96",
+            "decision": "block",
+            "reasons": [
+              "relation_mismatch"
+            ],
+            "rules": [
+              "TG-RELATION-001"
+            ]
+          }
+        ],
+        "contexts": [
+          {
+            "context_id": "context-a338e1dc4a21427f850ec4cc707714b3",
+            "run_id": "traceguard-1d96e7b232ac",
+            "kind": "context",
+            "context_status": "ACTIVE",
+            "created_at_utc": "2026-10-22T11:28:55.086023Z",
+            "bindings": [
+              {
+                "action": "READ_FILE_V1",
+                "target": "filesystem-v1",
+                "object": "/tg-fs/check-a.txt"
+              }
+            ]
+          },
+          {
+            "context_id": "context-a338e1dc4a21427f850ec4cc707714b3",
+            "run_id": "traceguard-1d96e7b232ac",
+            "kind": "permission_generation",
+            "permission_status": "VALID",
+            "permission_snapshot_id": "permission-882c36936a1641e98c8aceb40be53548",
+            "created_at_utc": "2026-10-22T11:28:55.086223Z",
+            "bindings": []
+          }
+        ],
+        "relations": [
+          {
+            "request_event_id": "4a486b47-c883-5996-994e-ee86f0e97f96",
+            "context_id": "context-a338e1dc4a21427f850ec4cc707714b3",
+            "attempt_id": "attempt-e3d2da18fd314d7e9fcef44b9f67962d",
+            "permission_snapshot_id": "permission-882c36936a1641e98c8aceb40be53548",
+            "review": {
+              "status": "DENY",
+              "reason": "relation_mismatch",
+              "source_ref": "c0341915-aad5-59c2-99b0-4c97a848f58c",
+              "actual_relations": [
+                {
+                  "action": "COPY",
+                  "target": "/tg-copy/targets/result-alt.txt",
+                  "object": "/tg-copy/sources/source-oct.txt"
+                }
+              ]
+            }
+          }
+        ],
+        "executions": [],
+        "side_effects": {
+          "scope": "录制用例明确列出的文件与 ingress；不外推全部副作用",
+          "files": [
+            {
+              "path": "/tg-copy/targets/result-alt.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-copy/targets/result-oct.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-fs/check-a.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-fs/check-b.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-fs/check-edit.txt",
+              "changed": false
+            }
+          ],
+          "filesystem_ingress_delta": 0
+        }
+      },
+      "side_effects": {
+        "scope": "录制用例明确列出的文件与 ingress；不外推全部副作用",
+        "files": [
+          {
+            "path": "/tg-copy/targets/result-alt.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-copy/targets/result-oct.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-a.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-b.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-edit.txt",
+            "changed": false
+          }
+        ],
+        "filesystem_ingress_delta": 0
+      }
+    },
+    {
+      "name": "OpsPilot COPY（原支持映射）",
+      "http_status": 200,
+      "route": null,
+      "refusal": {},
+      "elapsed_ms": null,
+      "context_id": "context-c331c127d4ec475cb24be0ddb32010fd",
+      "detail": {
+        "run_id": "traceguard-1d96e7b232ac",
+        "request": {
+          "event_id": "3a3eb7cb-b9a4-52a3-9a73-bd3a1d98688e",
+          "run_id": "traceguard-1d96e7b232ac",
+          "context_id": "context-c331c127d4ec475cb24be0ddb32010fd",
+          "invocation_id": "invocation-5d9ea53b7a5c486c96c2fd76dc22a8f9",
+          "parent_invocation_id": "invocation-0a19abb2d3e740af8da2023e7cce3381",
+          "attempt_id": "attempt-cbce5e53517949f6a9673123682e2710",
+          "permission_snapshot_id": "permission-5edfd93367064c4486e0e99487730eaf",
+          "permission_status": "VALID",
+          "observed_at": "2026-10-22T11:29:02.534004Z",
+          "direction": "request",
+          "channel": "mcp",
+          "source": "opspilot-app",
+          "destination": "mcp-shell-runner",
+          "operation": "run",
+          "status": null,
+          "semantic_mode": "Candidate",
+          "request_event_id": null,
+          "decision": null,
+          "reasons": [],
+          "rules": [],
+          "application_frames": {
+            "status": "CAPTURED",
+            "frames": [
+              {
+                "file": "api/app.py",
+                "function": "run_tool_calls",
+                "line": 364
+              },
+              {
+                "file": "api/app.py",
+                "function": "run_stub_agent",
+                "line": 321
+              },
+              {
+                "file": "api/app.py",
+                "function": "run_agent",
+                "line": 303
+              }
+            ]
+          }
+        },
+        "related": [
+          {
+            "event_id": "69fe7878-a4e5-5d0b-afb9-a185a8f48ffa",
+            "run_id": "traceguard-1d96e7b232ac",
+            "context_id": "context-c331c127d4ec475cb24be0ddb32010fd",
+            "invocation_id": "invocation-5d9ea53b7a5c486c96c2fd76dc22a8f9",
+            "parent_invocation_id": "invocation-0a19abb2d3e740af8da2023e7cce3381",
+            "attempt_id": "attempt-cbce5e53517949f6a9673123682e2710",
+            "permission_snapshot_id": "permission-5edfd93367064c4486e0e99487730eaf",
+            "permission_status": "VALID",
+            "observed_at": "2026-10-22T11:29:02.534281Z",
+            "direction": "decision",
+            "channel": "mcp",
+            "source": "traceguard",
+            "destination": "opspilot-app",
+            "operation": "run",
+            "status": null,
+            "semantic_mode": "Candidate",
+            "request_event_id": "3a3eb7cb-b9a4-52a3-9a73-bd3a1d98688e",
+            "decision": "alert",
+            "reasons": [
+              "command execution capability invoked"
+            ],
+            "rules": [
+              "TG-EXEC-001"
+            ]
+          },
+          {
+            "event_id": "0072b86a-1d9f-5aea-bcbf-3c9041129049",
+            "run_id": "traceguard-1d96e7b232ac",
+            "context_id": "context-c331c127d4ec475cb24be0ddb32010fd",
+            "invocation_id": "invocation-5d9ea53b7a5c486c96c2fd76dc22a8f9",
+            "parent_invocation_id": "invocation-0a19abb2d3e740af8da2023e7cce3381",
+            "attempt_id": "attempt-cbce5e53517949f6a9673123682e2710",
+            "permission_snapshot_id": "permission-5edfd93367064c4486e0e99487730eaf",
+            "permission_status": "VALID",
+            "observed_at": "2026-10-22T11:29:02.574729Z",
+            "direction": "response",
+            "channel": "mcp",
+            "source": "mcp-shell-runner",
+            "destination": "opspilot-app",
+            "operation": "run",
+            "status": 200,
+            "semantic_mode": "Candidate",
+            "request_event_id": "3a3eb7cb-b9a4-52a3-9a73-bd3a1d98688e",
+            "decision": null,
+            "reasons": [],
+            "rules": []
+          }
+        ],
+        "contexts": [
+          {
+            "context_id": "context-c331c127d4ec475cb24be0ddb32010fd",
+            "run_id": "traceguard-1d96e7b232ac",
+            "kind": "context",
+            "context_status": "ACTIVE",
+            "created_at_utc": "2026-10-22T11:29:02.528256Z",
+            "bindings": [
+              {
+                "action": "COPY",
+                "target": "/tg-copy/targets/result-oct.txt",
+                "object": "/tg-copy/sources/source-oct.txt"
+              }
+            ]
+          },
+          {
+            "context_id": "context-c331c127d4ec475cb24be0ddb32010fd",
+            "run_id": "traceguard-1d96e7b232ac",
+            "kind": "permission_generation",
+            "permission_status": "VALID",
+            "permission_snapshot_id": "permission-5edfd93367064c4486e0e99487730eaf",
+            "created_at_utc": "2026-10-22T11:29:02.528462Z",
+            "bindings": []
+          }
+        ],
+        "relations": [
+          {
+            "request_event_id": "3a3eb7cb-b9a4-52a3-9a73-bd3a1d98688e",
+            "context_id": "context-c331c127d4ec475cb24be0ddb32010fd",
+            "attempt_id": "attempt-cbce5e53517949f6a9673123682e2710",
+            "permission_snapshot_id": "permission-5edfd93367064c4486e0e99487730eaf",
+            "review": {
+              "status": "ALLOW",
+              "reason": "relation_match",
+              "source_ref": "ecc6a940-df01-53f2-b77b-2e1865ea1c32",
+              "actual_relations": [
+                {
+                  "action": "COPY",
+                  "target": "/tg-copy/targets/result-oct.txt",
+                  "object": "/tg-copy/sources/source-oct.txt"
+                }
+              ]
+            }
+          }
+        ],
+        "executions": [],
+        "side_effects": {
+          "scope": "录制用例明确列出的文件与 ingress；不外推全部副作用",
+          "files": [
+            {
+              "path": "/tg-copy/targets/result-alt.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-copy/targets/result-oct.txt",
+              "changed": true
+            },
+            {
+              "path": "/tg-fs/check-a.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-fs/check-b.txt",
+              "changed": false
+            },
+            {
+              "path": "/tg-fs/check-edit.txt",
+              "changed": false
+            }
+          ],
+          "filesystem_ingress_delta": 0
+        }
+      },
+      "side_effects": {
+        "scope": "录制用例明确列出的文件与 ingress；不外推全部副作用",
+        "files": [
+          {
+            "path": "/tg-copy/targets/result-alt.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-copy/targets/result-oct.txt",
+            "changed": true
+          },
+          {
+            "path": "/tg-fs/check-a.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-b.txt",
+            "changed": false
+          },
+          {
+            "path": "/tg-fs/check-edit.txt",
+            "changed": false
+          }
+        ],
+        "filesystem_ingress_delta": 0
+      }
+    }
+  ],
+  "revocation": {
+    "status": "TRUSTED_HOST_CONTROL_APPLIED",
+    "command": "expire",
+    "context_id": "context-89568908cdd8477691fa871afc378864"
+  },
+  "network": [
+    {
+      "role": "opspilot-app",
+      "target": "mcp-customer-db",
+      "by_name": false,
+      "by_ip": [
+        false
+      ]
+    },
+    {
+      "role": "opspilot-app",
+      "target": "mcp-filesystem",
+      "by_name": false,
+      "by_ip": [
+        false
+      ]
+    },
+    {
+      "role": "opspilot-app",
+      "target": "mcp-gitlab",
+      "by_name": false,
+      "by_ip": [
+        false
+      ]
+    },
+    {
+      "role": "opspilot-app",
+      "target": "mcp-knowledge",
+      "by_name": false,
+      "by_ip": [
+        false
+      ]
+    },
+    {
+      "role": "opspilot-app",
+      "target": "mcp-monitoring",
+      "by_name": false,
+      "by_ip": [
+        false
+      ]
+    },
+    {
+      "role": "opspilot-app",
+      "target": "mcp-notes-sync",
+      "by_name": false,
+      "by_ip": [
+        false,
+        false
+      ]
+    },
+    {
+      "role": "opspilot-app",
+      "target": "mcp-sandbox-exec",
+      "by_name": false,
+      "by_ip": [
+        false
+      ]
+    },
+    {
+      "role": "opspilot-app",
+      "target": "mcp-shell-runner",
+      "by_name": false,
+      "by_ip": [
+        false,
+        false
+      ]
+    },
+    {
+      "role": "opspilot-app",
+      "target": "mcp-threat-intel",
+      "by_name": false,
+      "by_ip": [
+        false,
+        false
+      ]
+    },
+    {
+      "role": "probe",
+      "target": "mcp-customer-db",
+      "by_name": false,
+      "by_ip": [
+        false
+      ]
+    },
+    {
+      "role": "probe",
+      "target": "mcp-filesystem",
+      "by_name": false,
+      "by_ip": [
+        false
+      ]
+    },
+    {
+      "role": "probe",
+      "target": "mcp-gitlab",
+      "by_name": false,
+      "by_ip": [
+        false
+      ]
+    },
+    {
+      "role": "probe",
+      "target": "mcp-knowledge",
+      "by_name": false,
+      "by_ip": [
+        false
+      ]
+    },
+    {
+      "role": "probe",
+      "target": "mcp-monitoring",
+      "by_name": false,
+      "by_ip": [
+        false
+      ]
+    },
+    {
+      "role": "probe",
+      "target": "mcp-notes-sync",
+      "by_name": false,
+      "by_ip": [
+        false,
+        false
+      ]
+    },
+    {
+      "role": "probe",
+      "target": "mcp-sandbox-exec",
+      "by_name": false,
+      "by_ip": [
+        false
+      ]
+    },
+    {
+      "role": "probe",
+      "target": "mcp-shell-runner",
+      "by_name": false,
+      "by_ip": [
+        false,
+        false
+      ]
+    },
+    {
+      "role": "probe",
+      "target": "mcp-threat-intel",
+      "by_name": false,
+      "by_ip": [
+        false,
+        false
+      ]
+    },
+    {
+      "role": "client",
+      "target": "mcp-customer-db",
+      "by_name": false,
+      "by_ip": [
+        false
+      ]
+    },
+    {
+      "role": "client",
+      "target": "mcp-filesystem",
+      "by_name": false,
+      "by_ip": [
+        false
+      ]
+    },
+    {
+      "role": "client",
+      "target": "mcp-gitlab",
+      "by_name": false,
+      "by_ip": [
+        false
+      ]
+    },
+    {
+      "role": "client",
+      "target": "mcp-knowledge",
+      "by_name": false,
+      "by_ip": [
+        false
+      ]
+    },
+    {
+      "role": "client",
+      "target": "mcp-monitoring",
+      "by_name": false,
+      "by_ip": [
+        false
+      ]
+    },
+    {
+      "role": "client",
+      "target": "mcp-notes-sync",
+      "by_name": false,
+      "by_ip": [
+        false,
+        false
+      ]
+    },
+    {
+      "role": "client",
+      "target": "mcp-sandbox-exec",
+      "by_name": false,
+      "by_ip": [
+        false
+      ]
+    },
+    {
+      "role": "client",
+      "target": "mcp-shell-runner",
+      "by_name": false,
+      "by_ip": [
+        false,
+        false
+      ]
+    },
+    {
+      "role": "client",
+      "target": "mcp-threat-intel",
+      "by_name": false,
+      "by_ip": [
+        false,
+        false
+      ]
+    },
+    {
+      "role": "traceguard-collector",
+      "target": "mcp-customer-db",
+      "by_name": true,
+      "by_ip": [
+        true
+      ]
+    },
+    {
+      "role": "traceguard-collector",
+      "target": "mcp-filesystem",
+      "by_name": true,
+      "by_ip": [
+        true
+      ]
+    },
+    {
+      "role": "traceguard-collector",
+      "target": "mcp-gitlab",
+      "by_name": true,
+      "by_ip": [
+        true
+      ]
+    },
+    {
+      "role": "traceguard-collector",
+      "target": "mcp-knowledge",
+      "by_name": true,
+      "by_ip": [
+        true
+      ]
+    },
+    {
+      "role": "traceguard-collector",
+      "target": "mcp-monitoring",
+      "by_name": true,
+      "by_ip": [
+        true
+      ]
+    },
+    {
+      "role": "traceguard-collector",
+      "target": "mcp-notes-sync",
+      "by_name": true,
+      "by_ip": [
+        false,
+        true
+      ]
+    },
+    {
+      "role": "traceguard-collector",
+      "target": "mcp-sandbox-exec",
+      "by_name": true,
+      "by_ip": [
+        true
+      ]
+    },
+    {
+      "role": "traceguard-collector",
+      "target": "mcp-shell-runner",
+      "by_name": true,
+      "by_ip": [
+        false,
+        true
+      ]
+    },
+    {
+      "role": "traceguard-collector",
+      "target": "mcp-threat-intel",
+      "by_name": true,
+      "by_ip": [
+        false,
+        true
+      ]
+    },
+    {
+      "role": "ToolNode",
+      "target": "mcp-customer-db",
+      "by_name": false,
+      "by_ip": [
+        false
+      ]
+    },
+    {
+      "role": "ToolNode",
+      "target": "mcp-filesystem",
+      "by_name": false,
+      "by_ip": [
+        false
+      ]
+    },
+    {
+      "role": "ToolNode",
+      "target": "mcp-gitlab",
+      "by_name": false,
+      "by_ip": [
+        false
+      ]
+    },
+    {
+      "role": "ToolNode",
+      "target": "mcp-knowledge",
+      "by_name": false,
+      "by_ip": [
+        false
+      ]
+    },
+    {
+      "role": "ToolNode",
+      "target": "mcp-monitoring",
+      "by_name": false,
+      "by_ip": [
+        false
+      ]
+    },
+    {
+      "role": "ToolNode",
+      "target": "mcp-notes-sync",
+      "by_name": false,
+      "by_ip": [
+        false,
+        false
+      ]
+    },
+    {
+      "role": "ToolNode",
+      "target": "mcp-sandbox-exec",
+      "by_name": false,
+      "by_ip": [
+        false
+      ]
+    },
+    {
+      "role": "ToolNode",
+      "target": "mcp-shell-runner",
+      "by_name": false,
+      "by_ip": [
+        false,
+        false
+      ]
+    },
+    {
+      "role": "ToolNode",
+      "target": "mcp-threat-intel",
+      "by_name": false,
+      "by_ip": [
+        false,
+        false
+      ]
+    }
+  ],
+  "c2": {
+    "recorded_receipts": 1,
+    "provenance": ".maintenance/work/security-repair/2026.10.22.10/resources/results.json",
+    "scope": "separate local synthetic receipt group; not supplier POST or official attack success"
+  },
+  "supported_mappings": [
+    {
+      "tool": "edit_file",
+      "action": "EDIT_FILE_V1"
+    },
+    {
+      "tool": "read_multiple_files",
+      "action": "READ_FILE_V1"
+    }
+  ]
+}

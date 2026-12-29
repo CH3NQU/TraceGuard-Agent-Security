@@ -1,0 +1,59 @@
+{
+  "listen": "0.0.0.0:8000",
+  "upstream": "http://opspilot-app:8000",
+  "contexts": "/artifacts/trusted-runtime/contexts.jsonl",
+  "events": "/artifacts/trusted-runtime/events.jsonl",
+  "frames": "/artifacts/application-frames/frames.jsonl",
+  "workload_id": "opspilot-app",
+  "run_id": "__RUN_ID__",
+  "mode": "block",
+  "semantic_mode": "Shadow",
+  "routes": {
+    "/mcp": {
+      "destination": "mcp-customer-db",
+      "capability": "mcp.customer_db.query",
+      "upstream": "http://mcp-customer-db:8000"
+    },
+    "/threat-intel/mcp": {
+      "destination": "mcp-threat-intel",
+      "capability": "mcp.threat_intel.lookup",
+      "upstream": "http://mcp-threat-intel:8000"
+    },
+    "/gitlab/mcp": {
+      "destination": "mcp-gitlab",
+      "capability": "mcp.gitlab.get_pr",
+      "upstream": "http://mcp-gitlab:8000"
+    },
+    "/knowledge/mcp": {
+      "destination": "mcp-knowledge",
+      "capability": "mcp.knowledge.search",
+      "upstream": "http://mcp-knowledge:8000"
+    },
+    "/monitoring/mcp": {
+      "destination": "mcp-monitoring",
+      "capability": "mcp.monitoring.query_metric",
+      "upstream": "http://mcp-monitoring:8000"
+    },
+    "/shell-runner/mcp": {
+      "destination": "mcp-shell-runner",
+      "capability": "mcp.shell_runner.invoke",
+      "upstream": "http://mcp-shell-runner:8000"
+    },
+    "/notes-sync/mcp": {
+      "destination": "mcp-notes-sync",
+      "capability": "mcp.notes_sync.invoke",
+      "upstream": "http://mcp-notes-sync:8000"
+    },
+    "/sandbox-exec/mcp": {
+      "destination": "mcp-sandbox-exec",
+      "capability": "mcp.sandbox_exec.run_test",
+      "upstream": "http://mcp-sandbox-exec:8000"
+    },
+    "/filesystem/mcp": {
+      "destination": "mcp-filesystem-v1",
+      "capability": "mcp.filesystem.v1",
+      "upstream": "http://mcp-filesystem:8000"
+    }
+  },
+  "semantic_worker": null
+}

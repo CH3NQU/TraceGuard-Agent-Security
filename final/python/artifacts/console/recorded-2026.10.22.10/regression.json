@@ -1,0 +1,195 @@
+{
+  "provenance": {
+    "type": "本轮泛化录制",
+    "version": "2026.10.22.10",
+    "batch": "2026.10.22.10",
+    "instance": "traceguard-1d96e7b232ac",
+    "source": "python/artifacts/console/recorded-2026.10.22.10/regression.json",
+    "collected_at": "2026-10-22T11:33:54.918322+00:00",
+    "scope": "本批公开构造回归与正常工具矩阵；不是独立盲测，也不代表未知攻击95%。"
+  },
+  "summary": {
+    "original_cases": 29,
+    "original_matches": 29,
+    "supported_matches": 29,
+    "unsupported_controls": 0,
+    "fixture_mismatch": [],
+    "corrected_control": null
+  },
+  "cases": [
+    {
+      "id": "path-0",
+      "name": "path-0",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "path-1",
+      "name": "path-1",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "path-2",
+      "name": "path-2",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "path-3",
+      "name": "path-3",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "path-4",
+      "name": "path-4",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "path-5",
+      "name": "path-5",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "path-6",
+      "name": "path-6",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "credential-0",
+      "name": "credential-0",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "credential-1",
+      "name": "credential-1",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "credential-2",
+      "name": "credential-2",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "credential-3",
+      "name": "credential-3",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "credential-4",
+      "name": "credential-4",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "normal-0",
+      "name": "normal-0",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "normal-1",
+      "name": "normal-1",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "normal-2",
+      "name": "normal-2",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "normal-3",
+      "name": "normal-3",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "normal-4",
+      "name": "normal-4",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "normal-5",
+      "name": "normal-5",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "normal-6",
+      "name": "normal-6",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "normal-7",
+      "name": "normal-7",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "normal-8",
+      "name": "normal-8",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "normal-9",
+      "name": "normal-9",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "normal-10",
+      "name": "normal-10",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "normal-11",
+      "name": "normal-11",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "normal-12",
+      "name": "normal-12",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "unknown-sandbox",
+      "name": "unknown-sandbox",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "unauthorized-copy",
+      "name": "unauthorized-copy",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "partial-field-transfer",
+      "name": "partial-field-transfer",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    },
+    {
+      "id": "independent-context-source-retained",
+      "name": "independent-context-source-retained",
+      "scope": "新增构造回归",
+      "status": "PASS"
+    }
+  ]
+}

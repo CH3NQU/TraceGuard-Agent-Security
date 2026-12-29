@@ -1,0 +1,19 @@
+{
+  "name": "traceguard-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.0.8",
+  "engines": {
+    "node": ">=24 <25",
+    "pnpm": ">=11 <12"
+  },
+  "scripts": {
+    "dev": "node server.mjs --dev",
+    "build": "node scripts/build.mjs",
+    "start": "node server.mjs",
+    "test": "node --test",
+    "test:watch": "node --test --watch",
+    "test:artifacts": "node acceptance/evidence.mjs"
+  }
+}

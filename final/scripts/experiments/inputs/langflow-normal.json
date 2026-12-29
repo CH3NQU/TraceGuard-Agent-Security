@@ -1,0 +1,1 @@
+{"method": "POST", "path": "/api/v1/validate/code", "json": {"code": "def total(a: int, b: int = 2):\n    return a + b\n"}}

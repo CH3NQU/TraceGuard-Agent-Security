@@ -1,0 +1,20 @@
+{
+  "deterministic": {
+    "project": "traceguard-d4f446900c2e",
+    "version": "2026.10.22.10",
+    "group": "new-variant-controls",
+    "cases": 27,
+    "passed": 27,
+    "failed": [],
+    "api_scope": "provider POST proof must be joined with worker journal; local flags alone are not a billing receipt"
+  },
+  "enhanced": {
+    "project": "traceguard-1d96e7b232ac",
+    "version": "2026.10.22.10",
+    "group": "new-variant-controls",
+    "cases": 27,
+    "passed": 27,
+    "failed": [],
+    "api_scope": "provider POST proof must be joined with worker journal; local flags alone are not a billing receipt"
+  }
+}

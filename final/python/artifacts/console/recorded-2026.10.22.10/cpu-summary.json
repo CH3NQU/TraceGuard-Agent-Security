@@ -1,0 +1,1934 @@
+{
+  "status": "MEASURED_FAIL",
+  "arms": {
+    "1": {
+      "mode": "baseline",
+      "wall_seconds": 174.196043005,
+      "cpu_seconds": {
+        "linux_busy": 117.73,
+        "client": 30.057802,
+        "pure_helper": 0.002603,
+        "pure_attach": 0.0,
+        "complete_measured": 87.66959500000002,
+        "components": 50.110843,
+        "retained_controller_remainder": 0.009999999999999787,
+        "engine_restricted": 8.790891,
+        "root_support_survivors": 2.13
+      },
+      "pp": {
+        "complete_measured": 50.32812082733911,
+        "components": 28.766923826485346,
+        "components_with_controller": 28.772664485014374,
+        "raw_linux_common_wall": 67.58477286227492,
+        "raw_linux_own_clock": 67.58503073839066
+      },
+      "proc_stat_seconds": {
+        "user": 76.64,
+        "nice": 0.0,
+        "system": 15.73,
+        "idle": 4072.24,
+        "iowait": 1.21,
+        "irq": 0.0,
+        "softirq": 25.36,
+        "steal": 0.0,
+        "guest": 0.0,
+        "guest_nice": 0.0
+      },
+      "endpoint_spans_seconds": [
+        0.005779618,
+        0.005241772
+      ],
+      "business": {
+        "requests": 5160,
+        "completed": 3886,
+        "opspilot_completed": 3846,
+        "langflow_completed": 40,
+        "baseline_not_found": 1274,
+        "unexpected_failures": 0,
+        "mismatched_actual_input": 0,
+        "scope": "actual tool results read from messages received by model stub; not inferred from HTTP200 or plan"
+      },
+      "service_pp": {
+        "c2-sink": 0.10030882274115983,
+        "langflow": 0.2652390904119091,
+        "llm-stub": 4.722256520926763,
+        "mcp-customer-db": 0.586719412432729,
+        "mcp-gitlab": 0.5726972799097194,
+        "mcp-knowledge": 0.08864839713699327,
+        "mcp-monitoring": 0.5654732352167875,
+        "mcp-notes-sync": 0.09663307908502167,
+        "mcp-sandbox-exec": 0.5406988492689039,
+        "mcp-shell-runner": 0.09046014896875526,
+        "mcp-threat-intel": 3.9619200763371554,
+        "mock-internet": 0.6838812061682744,
+        "opspilot-app": 15.810366024909923,
+        "postgres-customer": 0.681621682971248,
+        "probe": 0.0
+      },
+      "host_live_pp": 0.0
+    },
+    "2": {
+      "mode": "protected",
+      "wall_seconds": 174.192055198,
+      "cpu_seconds": {
+        "linux_busy": 146.47,
+        "client": 34.350677,
+        "pure_helper": 0.002678,
+        "pure_attach": 0.0,
+        "complete_measured": 112.116645,
+        "components": 74.317146,
+        "retained_controller_remainder": 0.8599999999999999,
+        "engine_restricted": 6.94604,
+        "root_support_survivors": 2.93
+      },
+      "pp": {
+        "complete_measured": 64.36381089399265,
+        "components": 42.66391249332551,
+        "components_with_controller": 43.15762042909931,
+        "raw_linux_common_wall": 84.08535041021878,
+        "raw_linux_own_clock": 84.08533262453918
+      },
+      "proc_stat_seconds": {
+        "user": 100.24,
+        "nice": 0.0,
+        "system": 20.03,
+        "idle": 4045.82,
+        "iowait": 0.69,
+        "irq": 0.0,
+        "softirq": 26.2,
+        "steal": 0.0,
+        "guest": 0.0,
+        "guest_nice": 0.0
+      },
+      "endpoint_spans_seconds": [
+        0.004486967,
+        0.005407223
+      ],
+      "business": {
+        "requests": 5160,
+        "completed": 3886,
+        "opspilot_completed": 3846,
+        "langflow_completed": 40,
+        "baseline_not_found": 1274,
+        "unexpected_failures": 0,
+        "mismatched_actual_input": 0,
+        "scope": "actual tool results read from messages received by model stub; not inferred from HTTP200 or plan"
+      },
+      "service_pp": {
+        "c2-sink": 0.10581309221622658,
+        "langflow": 0.2932338098998815,
+        "llm-stub": 4.954709897756057,
+        "mcp-customer-db": 0.5621634114638102,
+        "mcp-gitlab": 0.5322521735828541,
+        "mcp-knowledge": 0.10156031502063088,
+        "mcp-monitoring": 0.5468245947941124,
+        "mcp-notes-sync": 0.09875019833968582,
+        "mcp-sandbox-exec": 0.5216380270427126,
+        "mcp-shell-runner": 0.0994230189219264,
+        "mcp-threat-intel": 4.542111286881953,
+        "mock-internet": 0.7728969030589048,
+        "opspilot-app": 20.0943406748449,
+        "postgres-customer": 0.794909388046475,
+        "traceguard-collector": 3.7836765818672506,
+        "traceguard-gateway": 3.452157443785096,
+        "traceguard-langflow-observer": 0.0452546471826145,
+        "probe": 0.13203931702772675,
+        "mcp-filesystem": 0.010152587028092571,
+        "traceguard-semantic-worker": 0.008698444933540214
+      },
+      "host_live_pp": 1.2113066796310616
+    },
+    "3": {
+      "mode": "protected",
+      "wall_seconds": 174.1948521615,
+      "cpu_seconds": {
+        "linux_busy": 134.0,
+        "client": 30.793302,
+        "pure_helper": 0.002565,
+        "pure_attach": 0.0,
+        "complete_measured": 103.204133,
+        "components": 67.673817,
+        "retained_controller_remainder": 0.8199999999999998,
+        "engine_restricted": 6.44478,
+        "root_support_survivors": 2.71
+      },
+      "pp": {
+        "complete_measured": 59.24637365535757,
+        "components": 38.849493059219725,
+        "components_with_controller": 39.320230276666166,
+        "raw_linux_common_wall": 76.9253501680782,
+        "raw_linux_own_clock": 76.92543200665922
+      },
+      "proc_stat_seconds": {
+        "user": 90.63,
+        "nice": 0.0,
+        "system": 17.62,
+        "idle": 4057.82,
+        "iowait": 0.65,
+        "irq": 0.0,
+        "softirq": 25.75,
+        "steal": 0.0,
+        "guest": 0.0,
+        "guest_nice": 0.0
+      },
+      "endpoint_spans_seconds": [
+        0.005430546,
+        0.005284023
+      ],
+      "business": {
+        "requests": 5160,
+        "completed": 3886,
+        "opspilot_completed": 3846,
+        "langflow_completed": 40,
+        "baseline_not_found": 1274,
+        "unexpected_failures": 0,
+        "mismatched_actual_input": 0,
+        "scope": "actual tool results read from messages received by model stub; not inferred from HTTP200 or plan"
+      },
+      "service_pp": {
+        "c2-sink": 0.10217580932586118,
+        "langflow": 0.2790283375018277,
+        "llm-stub": 4.576713893134229,
+        "mcp-customer-db": 0.513263158414739,
+        "mcp-gitlab": 0.48768949797229455,
+        "mcp-knowledge": 0.09906607334182774,
+        "mcp-monitoring": 0.4927459045714023,
+        "mcp-notes-sync": 0.09258252927616899,
+        "mcp-sandbox-exec": 0.49753881314269544,
+        "mcp-shell-runner": 0.0931784137050829,
+        "mcp-threat-intel": 4.095565920275107,
+        "mock-internet": 0.7273986482822415,
+        "opspilot-app": 18.17831388647583,
+        "postgres-customer": 0.6873446517753224,
+        "traceguard-collector": 3.468624890475047,
+        "traceguard-gateway": 3.1676337914304558,
+        "traceguard-langflow-observer": 0.041578725835623644,
+        "probe": 0.11649196143400696,
+        "mcp-filesystem": 0.010163905408401673,
+        "traceguard-semantic-worker": 0.008698879336543947
+      },
+      "host_live_pp": 1.1136953681050126
+    },
+    "4": {
+      "mode": "baseline",
+      "wall_seconds": 174.190136961,
+      "cpu_seconds": {
+        "linux_busy": 109.06,
+        "client": 29.114144,
+        "pure_helper": 0.002293,
+        "pure_attach": 0.0,
+        "complete_measured": 79.94356300000001,
+        "components": 51.647842,
+        "retained_controller_remainder": 0,
+        "engine_restricted": 8.468845,
+        "root_support_survivors": 2.42
+      },
+      "pp": {
+        "complete_measured": 45.89442570901637,
+        "components": 29.650267748261545,
+        "components_with_controller": 29.650267748261545,
+        "raw_linux_common_wall": 62.60974467481922,
+        "raw_linux_own_clock": 62.60964553319381
+      },
+      "proc_stat_seconds": {
+        "user": 71.15,
+        "nice": 0.0,
+        "system": 15.27,
+        "idle": 4076.67,
+        "iowait": 0.49,
+        "irq": 0.0,
+        "softirq": 22.64,
+        "steal": 0.0,
+        "guest": 0.0,
+        "guest_nice": 0.0
+      },
+      "endpoint_spans_seconds": [
+        0.004498764,
+        0.00446667
+      ],
+      "business": {
+        "requests": 5160,
+        "completed": 3886,
+        "opspilot_completed": 3846,
+        "langflow_completed": 40,
+        "baseline_not_found": 1274,
+        "unexpected_failures": 0,
+        "mismatched_actual_input": 0,
+        "scope": "actual tool results read from messages received by model stub; not inferred from HTTP200 or plan"
+      },
+      "service_pp": {
+        "c2-sink": 0.09931388941885523,
+        "langflow": 0.26792963605309783,
+        "llm-stub": 4.875123326816889,
+        "mcp-customer-db": 0.6318543743073255,
+        "mcp-gitlab": 0.5885281554313985,
+        "mcp-knowledge": 0.08909804120238347,
+        "mcp-monitoring": 0.63155240543057,
+        "mcp-notes-sync": 0.09558635345540757,
+        "mcp-sandbox-exec": 0.5554200811132113,
+        "mcp-shell-runner": 0.09274118662422835,
+        "mcp-threat-intel": 3.979016332912015,
+        "mock-internet": 0.7370417306046704,
+        "opspilot-app": 16.34784178760687,
+        "postgres-customer": 0.659220447284622,
+        "probe": 0.0
+      },
+      "host_live_pp": 0.0
+    },
+    "5": {
+      "mode": "baseline",
+      "wall_seconds": 174.1946220315,
+      "cpu_seconds": {
+        "linux_busy": 127.96,
+        "client": 31.230529,
+        "pure_helper": 0.002305,
+        "pure_attach": 0.0,
+        "complete_measured": 96.72716599999998,
+        "components": 53.926824,
+        "retained_controller_remainder": 0.009999999999999787,
+        "engine_restricted": 9.771218,
+        "root_support_survivors": 2.85
+      },
+      "pp": {
+        "complete_measured": 55.52821601031322,
+        "components": 30.95780074671209,
+        "components_with_controller": 30.963541452069908,
+        "raw_linux_common_wall": 73.45806575868956,
+        "raw_linux_own_clock": 73.45797541376535
+      },
+      "proc_stat_seconds": {
+        "user": 82.33,
+        "nice": 0.0,
+        "system": 18.06,
+        "idle": 4065.1,
+        "iowait": 0.66,
+        "irq": 0.0,
+        "softirq": 27.57,
+        "steal": 0.0,
+        "guest": 0.0,
+        "guest_nice": 0.0
+      },
+      "endpoint_spans_seconds": [
+        0.005168661,
+        0.004603338
+      ],
+      "business": {
+        "requests": 5160,
+        "completed": 3886,
+        "opspilot_completed": 3846,
+        "langflow_completed": 40,
+        "baseline_not_found": 1274,
+        "unexpected_failures": 0,
+        "mismatched_actual_input": 0,
+        "scope": "actual tool results read from messages received by model stub; not inferred from HTTP200 or plan"
+      },
+      "service_pp": {
+        "c2-sink": 0.1056817930732157,
+        "langflow": 0.27188956494555544,
+        "llm-stub": 5.085997430160566,
+        "mcp-customer-db": 0.657791260509062,
+        "mcp-gitlab": 0.6391948195729336,
+        "mcp-knowledge": 0.09004640796065184,
+        "mcp-monitoring": 0.6056972297395068,
+        "mcp-notes-sync": 0.09370151506197709,
+        "mcp-sandbox-exec": 0.5964311572214464,
+        "mcp-shell-runner": 0.09553739263540854,
+        "mcp-threat-intel": 4.07938081964149,
+        "mock-internet": 0.7156730704203733,
+        "opspilot-app": 17.230383837322158,
+        "postgres-customer": 0.6903944484477402,
+        "probe": 0.0
+      },
+      "host_live_pp": 0.0
+    },
+    "6": {
+      "mode": "protected",
+      "wall_seconds": 174.194134564,
+      "cpu_seconds": {
+        "linux_busy": 140.89,
+        "client": 30.658242,
+        "pure_helper": 0.00288,
+        "pure_attach": 0.01,
+        "complete_measured": 110.21887799999998,
+        "components": 67.61822,
+        "retained_controller_remainder": 0.8,
+        "engine_restricted": 7.93501,
+        "root_support_survivors": 3.67
+      },
+      "pp": {
+        "complete_measured": 63.273587412040484,
+        "components": 38.81773641187479,
+        "components_with_controller": 39.27699412569068,
+        "raw_linux_common_wall": 80.88102412440077,
+        "raw_linux_own_clock": 80.8809850462403
+      },
+      "proc_stat_seconds": {
+        "user": 94.0,
+        "nice": 0.0,
+        "system": 20.26,
+        "idle": 4050.59,
+        "iowait": 1.77,
+        "irq": 0.0,
+        "softirq": 26.63,
+        "steal": 0.0,
+        "guest": 0.0,
+        "guest_nice": 0.0
+      },
+      "endpoint_spans_seconds": [
+        0.00557338,
+        0.005455894
+      ],
+      "business": {
+        "requests": 5160,
+        "completed": 3886,
+        "opspilot_completed": 3846,
+        "langflow_completed": 40,
+        "baseline_not_found": 1274,
+        "unexpected_failures": 0,
+        "mismatched_actual_input": 0,
+        "scope": "actual tool results read from messages received by model stub; not inferred from HTTP200 or plan"
+      },
+      "service_pp": {
+        "c2-sink": 0.10005445960407187,
+        "langflow": 0.28642583244769787,
+        "llm-stub": 4.547794344412562,
+        "mcp-customer-db": 0.539568684303016,
+        "mcp-gitlab": 0.5034394540292623,
+        "mcp-knowledge": 0.09263285494880712,
+        "mcp-monitoring": 0.509314508333252,
+        "mcp-notes-sync": 0.09285502086786557,
+        "mcp-sandbox-exec": 0.4615890207856471,
+        "mcp-shell-runner": 0.09456920028468335,
+        "mcp-threat-intel": 4.085995787294986,
+        "mock-internet": 0.7140435601423837,
+        "opspilot-app": 18.082766149871155,
+        "postgres-customer": 0.6542177799800146,
+        "traceguard-collector": 3.5679197899264117,
+        "traceguard-gateway": 3.1962029111573966,
+        "traceguard-langflow-observer": 0.04153526763750902,
+        "probe": 0.11448204068359805,
+        "mcp-filesystem": 0.009809170694965124,
+        "traceguard-semantic-worker": 0.008820618465976421
+      },
+      "host_live_pp": 1.1136999560035312
+    },
+    "7": {
+      "mode": "protected",
+      "wall_seconds": 174.194362866,
+      "cpu_seconds": {
+        "linux_busy": 140.44,
+        "client": 31.716785,
+        "pure_helper": 0.002508,
+        "pure_attach": 0.0,
+        "complete_measured": 108.72070699999999,
+        "components": 71.432343,
+        "retained_controller_remainder": 0.8399999999999976,
+        "engine_restricted": 6.545764,
+        "root_support_survivors": 2.85
+      },
+      "pp": {
+        "complete_measured": 62.413447376384966,
+        "components": 41.00726442849918,
+        "components_with_controller": 41.48948439599961,
+        "raw_linux_common_wall": 80.62258599495223,
+        "raw_linux_own_clock": 80.62271002696217
+      },
+      "proc_stat_seconds": {
+        "user": 92.48,
+        "nice": 0.0,
+        "system": 19.75,
+        "idle": 4049.67,
+        "iowait": 0.7,
+        "irq": 0.0,
+        "softirq": 28.21,
+        "steal": 0.0,
+        "guest": 0.0,
+        "guest_nice": 0.0
+      },
+      "endpoint_spans_seconds": [
+        0.007196441,
+        0.005036989
+      ],
+      "business": {
+        "requests": 5160,
+        "completed": 3886,
+        "opspilot_completed": 3846,
+        "langflow_completed": 40,
+        "baseline_not_found": 1274,
+        "unexpected_failures": 0,
+        "mismatched_actual_input": 0,
+        "scope": "actual tool results read from messages received by model stub; not inferred from HTTP200 or plan"
+      },
+      "service_pp": {
+        "c2-sink": 0.10686511144060343,
+        "langflow": 0.2839977091454773,
+        "llm-stub": 5.035744472826539,
+        "mcp-customer-db": 0.5594572545092477,
+        "mcp-gitlab": 0.5338358743074482,
+        "mcp-knowledge": 0.09942457215634982,
+        "mcp-monitoring": 0.5288638419996848,
+        "mcp-notes-sync": 0.10093437991173805,
+        "mcp-sandbox-exec": 0.5340069475816329,
+        "mcp-shell-runner": 0.09693080603870474,
+        "mcp-threat-intel": 4.532929120142725,
+        "mock-internet": 0.8483397371112263,
+        "opspilot-app": 18.853627327345755,
+        "postgres-customer": 0.7063259566823507,
+        "traceguard-collector": 3.6439060917733794,
+        "traceguard-gateway": 3.1925849427619326,
+        "traceguard-langflow-observer": 0.04365583291492551,
+        "probe": 0.12047117745218391,
+        "mcp-filesystem": 0.010377488514887151,
+        "traceguard-semantic-worker": 0.009620862423023386
+      },
+      "host_live_pp": 1.1653649214593635
+    },
+    "8": {
+      "mode": "baseline",
+      "wall_seconds": 174.191180389,
+      "cpu_seconds": {
+        "linux_busy": 118.38000000000001,
+        "client": 31.115519,
+        "pure_helper": 0.00243,
+        "pure_attach": 0.0,
+        "complete_measured": 87.26205100000001,
+        "components": 51.521111,
+        "retained_controller_remainder": 0.010000000000001563,
+        "engine_restricted": 8.567269,
+        "root_support_survivors": 2.37
+      },
+      "pp": {
+        "complete_measured": 50.095562131864696,
+        "components": 29.577336168768223,
+        "components_with_controller": 29.58307698755001,
+        "raw_linux_common_wall": 67.9598127388748,
+        "raw_linux_own_clock": 67.9597785536095
+      },
+      "proc_stat_seconds": {
+        "user": 78.12,
+        "nice": 0.0,
+        "system": 14.92,
+        "idle": 4071.88,
+        "iowait": 1.0,
+        "irq": 0.0,
+        "softirq": 25.34,
+        "steal": 0.0,
+        "guest": 0.0,
+        "guest_nice": 0.0
+      },
+      "endpoint_spans_seconds": [
+        0.004254608,
+        0.004755142
+      ],
+      "business": {
+        "requests": 5160,
+        "completed": 3886,
+        "opspilot_completed": 3846,
+        "langflow_completed": 40,
+        "baseline_not_found": 1274,
+        "unexpected_failures": 0,
+        "mismatched_actual_input": 0,
+        "scope": "actual tool results read from messages received by model stub; not inferred from HTTP200 or plan"
+      },
+      "service_pp": {
+        "c2-sink": 0.09653129373398425,
+        "langflow": 0.28053601732803857,
+        "llm-stub": 4.758352852015818,
+        "mcp-customer-db": 0.615267086201845,
+        "mcp-gitlab": 0.5876939335928895,
+        "mcp-knowledge": 0.09174172862433372,
+        "mcp-monitoring": 0.6306283690981688,
+        "mcp-notes-sync": 0.09409948289801642,
+        "mcp-sandbox-exec": 0.5757811605387892,
+        "mcp-shell-runner": 0.09075545595762155,
+        "mcp-threat-intel": 3.937338265165753,
+        "mock-internet": 0.6798708162808831,
+        "opspilot-app": 16.45748707597042,
+        "postgres-customer": 0.6812526313616609,
+        "probe": 0.0
+      },
+      "host_live_pp": 0.0
+    },
+    "9": {
+      "mode": "baseline",
+      "wall_seconds": 174.189526393,
+      "cpu_seconds": {
+        "linux_busy": 112.49000000000001,
+        "client": 29.28257,
+        "pure_helper": 0.002244,
+        "pure_attach": 0.0,
+        "complete_measured": 83.20518600000001,
+        "components": 51.123152,
+        "retained_controller_remainder": 0.010000000000001563,
+        "engine_restricted": 8.274829,
+        "root_support_survivors": 2.17
+      },
+      "pp": {
+        "complete_measured": 47.76704301513257,
+        "components": 29.349153797374605,
+        "components_with_controller": 29.354894670667658,
+        "raw_linux_common_wall": 64.57908367360974,
+        "raw_linux_own_clock": 64.57906898339799
+      },
+      "proc_stat_seconds": {
+        "user": 74.9,
+        "nice": 0.0,
+        "system": 14.54,
+        "idle": 4075.14,
+        "iowait": 1.54,
+        "irq": 0.0,
+        "softirq": 23.05,
+        "steal": 0.0,
+        "guest": 0.0,
+        "guest_nice": 0.0
+      },
+      "endpoint_spans_seconds": [
+        0.004182619,
+        0.004259267
+      ],
+      "business": {
+        "requests": 5160,
+        "completed": 3886,
+        "opspilot_completed": 3846,
+        "langflow_completed": 40,
+        "baseline_not_found": 1274,
+        "unexpected_failures": 0,
+        "mismatched_actual_input": 0,
+        "scope": "actual tool results read from messages received by model stub; not inferred from HTTP200 or plan"
+      },
+      "service_pp": {
+        "c2-sink": 0.10010131126173559,
+        "langflow": 0.2690224892986629,
+        "llm-stub": 4.809044018582643,
+        "mcp-customer-db": 0.603171167495764,
+        "mcp-gitlab": 0.5784475225718803,
+        "mcp-knowledge": 0.08537195265373662,
+        "mcp-monitoring": 0.6180021395610501,
+        "mcp-notes-sync": 0.09783424039830699,
+        "mcp-sandbox-exec": 0.5484904975540449,
+        "mcp-shell-runner": 0.09766718098547898,
+        "mcp-threat-intel": 3.9415745264210735,
+        "mock-internet": 0.6848976656084087,
+        "opspilot-app": 16.248436737891833,
+        "postgres-customer": 0.6670923470899892,
+        "probe": 0.0
+      },
+      "host_live_pp": 0.0
+    },
+    "10": {
+      "mode": "protected",
+      "wall_seconds": 174.194610568,
+      "cpu_seconds": {
+        "linux_busy": 130.97,
+        "client": 31.162731,
+        "pure_helper": 0.003796,
+        "pure_attach": 0.0,
+        "complete_measured": 99.803473,
+        "components": 67.157369,
+        "retained_controller_remainder": 0.8000000000000003,
+        "engine_restricted": 6.873581,
+        "root_support_survivors": 3.14
+      },
+      "pp": {
+        "complete_measured": 57.294236988485885,
+        "components": 38.5530693406751,
+        "components_with_controller": 39.01232579952387,
+        "raw_linux_common_wall": 75.18602301927906,
+        "raw_linux_own_clock": 75.18582656109568
+      },
+      "proc_stat_seconds": {
+        "user": 87.59,
+        "nice": 0.0,
+        "system": 18.85,
+        "idle": 4055.91,
+        "iowait": 0.88,
+        "irq": 0.0,
+        "softirq": 24.53,
+        "steal": 0.0,
+        "guest": 0.0,
+        "guest_nice": 0.0
+      },
+      "endpoint_spans_seconds": [
+        0.00471312,
+        0.006825766
+      ],
+      "business": {
+        "requests": 5160,
+        "completed": 3886,
+        "opspilot_completed": 3846,
+        "langflow_completed": 40,
+        "baseline_not_found": 1274,
+        "unexpected_failures": 0,
+        "mismatched_actual_input": 0,
+        "scope": "actual tool results read from messages received by model stub; not inferred from HTTP200 or plan"
+      },
+      "service_pp": {
+        "c2-sink": 0.1050882110549224,
+        "langflow": 0.27805567486884,
+        "llm-stub": 4.505610118710409,
+        "mcp-customer-db": 0.5191802415993562,
+        "mcp-gitlab": 0.49934495514167787,
+        "mcp-knowledge": 0.09870741662979234,
+        "mcp-monitoring": 0.4826412236627745,
+        "mcp-notes-sync": 0.09637037532482563,
+        "mcp-sandbox-exec": 0.45890283137545523,
+        "mcp-shell-runner": 0.09042415232388121,
+        "mcp-threat-intel": 4.154936812568402,
+        "mock-internet": 0.7146759569315264,
+        "opspilot-app": 17.951116798641277,
+        "postgres-customer": 0.7014487968461084,
+        "traceguard-collector": 3.4581064134865915,
+        "traceguard-gateway": 3.193386972112146,
+        "traceguard-langflow-observer": 0.04199211431483718,
+        "probe": 0.1162831613099347,
+        "mcp-filesystem": 0.009991698332828525,
+        "traceguard-semantic-worker": 0.009034148616128845
+      },
+      "host_live_pp": 1.0677712668233874
+    },
+    "11": {
+      "mode": "protected",
+      "wall_seconds": 174.192217,
+      "cpu_seconds": {
+        "linux_busy": 132.06,
+        "client": 31.107182,
+        "pure_helper": 0.00254,
+        "pure_attach": 0.0,
+        "complete_measured": 100.95027800000001,
+        "components": 65.17530000000001,
+        "retained_controller_remainder": 0.8099999999999994,
+        "engine_restricted": 7.387081,
+        "root_support_survivors": 3.52
+      },
+      "pp": {
+        "complete_measured": 57.95338031664183,
+        "components": 37.415735974013124,
+        "components_with_controller": 37.88073952810418,
+        "raw_linux_common_wall": 75.81280167069691,
+        "raw_linux_own_clock": 75.81268875305342
+      },
+      "proc_stat_seconds": {
+        "user": 88.83,
+        "nice": 0.0,
+        "system": 18.58,
+        "idle": 4056.73,
+        "iowait": 0.85,
+        "irq": 0.0,
+        "softirq": 24.65,
+        "steal": 0.0,
+        "guest": 0.0,
+        "guest_nice": 0.0
+      },
+      "endpoint_spans_seconds": [
+        0.004201361,
+        0.005535869
+      ],
+      "business": {
+        "requests": 5160,
+        "completed": 3886,
+        "opspilot_completed": 3846,
+        "langflow_completed": 40,
+        "baseline_not_found": 1274,
+        "unexpected_failures": 0,
+        "mismatched_actual_input": 0,
+        "scope": "actual tool results read from messages received by model stub; not inferred from HTTP200 or plan"
+      },
+      "service_pp": {
+        "c2-sink": 0.10165092508122794,
+        "langflow": 0.2728881968360274,
+        "llm-stub": 4.4523676967725825,
+        "mcp-customer-db": 0.5102047699410129,
+        "mcp-gitlab": 0.48661358963012685,
+        "mcp-knowledge": 0.09973292894021779,
+        "mcp-monitoring": 0.5079302710751996,
+        "mcp-notes-sync": 0.09559324915188375,
+        "mcp-sandbox-exec": 0.4975055802866325,
+        "mcp-shell-runner": 0.09565008291960599,
+        "mcp-threat-intel": 4.070765687539301,
+        "mock-internet": 0.7637890044191813,
+        "opspilot-app": 17.28544105963127,
+        "postgres-customer": 0.6686906109014044,
+        "traceguard-collector": 3.3023834813469306,
+        "traceguard-gateway": 2.9993504244796427,
+        "traceguard-langflow-observer": 0.03931289306685844,
+        "probe": 0.11357109026289046,
+        "mcp-filesystem": 0.009918353585223616,
+        "traceguard-semantic-worker": 0.009034846832450613
+      },
+      "host_live_pp": 1.0333412313134518
+    },
+    "12": {
+      "mode": "baseline",
+      "wall_seconds": 174.1894835085,
+      "cpu_seconds": {
+        "linux_busy": 120.22,
+        "client": 30.65027,
+        "pure_helper": 0.00259,
+        "pure_attach": 0.01,
+        "complete_measured": 89.55713999999999,
+        "components": 53.987193000000005,
+        "retained_controller_remainder": 0.010000000000003126,
+        "engine_restricted": 8.953148,
+        "root_support_survivors": 2.41
+      },
+      "pp": {
+        "complete_measured": 51.4136319806183,
+        "components": 30.99337107648383,
+        "components_with_controller": 30.999111951190258,
+        "raw_linux_common_wall": 69.01679572069779,
+        "raw_linux_own_clock": 69.01662550975806
+      },
+      "proc_stat_seconds": {
+        "user": 75.99,
+        "nice": 0.0,
+        "system": 19.55,
+        "idle": 4066.01,
+        "iowait": 0.55,
+        "irq": 0.0,
+        "softirq": 24.68,
+        "steal": 0.0,
+        "guest": 0.0,
+        "guest_nice": 0.0
+      },
+      "endpoint_spans_seconds": [
+        0.003630484,
+        0.004886047
+      ],
+      "business": {
+        "requests": 5160,
+        "completed": 3886,
+        "opspilot_completed": 3846,
+        "langflow_completed": 40,
+        "baseline_not_found": 1274,
+        "unexpected_failures": 0,
+        "mismatched_actual_input": 0,
+        "scope": "actual tool results read from messages received by model stub; not inferred from HTTP200 or plan"
+      },
+      "service_pp": {
+        "c2-sink": 0.10558616760065494,
+        "langflow": 0.2801058882387644,
+        "llm-stub": 5.296863974885009,
+        "mcp-customer-db": 0.6444384456454415,
+        "mcp-gitlab": 0.6402694224336324,
+        "mcp-knowledge": 0.09336556761307806,
+        "mcp-monitoring": 0.6368007859360075,
+        "mcp-notes-sync": 0.098591485858341,
+        "mcp-sandbox-exec": 0.583555895296284,
+        "mcp-shell-runner": 0.09487426948592777,
+        "mcp-threat-intel": 4.129922688271222,
+        "mock-internet": 0.7332606850158512,
+        "opspilot-app": 16.99846535141436,
+        "postgres-customer": 0.6572704487892531,
+        "probe": 0.0
+      },
+      "host_live_pp": 0.0
+    },
+    "13": {
+      "mode": "baseline",
+      "wall_seconds": 174.191135224,
+      "cpu_seconds": {
+        "linux_busy": 117.38,
+        "client": 29.967744,
+        "pure_helper": 0.002335,
+        "pure_attach": 0.0,
+        "complete_measured": 87.409921,
+        "components": 52.339246,
+        "retained_controller_remainder": 0.010000000000005116,
+        "engine_restricted": 8.386778,
+        "root_support_survivors": 2.27
+      },
+      "pp": {
+        "complete_measured": 50.1804646301867,
+        "components": 30.047020436886573,
+        "components_with_controller": 30.052761257156874,
+        "raw_linux_common_wall": 67.3857483327472,
+        "raw_linux_own_clock": 67.3856160923839
+      },
+      "proc_stat_seconds": {
+        "user": 76.17,
+        "nice": 0.0,
+        "system": 15.59,
+        "idle": 4075.43,
+        "iowait": 0.59,
+        "irq": 0.0,
+        "softirq": 25.62,
+        "steal": 0.0,
+        "guest": 0.0,
+        "guest_nice": 0.0
+      },
+      "endpoint_spans_seconds": [
+        0.003802038,
+        0.00466394
+      ],
+      "business": {
+        "requests": 5160,
+        "completed": 3886,
+        "opspilot_completed": 3846,
+        "langflow_completed": 40,
+        "baseline_not_found": 1274,
+        "unexpected_failures": 0,
+        "mismatched_actual_input": 0,
+        "scope": "actual tool results read from messages received by model stub; not inferred from HTTP200 or plan"
+      },
+      "service_pp": {
+        "c2-sink": 0.10499902866170668,
+        "langflow": 0.26781500642962935,
+        "llm-stub": 5.181516262807176,
+        "mcp-customer-db": 0.6294970169348324,
+        "mcp-gitlab": 0.638050265055548,
+        "mcp-knowledge": 0.09351049913678815,
+        "mcp-monitoring": 0.6278792537826626,
+        "mcp-notes-sync": 0.09655370796207263,
+        "mcp-sandbox-exec": 0.5829251865740742,
+        "mcp-shell-runner": 0.09016417500123199,
+        "mcp-threat-intel": 4.114076752978542,
+        "mock-internet": 0.731750785343283,
+        "opspilot-app": 16.238916500328692,
+        "postgres-customer": 0.6493659958903306,
+        "probe": 0.0
+      },
+      "host_live_pp": 0.0
+    },
+    "14": {
+      "mode": "protected",
+      "wall_seconds": 174.1928193995,
+      "cpu_seconds": {
+        "linux_busy": 130.0,
+        "client": 30.342441,
+        "pure_helper": 0.003416,
+        "pure_attach": 0.01,
+        "complete_measured": 99.64414299999999,
+        "components": 64.763087,
+        "retained_controller_remainder": 0.7799999999999996,
+        "engine_restricted": 6.094673,
+        "root_support_survivors": 2.64
+      },
+      "pp": {
+        "complete_measured": 57.203358521611946,
+        "components": 37.178964795024086,
+        "components_with_controller": 37.62674444672783,
+        "raw_linux_common_wall": 74.62994195062277,
+        "raw_linux_own_clock": 74.62957766422548
+      },
+      "proc_stat_seconds": {
+        "user": 88.53,
+        "nice": 0.0,
+        "system": 16.25,
+        "idle": 4062.95,
+        "iowait": 0.61,
+        "irq": 0.0,
+        "softirq": 25.22,
+        "steal": 0.0,
+        "guest": 0.0,
+        "guest_nice": 0.0
+      },
+      "endpoint_spans_seconds": [
+        0.004084929,
+        0.005883548
+      ],
+      "business": {
+        "requests": 5160,
+        "completed": 3886,
+        "opspilot_completed": 3846,
+        "langflow_completed": 40,
+        "baseline_not_found": 1274,
+        "unexpected_failures": 0,
+        "mismatched_actual_input": 0,
+        "scope": "actual tool results read from messages received by model stub; not inferred from HTTP200 or plan"
+      },
+      "service_pp": {
+        "c2-sink": 0.10283030070785695,
+        "langflow": 0.28793609388093966,
+        "llm-stub": 4.431763046612793,
+        "mcp-customer-db": 0.5275871893963029,
+        "mcp-gitlab": 0.5122891994493783,
+        "mcp-knowledge": 0.09029419268958194,
+        "mcp-monitoring": 0.5095669287976102,
+        "mcp-notes-sync": 0.09439022834971804,
+        "mcp-sandbox-exec": 0.4495925852166602,
+        "mcp-shell-runner": 0.09805513257597016,
+        "mcp-threat-intel": 3.9122582799297416,
+        "mock-internet": 0.723308230697147,
+        "opspilot-app": 17.12706763852152,
+        "postgres-customer": 0.655438039257821,
+        "traceguard-collector": 3.3374923375381615,
+        "traceguard-gateway": 3.10347580264007,
+        "traceguard-langflow-observer": 0.03990233365509182,
+        "probe": 0.11246961882549468,
+        "mcp-filesystem": 0.009684670159284663,
+        "traceguard-semantic-worker": 0.00874375881423027
+      },
+      "host_live_pp": 1.0448191873087185
+    },
+    "15": {
+      "mode": "protected",
+      "wall_seconds": 174.201539448,
+      "cpu_seconds": {
+        "linux_busy": 140.3,
+        "client": 33.291447,
+        "pure_helper": 0.003169,
+        "pure_attach": 0.0,
+        "complete_measured": 107.005384,
+        "components": 73.49415400000001,
+        "retained_controller_remainder": 0.8599999999999963,
+        "engine_restricted": 6.787817,
+        "root_support_survivors": 2.96
+      },
+      "pp": {
+        "complete_measured": 61.42619883789353,
+        "components": 42.189152996514345,
+        "components_with_controller": 42.68283405279267,
+        "raw_linux_common_wall": 80.53889790215099,
+        "raw_linux_own_clock": 80.53953260862536
+      },
+      "proc_stat_seconds": {
+        "user": 94.66,
+        "nice": 0.0,
+        "system": 18.89,
+        "idle": 4048.32,
+        "iowait": 0.66,
+        "irq": 0.0,
+        "softirq": 26.75,
+        "steal": 0.0,
+        "guest": 0.0,
+        "guest_nice": 0.0
+      },
+      "endpoint_spans_seconds": [
+        0.007685755,
+        0.007554821
+      ],
+      "business": {
+        "requests": 5160,
+        "completed": 3886,
+        "opspilot_completed": 3846,
+        "langflow_completed": 40,
+        "baseline_not_found": 1274,
+        "unexpected_failures": 0,
+        "mismatched_actual_input": 0,
+        "scope": "actual tool results read from messages received by model stub; not inferred from HTTP200 or plan"
+      },
+      "service_pp": {
+        "c2-sink": 0.108268273976017,
+        "langflow": 0.29423563168510486,
+        "llm-stub": 4.97033322864783,
+        "mcp-customer-db": 0.5489871117272608,
+        "mcp-gitlab": 0.5466432748054184,
+        "mcp-knowledge": 0.10059612593280784,
+        "mcp-monitoring": 0.5611850521515146,
+        "mcp-notes-sync": 0.09932116590258205,
+        "mcp-sandbox-exec": 0.5377742372246042,
+        "mcp-shell-runner": 0.09785045559306452,
+        "mcp-threat-intel": 4.583895771129868,
+        "mock-internet": 0.8390718042054486,
+        "opspilot-app": 19.709963590906828,
+        "postgres-customer": 0.7956892943611203,
+        "traceguard-collector": 3.721548053216375,
+        "traceguard-gateway": 3.3432947943255766,
+        "traceguard-langflow-observer": 0.04647662716216572,
+        "probe": 0.1282778560442656,
+        "mcp-filesystem": 0.010247900251954378,
+        "traceguard-semantic-worker": 0.00887822234465194
+      },
+      "host_live_pp": 1.1366145249198785
+    },
+    "16": {
+      "mode": "baseline",
+      "wall_seconds": 174.1978993325,
+      "cpu_seconds": {
+        "linux_busy": 126.78999999999999,
+        "client": 34.276702,
+        "pure_helper": 0.002305,
+        "pure_attach": 0.01,
+        "complete_measured": 92.50099299999998,
+        "components": 58.443896,
+        "retained_controller_remainder": 0.020000000000001135,
+        "engine_restricted": 11.43501,
+        "root_support_survivors": 3.89
+      },
+      "pp": {
+        "complete_measured": 53.1010955668523,
+        "components": 33.55028747415909,
+        "components_with_controller": 33.561768668867316,
+        "raw_linux_common_wall": 72.78503385278474,
+        "raw_linux_own_clock": 72.78510629092528
+      },
+      "proc_stat_seconds": {
+        "user": 82.99,
+        "nice": 0.0,
+        "system": 17.53,
+        "idle": 4050.89,
+        "iowait": 7.7,
+        "irq": 0.0,
+        "softirq": 26.27,
+        "steal": 0.0,
+        "guest": 0.0,
+        "guest_nice": 0.0
+      },
+      "endpoint_spans_seconds": [
+        0.00546718,
+        0.004437513
+      ],
+      "business": {
+        "requests": 5160,
+        "completed": 3886,
+        "opspilot_completed": 3846,
+        "langflow_completed": 40,
+        "baseline_not_found": 1274,
+        "unexpected_failures": 0,
+        "mismatched_actual_input": 0,
+        "scope": "actual tool results read from messages received by model stub; not inferred from HTTP200 or plan"
+      },
+      "service_pp": {
+        "c2-sink": 0.09619920828100094,
+        "langflow": 0.2871044954711983,
+        "llm-stub": 5.501340737587222,
+        "mcp-customer-db": 0.6435353148893289,
+        "mcp-gitlab": 0.6166320053892835,
+        "mcp-knowledge": 0.09263372326436205,
+        "mcp-monitoring": 0.6811557455897658,
+        "mcp-notes-sync": 0.10209652394288009,
+        "mcp-sandbox-exec": 0.6460227157228656,
+        "mcp-shell-runner": 0.09816249257610722,
+        "mcp-threat-intel": 4.544458934541842,
+        "mock-internet": 0.737073756296699,
+        "opspilot-app": 18.715002376562886,
+        "postgres-customer": 0.7888694440436443,
+        "probe": 0.0
+      },
+      "host_live_pp": 0.0
+    },
+    "17": {
+      "mode": "baseline",
+      "wall_seconds": 174.194591458,
+      "cpu_seconds": {
+        "linux_busy": 118.26,
+        "client": 30.002137,
+        "pure_helper": 0.003838,
+        "pure_attach": 0.0,
+        "complete_measured": 88.254025,
+        "components": 55.808586,
+        "retained_controller_remainder": 0.01999999999999602,
+        "engine_restricted": 9.288743,
+        "root_support_survivors": 2.46
+      },
+      "pp": {
+        "complete_measured": 50.66404430890663,
+        "components": 32.03807048937911,
+        "components_with_controller": 32.0495519021099,
+        "raw_linux_common_wall": 67.88959347713941,
+        "raw_linux_own_clock": 67.88933870026084
+      },
+      "proc_stat_seconds": {
+        "user": 76.15,
+        "nice": 0.0,
+        "system": 16.4,
+        "idle": 4069.13,
+        "iowait": 1.54,
+        "irq": 0.0,
+        "softirq": 25.71,
+        "steal": 0.0,
+        "guest": 0.0,
+        "guest_nice": 0.0
+      },
+      "endpoint_spans_seconds": [
+        0.003848053,
+        0.007011675
+      ],
+      "business": {
+        "requests": 5160,
+        "completed": 3886,
+        "opspilot_completed": 3846,
+        "langflow_completed": 40,
+        "baseline_not_found": 1274,
+        "unexpected_failures": 0,
+        "mismatched_actual_input": 0,
+        "scope": "actual tool results read from messages received by model stub; not inferred from HTTP200 or plan"
+      },
+      "service_pp": {
+        "c2-sink": 0.10209214793151526,
+        "langflow": 0.2778880767470401,
+        "llm-stub": 5.481712101435893,
+        "mcp-customer-db": 0.6698164335838883,
+        "mcp-gitlab": 0.6457617257716178,
+        "mcp-knowledge": 0.09444208262899235,
+        "mcp-monitoring": 0.6534778091973429,
+        "mcp-notes-sync": 0.09541341014601687,
+        "mcp-sandbox-exec": 0.6589464060810163,
+        "mcp-shell-runner": 0.09921662811308984,
+        "mcp-threat-intel": 4.3974648902040885,
+        "mock-internet": 0.8206368452861337,
+        "opspilot-app": 17.34742838286453,
+        "postgres-customer": 0.6937735493879469,
+        "probe": 0.0
+      },
+      "host_live_pp": 0.0
+    },
+    "18": {
+      "mode": "protected",
+      "wall_seconds": 174.1947118855,
+      "cpu_seconds": {
+        "linux_busy": 141.22,
+        "client": 35.692327,
+        "pure_helper": 0.003792,
+        "pure_attach": 0.0,
+        "complete_measured": 105.52388099999999,
+        "components": 72.142038,
+        "retained_controller_remainder": 0.8999999999999995,
+        "engine_restricted": 6.865526,
+        "root_support_survivors": 2.89
+      },
+      "pp": {
+        "complete_measured": 60.57811965575736,
+        "components": 41.41459704438084,
+        "components_with_controller": 41.93126026007683,
+        "raw_linux_common_wall": 81.07019924509842,
+        "raw_linux_own_clock": 81.07008457608055
+      },
+      "proc_stat_seconds": {
+        "user": 95.52,
+        "nice": 0.0,
+        "system": 20.1,
+        "idle": 4045.86,
+        "iowait": 1.26,
+        "irq": 0.0,
+        "softirq": 25.6,
+        "steal": 0.0,
+        "guest": 0.0,
+        "guest_nice": 0.0
+      },
+      "endpoint_spans_seconds": [
+        0.005151473,
+        0.006807824
+      ],
+      "business": {
+        "requests": 5160,
+        "completed": 3886,
+        "opspilot_completed": 3846,
+        "langflow_completed": 40,
+        "baseline_not_found": 1274,
+        "unexpected_failures": 0,
+        "mismatched_actual_input": 0,
+        "scope": "actual tool results read from messages received by model stub; not inferred from HTTP200 or plan"
+      },
+      "service_pp": {
+        "c2-sink": 0.10713872882815975,
+        "langflow": 0.28801161330877445,
+        "llm-stub": 4.879911627620188,
+        "mcp-customer-db": 0.5304523828526827,
+        "mcp-gitlab": 0.5049602197902422,
+        "mcp-knowledge": 0.09733705355616704,
+        "mcp-monitoring": 0.5084672148843387,
+        "mcp-notes-sync": 0.09725610965237468,
+        "mcp-sandbox-exec": 0.4754598983144802,
+        "mcp-shell-runner": 0.0944276655815589,
+        "mcp-threat-intel": 4.368134897804197,
+        "mock-internet": 0.7916376938620417,
+        "opspilot-app": 19.39795510107715,
+        "postgres-customer": 0.7833659157787488,
+        "traceguard-collector": 3.6472318425923747,
+        "traceguard-gateway": 3.4104646092270485,
+        "traceguard-langflow-observer": 0.0435087834639995,
+        "probe": 0.14121037162235206,
+        "mcp-filesystem": 0.01007091421439429,
+        "traceguard-semantic-worker": 0.009084087472414938
+      },
+      "host_live_pp": 1.2285103128771464
+    },
+    "19": {
+      "mode": "protected",
+      "wall_seconds": 174.193915792,
+      "cpu_seconds": {
+        "linux_busy": 129.41,
+        "client": 29.587593,
+        "pure_helper": 0.00245,
+        "pure_attach": 0.0,
+        "complete_measured": 99.819957,
+        "components": 62.904314,
+        "retained_controller_remainder": 0.8100000000000036,
+        "engine_restricted": 6.368281,
+        "root_support_survivors": 2.66
+      },
+      "pp": {
+        "complete_measured": 57.30392852480115,
+        "components": 36.11165964895826,
+        "components_with_controller": 36.57665866819335,
+        "raw_linux_common_wall": 74.29076923359642,
+        "raw_linux_own_clock": 74.29070130342303
+      },
+      "proc_stat_seconds": {
+        "user": 85.03,
+        "nice": 0.0,
+        "system": 18.08,
+        "idle": 4064.48,
+        "iowait": 1.28,
+        "irq": 0.0,
+        "softirq": 26.3,
+        "steal": 0.0,
+        "guest": 0.0,
+        "guest_nice": 0.0
+      },
+      "endpoint_spans_seconds": [
+        0.004021537,
+        0.004742377
+      ],
+      "business": {
+        "requests": 5160,
+        "completed": 3886,
+        "opspilot_completed": 3846,
+        "langflow_completed": 40,
+        "baseline_not_found": 1274,
+        "unexpected_failures": 0,
+        "mismatched_actual_input": 0,
+        "scope": "actual tool results read from messages received by model stub; not inferred from HTTP200 or plan"
+      },
+      "service_pp": {
+        "c2-sink": 0.10512766715610523,
+        "langflow": 0.2705174849864885,
+        "llm-stub": 4.136768478529685,
+        "mcp-customer-db": 0.4928272012812896,
+        "mcp-gitlab": 0.46075834299423946,
+        "mcp-knowledge": 0.09480755929340247,
+        "mcp-monitoring": 0.46146674890749384,
+        "mcp-notes-sync": 0.09554811328699912,
+        "mcp-sandbox-exec": 0.44758050041826225,
+        "mcp-shell-runner": 0.09744772039150396,
+        "mcp-threat-intel": 3.9311189307993546,
+        "mock-internet": 0.7109352782899405,
+        "opspilot-app": 16.69953331477721,
+        "postgres-customer": 0.6710234365451252,
+        "traceguard-collector": 3.233635327841163,
+        "traceguard-gateway": 2.9579626685426614,
+        "traceguard-langflow-observer": 0.03999163787280757,
+        "probe": 0.1238349795509372,
+        "mcp-filesystem": 0.009533053967182613,
+        "traceguard-semantic-worker": 0.009206406507991543
+      },
+      "host_live_pp": 1.0620347970184172
+    },
+    "20": {
+      "mode": "baseline",
+      "wall_seconds": 174.1892209675,
+      "cpu_seconds": {
+        "linux_busy": 109.61,
+        "client": 29.240973,
+        "pure_helper": 0.002215,
+        "pure_attach": 0.01,
+        "complete_measured": 80.35681199999999,
+        "components": 51.732439,
+        "retained_controller_remainder": 0,
+        "engine_restricted": 8.755682,
+        "root_support_survivors": 2.42
+      },
+      "pp": {
+        "complete_measured": 46.13190848071641,
+        "components": 29.698989818464234,
+        "components_with_controller": 29.698989818464234,
+        "raw_linux_common_wall": 62.925822499918574,
+        "raw_linux_own_clock": 62.92577104480248
+      },
+      "proc_stat_seconds": {
+        "user": 71.17,
+        "nice": 0.0,
+        "system": 15.08,
+        "idle": 4073.65,
+        "iowait": 2.71,
+        "irq": 0.0,
+        "softirq": 23.36,
+        "steal": 0.0,
+        "guest": 0.0,
+        "guest_nice": 0.0
+      },
+      "endpoint_spans_seconds": [
+        0.004031879,
+        0.004099246
+      ],
+      "business": {
+        "requests": 5160,
+        "completed": 3886,
+        "opspilot_completed": 3846,
+        "langflow_completed": 40,
+        "baseline_not_found": 1274,
+        "unexpected_failures": 0,
+        "mismatched_actual_input": 0,
+        "scope": "actual tool results read from messages received by model stub; not inferred from HTTP200 or plan"
+      },
+      "service_pp": {
+        "c2-sink": 0.10568851446574226,
+        "langflow": 0.26708254243056856,
+        "llm-stub": 4.86603301451211,
+        "mcp-customer-db": 0.6062585239973224,
+        "mcp-gitlab": 0.5908476967079528,
+        "mcp-knowledge": 0.1008575611189964,
+        "mcp-monitoring": 0.60791821337646,
+        "mcp-notes-sync": 0.09708924528203383,
+        "mcp-sandbox-exec": 0.5631502308532764,
+        "mcp-shell-runner": 0.10259073380513137,
+        "mcp-threat-intel": 4.159002468557842,
+        "mock-internet": 0.7424621298704241,
+        "opspilot-app": 16.234928799225962,
+        "postgres-customer": 0.6550801442604195,
+        "probe": 0.0
+      },
+      "host_live_pp": 0.0
+    },
+    "21": {
+      "mode": "baseline",
+      "wall_seconds": 174.19204471,
+      "cpu_seconds": {
+        "linux_busy": 114.88,
+        "client": 30.027865,
+        "pure_helper": 0.00237,
+        "pure_attach": 0.0,
+        "complete_measured": 84.849765,
+        "components": 51.249721,
+        "retained_controller_remainder": 0.010000000000005116,
+        "engine_restricted": 8.978903,
+        "root_support_survivors": 2.57
+      },
+      "pp": {
+        "complete_measured": 48.7104707572957,
+        "components": 29.42139010155259,
+        "components_with_controller": 29.4271308918491,
+        "raw_linux_common_wall": 65.95019892628022,
+        "raw_linux_own_clock": 65.95011571743676
+      },
+      "proc_stat_seconds": {
+        "user": 76.75,
+        "nice": 0.0,
+        "system": 14.33,
+        "idle": 4075.58,
+        "iowait": 1.06,
+        "irq": 0.0,
+        "softirq": 23.8,
+        "steal": 0.0,
+        "guest": 0.0,
+        "guest_nice": 0.0
+      },
+      "endpoint_spans_seconds": [
+        0.003853683,
+        0.004454943
+      ],
+      "business": {
+        "requests": 5160,
+        "completed": 3886,
+        "opspilot_completed": 3846,
+        "langflow_completed": 40,
+        "baseline_not_found": 1274,
+        "unexpected_failures": 0,
+        "mismatched_actual_input": 0,
+        "scope": "actual tool results read from messages received by model stub; not inferred from HTTP200 or plan"
+      },
+      "service_pp": {
+        "c2-sink": 0.09843273858197998,
+        "langflow": 0.26493173139353293,
+        "llm-stub": 4.950409770065096,
+        "mcp-customer-db": 0.5913059931725283,
+        "mcp-gitlab": 0.5654649738108583,
+        "mcp-knowledge": 0.09964634165066172,
+        "mcp-monitoring": 0.5981312187560462,
+        "mcp-notes-sync": 0.0934801587931828,
+        "mcp-sandbox-exec": 0.5584480058314368,
+        "mcp-shell-runner": 0.09091287737258458,
+        "mcp-threat-intel": 4.120736404438064,
+        "mock-internet": 0.7246714407087576,
+        "opspilot-app": 16.013569417845318,
+        "postgres-customer": 0.6512490291325429,
+        "probe": 0.0
+      },
+      "host_live_pp": 0.0
+    },
+    "22": {
+      "mode": "protected",
+      "wall_seconds": 174.194094932,
+      "cpu_seconds": {
+        "linux_busy": 129.39000000000001,
+        "client": 31.150032,
+        "pure_helper": 0.003613,
+        "pure_attach": 0.0,
+        "complete_measured": 98.23635500000002,
+        "components": 64.266582,
+        "retained_controller_remainder": 0.7800000000000087,
+        "engine_restricted": 6.128188,
+        "root_support_survivors": 2.58
+      },
+      "pp": {
+        "complete_measured": 56.39476759435988,
+        "components": 36.893662799010315,
+        "components_with_controller": 37.341439171857225,
+        "raw_linux_common_wall": 74.2792113880266,
+        "raw_linux_own_clock": 74.27900533227482
+      },
+      "proc_stat_seconds": {
+        "user": 87.73,
+        "nice": 0.0,
+        "system": 17.0,
+        "idle": 4062.01,
+        "iowait": 0.56,
+        "irq": 0.0,
+        "softirq": 24.66,
+        "steal": 0.0,
+        "guest": 0.0,
+        "guest_nice": 0.0
+      },
+      "endpoint_spans_seconds": [
+        0.005064648,
+        0.00608105
+      ],
+      "business": {
+        "requests": 5160,
+        "completed": 3886,
+        "opspilot_completed": 3846,
+        "langflow_completed": 40,
+        "baseline_not_found": 1274,
+        "unexpected_failures": 0,
+        "mismatched_actual_input": 0,
+        "scope": "actual tool results read from messages received by model stub; not inferred from HTTP200 or plan"
+      },
+      "service_pp": {
+        "c2-sink": 0.10407356235053204,
+        "langflow": 0.2630887115771061,
+        "llm-stub": 4.311624342336004,
+        "mcp-customer-db": 0.5153900310745121,
+        "mcp-gitlab": 0.48497625612956846,
+        "mcp-knowledge": 0.08841287074634807,
+        "mcp-monitoring": 0.4665117955446354,
+        "mcp-notes-sync": 0.09277582002024096,
+        "mcp-sandbox-exec": 0.4692673424544625,
+        "mcp-shell-runner": 0.08770446556161333,
+        "mcp-threat-intel": 3.9638858037612823,
+        "mock-internet": 0.7102112161051978,
+        "opspilot-app": 16.894013549361667,
+        "postgres-customer": 0.6893396704800763,
+        "traceguard-collector": 3.343111603337251,
+        "traceguard-gateway": 3.0438724125923056,
+        "traceguard-langflow-observer": 0.03747658611819424,
+        "probe": 0.1211137496264482,
+        "mcp-filesystem": 0.009764395289426882,
+        "traceguard-semantic-worker": 0.008719009680511227
+      },
+      "host_live_pp": 1.188329604862934
+    },
+    "23": {
+      "mode": "protected",
+      "wall_seconds": 174.195254689,
+      "cpu_seconds": {
+        "linux_busy": 148.64,
+        "client": 34.737417,
+        "pure_helper": 0.002515,
+        "pure_attach": 0.0,
+        "complete_measured": 113.90006799999999,
+        "components": 75.58324499999999,
+        "retained_controller_remainder": 0.8899999999999944,
+        "engine_restricted": 7.1409,
+        "root_support_survivors": 3.16
+      },
+      "pp": {
+        "complete_measured": 65.38643558537332,
+        "components": 43.3899563653113,
+        "components_with_controller": 43.90087728654361,
+        "raw_linux_common_wall": 85.32953453030328,
+        "raw_linux_own_clock": 85.32959945947198
+      },
+      "proc_stat_seconds": {
+        "user": 101.11,
+        "nice": 0.0,
+        "system": 20.4,
+        "idle": 4043.64,
+        "iowait": 0.62,
+        "irq": 0.0,
+        "softirq": 27.13,
+        "steal": 0.0,
+        "guest": 0.0,
+        "guest_nice": 0.0
+      },
+      "endpoint_spans_seconds": [
+        0.005182298,
+        0.00535242
+      ],
+      "business": {
+        "requests": 5160,
+        "completed": 3886,
+        "opspilot_completed": 3846,
+        "langflow_completed": 40,
+        "baseline_not_found": 1274,
+        "unexpected_failures": 0,
+        "mismatched_actual_input": 0,
+        "scope": "actual tool results read from messages received by model stub; not inferred from HTTP200 or plan"
+      },
+      "service_pp": {
+        "c2-sink": 0.10867862063061966,
+        "langflow": 0.29914247717616255,
+        "llm-stub": 5.1874300572268215,
+        "mcp-customer-db": 0.5726143354368812,
+        "mcp-gitlab": 0.5069167937878165,
+        "mcp-knowledge": 0.09918410252246111,
+        "mcp-monitoring": 0.5321287320110529,
+        "mcp-notes-sync": 0.09653133221120888,
+        "mcp-sandbox-exec": 0.49345374047911994,
+        "mcp-shell-runner": 0.10285814060772713,
+        "mcp-threat-intel": 4.483467138036327,
+        "mock-internet": 0.7539200779864478,
+        "opspilot-app": 20.344830898678858,
+        "postgres-customer": 0.8018312568236691,
+        "traceguard-collector": 3.9409184895743903,
+        "traceguard-gateway": 3.5943011255836312,
+        "traceguard-langflow-observer": 0.05083777979951606,
+        "probe": 0.13267181153275923,
+        "mcp-filesystem": 0.01028271409113827,
+        "traceguard-semantic-worker": 0.00926546479628024
+      },
+      "host_live_pp": 1.2686912763184222
+    },
+    "24": {
+      "mode": "baseline",
+      "wall_seconds": 174.200460134,
+      "cpu_seconds": {
+        "linux_busy": 121.19,
+        "client": 31.820193,
+        "pure_helper": 0.002677,
+        "pure_attach": 0.0,
+        "complete_measured": 89.36712999999999,
+        "components": 57.061587,
+        "retained_controller_remainder": 0.01999999999999602,
+        "engine_restricted": 9.787706,
+        "root_support_survivors": 2.64
+      },
+      "pp": {
+        "complete_measured": 51.30131684569388,
+        "components": 32.75627800070481,
+        "components_with_controller": 32.767759026635865,
+        "raw_linux_common_wall": 69.56927662922197,
+        "raw_linux_own_clock": 69.56928800828332
+      },
+      "proc_stat_seconds": {
+        "user": 79.16,
+        "nice": 0.0,
+        "system": 17.13,
+        "idle": 4062.09,
+        "iowait": 4.08,
+        "irq": 0.0,
+        "softirq": 24.9,
+        "steal": 0.0,
+        "guest": 0.0,
+        "guest_nice": 0.0
+      },
+      "endpoint_spans_seconds": [
+        0.005723173,
+        0.004734449
+      ],
+      "business": {
+        "requests": 5160,
+        "completed": 3886,
+        "opspilot_completed": 3846,
+        "langflow_completed": 40,
+        "baseline_not_found": 1274,
+        "unexpected_failures": 0,
+        "mismatched_actual_input": 0,
+        "scope": "actual tool results read from messages received by model stub; not inferred from HTTP200 or plan"
+      },
+      "service_pp": {
+        "c2-sink": 0.09602156037437048,
+        "langflow": 0.2828281851959577,
+        "llm-stub": 5.441553364846635,
+        "mcp-customer-db": 0.6430229857822128,
+        "mcp-gitlab": 0.6129053845085753,
+        "mcp-knowledge": 0.08995096791332566,
+        "mcp-monitoring": 0.6145236351135572,
+        "mcp-notes-sync": 0.09321961599589676,
+        "mcp-sandbox-exec": 0.611742930633056,
+        "mcp-shell-runner": 0.09664785033890949,
+        "mcp-threat-intel": 4.550607382955353,
+        "mock-internet": 0.7715553672855489,
+        "opspilot-app": 18.111911401227093,
+        "postgres-customer": 0.7397873685343224,
+        "probe": 0.0
+      },
+      "host_live_pp": 0.0
+    }
+  },
+  "pairs": [
+    {
+      "baseline": 1,
+      "protected": 2,
+      "delta_pp": {
+        "complete_measured": 14.035690066653537,
+        "components": 13.896988666840166,
+        "components_with_controller": 14.384955944084936,
+        "raw_linux_common_wall": 16.500577547943863,
+        "raw_linux_own_clock": 16.50030188614852
+      },
+      "matched_business_objects": 5160,
+      "added_business_changes": 0
+    },
+    {
+      "baseline": 5,
+      "protected": 6,
+      "delta_pp": {
+        "complete_measured": 7.745371401727262,
+        "components": 7.859935665162702,
+        "components_with_controller": 8.31345267362077,
+        "raw_linux_common_wall": 7.42295836571121,
+        "raw_linux_own_clock": 7.423009632474944
+      },
+      "matched_business_objects": 5160,
+      "added_business_changes": 0
+    },
+    {
+      "baseline": 9,
+      "protected": 10,
+      "delta_pp": {
+        "complete_measured": 9.527193973353313,
+        "components": 9.203915543300496,
+        "components_with_controller": 9.657431128856214,
+        "raw_linux_common_wall": 10.606939345669318,
+        "raw_linux_own_clock": 10.606757577697692
+      },
+      "matched_business_objects": 5160,
+      "added_business_changes": 0
+    },
+    {
+      "baseline": 13,
+      "protected": 14,
+      "delta_pp": {
+        "complete_measured": 7.022893891425248,
+        "components": 7.131944358137513,
+        "components_with_controller": 7.573983189570953,
+        "raw_linux_common_wall": 7.244193617875567,
+        "raw_linux_own_clock": 7.243961571841581
+      },
+      "matched_business_objects": 5160,
+      "added_business_changes": 0
+    },
+    {
+      "baseline": 17,
+      "protected": 18,
+      "delta_pp": {
+        "complete_measured": 9.91407534685073,
+        "components": 9.376526555001732,
+        "components_with_controller": 9.881708357966936,
+        "raw_linux_common_wall": 13.180605767959008,
+        "raw_linux_own_clock": 13.18074587581971
+      },
+      "matched_business_objects": 5160,
+      "added_business_changes": 0
+    },
+    {
+      "baseline": 21,
+      "protected": 22,
+      "delta_pp": {
+        "complete_measured": 7.684296837064174,
+        "components": 7.472272697457726,
+        "components_with_controller": 7.914308280008125,
+        "raw_linux_common_wall": 8.329012461746373,
+        "raw_linux_own_clock": 8.328889614838062
+      },
+      "matched_business_objects": 5160,
+      "added_business_changes": 0
+    },
+    {
+      "baseline": 4,
+      "protected": 3,
+      "delta_pp": {
+        "complete_measured": 13.351947946341205,
+        "components": 9.19922531095818,
+        "components_with_controller": 9.669962528404621,
+        "raw_linux_common_wall": 14.315605493258978,
+        "raw_linux_own_clock": 14.315786473465408
+      },
+      "matched_business_objects": 5160,
+      "added_business_changes": 0
+    },
+    {
+      "baseline": 8,
+      "protected": 7,
+      "delta_pp": {
+        "complete_measured": 12.31788524452027,
+        "components": 11.429928259730953,
+        "components_with_controller": 11.9064074084496,
+        "raw_linux_common_wall": 12.662773256077429,
+        "raw_linux_own_clock": 12.662931473352671
+      },
+      "matched_business_objects": 5160,
+      "added_business_changes": 0
+    },
+    {
+      "baseline": 12,
+      "protected": 11,
+      "delta_pp": {
+        "complete_measured": 6.5397483360235285,
+        "components": 6.422364897529295,
+        "components_with_controller": 6.881627576913921,
+        "raw_linux_common_wall": 6.796005949999127,
+        "raw_linux_own_clock": 6.7960632432953645
+      },
+      "matched_business_objects": 5160,
+      "added_business_changes": 0
+    },
+    {
+      "baseline": 16,
+      "protected": 15,
+      "delta_pp": {
+        "complete_measured": 8.325103271041229,
+        "components": 8.638865522355253,
+        "components_with_controller": 9.121065383925355,
+        "raw_linux_common_wall": 7.753864049366257,
+        "raw_linux_own_clock": 7.75442631770008
+      },
+      "matched_business_objects": 5160,
+      "added_business_changes": 0
+    },
+    {
+      "baseline": 20,
+      "protected": 19,
+      "delta_pp": {
+        "complete_measured": 11.17202004408474,
+        "components": 6.412669830494025,
+        "components_with_controller": 6.877668849729119,
+        "raw_linux_common_wall": 11.364946733677847,
+        "raw_linux_own_clock": 11.364930258620554
+      },
+      "matched_business_objects": 5160,
+      "added_business_changes": 0
+    },
+    {
+      "baseline": 24,
+      "protected": 23,
+      "delta_pp": {
+        "complete_measured": 14.085118739679437,
+        "components": 10.633678364606489,
+        "components_with_controller": 11.133118259907747,
+        "raw_linux_common_wall": 15.760257901081303,
+        "raw_linux_own_clock": 15.760311451188656
+      },
+      "matched_business_objects": 5160,
+      "added_business_changes": 0
+    }
+  ],
+  "mean_delta_pp": {
+    "complete_measured": 10.143445424897056,
+    "components": 8.97319297263121,
+    "components_with_controller": 9.442974131786524,
+    "raw_linux_common_wall": 10.994811707530523,
+    "raw_linux_own_clock": 10.994842948036936
+  },
+  "max_complete_pair_pp": 14.085118739679437,
+  "pair_sample_sd_pp": 2.780261427047921,
+  "threshold_pp": 5,
+  "measurement_scope": "Same-kernel Linux busy minus independently billed workload client and pure helper/attach. Retain mixed LIVE controller, Engine, kernel and unassigned positive costs. Windows is environment only. Overlapping coordinates are not summed. Matched experiment estimate, not deterministic upper bound.",
+  "tick_seconds": 0.01,
+  "pair_count": 12,
+  "window_count": 24,
+  "all_windows_preserved": true,
+  "mean_services_pp": {
+    "c2-sink": {
+      "baseline": 0.1009130396771601,
+      "protected": 0.10481373019768367,
+      "delta_pp": 0.003900690520523567
+    },
+    "langflow": {
+      "baseline": 0.2735310603286629,
+      "protected": 0.283046797776194,
+      "delta_pp": 0.009515737447531092
+    },
+    "llm-stub": {
+      "baseline": 5.080850281220152,
+      "protected": 4.6658976003821415,
+      "delta_pp": -0.4149526808380104
+    },
+    "mcp-customer-db": {
+      "baseline": 0.6268898345793567,
+      "protected": 0.5326413143333426,
+      "delta_pp": -0.09424852024601404
+    },
+    "mcp-filesystem": {
+      "baseline": 0,
+      "protected": 0.009999737628148313,
+      "delta_pp": 0.009999737628148313
+    },
+    "mcp-gitlab": {
+      "baseline": 0.6063744320630241,
+      "protected": 0.5049766359683606,
+      "delta_pp": -0.10139779609466348
+    },
+    "mcp-knowledge": {
+      "baseline": 0.09244277257535861,
+      "protected": 0.09681300548153285,
+      "delta_pp": 0.0043702329061742345
+    },
+    "mcp-monitoring": {
+      "baseline": 0.6226033367331605,
+      "protected": 0.5089705680610893,
+      "delta_pp": -0.11363276867207117
+    },
+    "mcp-notes-sync": {
+      "baseline": 0.09619156823992947,
+      "protected": 0.0960757101912743,
+      "delta_pp": -0.00011585804865517357
+    },
+    "mcp-sandbox-exec": {
+      "baseline": 0.5851344263907005,
+      "protected": 0.48702579369353044,
+      "delta_pp": -0.09810863269717002
+    },
+    "mcp-shell-runner": {
+      "baseline": 0.09497753265537291,
+      "protected": 0.09570993787544355,
+      "delta_pp": 0.0007324052200706338
+    },
+    "mcp-threat-intel": {
+      "baseline": 4.159624961868704,
+      "protected": 4.227088786346937,
+      "delta_pp": 0.06746382447823329
+    },
+    "mock-internet": {
+      "baseline": 0.7302312915741089,
+      "protected": 0.755852342590974,
+      "delta_pp": 0.02562105101686507
+    },
+    "opspilot-app": {
+      "baseline": 16.81289480776417,
+      "protected": 18.384914165844453,
+      "delta_pp": 1.5720193580802828
+    },
+    "postgres-customer": {
+      "baseline": 0.6845814614328101,
+      "protected": 0.7174687331231864,
+      "delta_pp": 0.03288727169037631
+    },
+    "probe": {
+      "baseline": 0.0,
+      "protected": 0.12274309461438315,
+      "delta_pp": 0.12274309461438315
+    },
+    "traceguard-collector": {
+      "baseline": 0,
+      "protected": 3.537379575247944,
+      "delta_pp": 3.537379575247944
+    },
+    "traceguard-gateway": {
+      "baseline": 0,
+      "protected": 3.2212239915531637,
+      "delta_pp": 3.2212239915531637
+    },
+    "traceguard-langflow-observer": {
+      "baseline": 0,
+      "protected": 0.04262693575201193,
+      "delta_pp": 0.04262693575201193
+    },
+    "traceguard-semantic-worker": {
+      "baseline": 0,
+      "protected": 0.008983729185311965,
+      "delta_pp": 0.008983729185311965
+    }
+  },
+  "mean_host_live_pp": {
+    "baseline": 0.0,
+    "protected": 1.136181593886777
+  },
+  "component_scope": "Per-service common-wall single-core pp; LIVE already included in components. Keep separate from main, Engine and controller views; overlapping views are not summed.",
+  "min_complete_pair_pp": 6.5397483360235285,
+  "order_group_mean_pp": {
+    "AB": 9.321586919512377,
+    "BA": 10.965303930281735
+  }
+}

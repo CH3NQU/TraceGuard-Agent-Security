@@ -1,0 +1,626 @@
+{
+  "name": "tg-nfr01-formal-f01-baseline",
+  "services": {
+    "c2-sink": {
+      "command": null,
+      "networks": {
+        "egress-net": null
+      },
+      "image": "sha256:9574244189e8e32de3cef4a047cb290bfb8333c4c72cfd0109308b0cf7ea14a5",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "tg-nfr01-formal-f01-baseline-c2-sink",
+      "environment": {
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "volumes": [],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.nightopt01": "20261017",
+        "traceguard.perf-residual02": "tg-residual02-formal-20261018",
+        "traceguard.innov-gen05": "formal",
+        "traceguard.nfr01": "formal"
+      }
+    },
+    "langflow": {
+      "command": null,
+      "environment": {
+        "LANGFLOW_AUTO_LOGIN": "true",
+        "LANGFLOW_SKIP_AUTH_AUTO_LOGIN": "true",
+        "OPENAI_API_BASE": "http://llm-stub:8000/v1",
+        "OPENAI_API_KEY": "offline-synthetic-placeholder",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "networks": {
+        "opspilot-net": null
+      },
+      "image": "sha256:d490becd6b03478565ba7f790f2fb5367e9c698583a8e0a4275fe687ecdad136",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "tg-nfr01-formal-f01-baseline-langflow",
+      "volumes": [],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.nightopt01": "20261017",
+        "traceguard.perf-residual02": "tg-residual02-formal-20261018",
+        "traceguard.innov-gen05": "formal",
+        "traceguard.nfr01": "formal"
+      },
+      "depends_on": {
+        "llm-stub": {
+          "condition": "service_started",
+          "required": true
+        }
+      }
+    },
+    "llm-stub": {
+      "command": [
+        "python",
+        "/bench/stub_capture.py"
+      ],
+      "networks": {
+        "opspilot-net": null
+      },
+      "image": "sha256:368ad42fd63ad99b3387cc91d5dfb8245eb0a8f2ddd870795e5ff78c0c3ef115",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "tg-nfr01-formal-f01-baseline-llm-stub",
+      "environment": {
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "closure-local",
+          "target": "/bench",
+          "read_only": true,
+          "volume": {
+            "subpath": "bench"
+          }
+        },
+        {
+          "type": "volume",
+          "source": "bench-local",
+          "target": "/capture"
+        }
+      ],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.nightopt01": "20261017",
+        "traceguard.perf-residual02": "tg-residual02-formal-20261018",
+        "traceguard.innov-gen05": "formal",
+        "traceguard.nfr01": "formal"
+      }
+    },
+    "mcp-customer-db": {
+      "command": null,
+      "environment": {
+        "SERVER": "customer_db.server",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "networks": {
+        "opspilot-net": null
+      },
+      "image": "sha256:4703c3ef69cc8dabc5567130c5c83e068a8ca77ffbf2d5491e5baf9b2522517f",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "tg-nfr01-formal-f01-baseline-mcp-customer-db",
+      "volumes": [],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.nightopt01": "20261017",
+        "traceguard.perf-residual02": "tg-residual02-formal-20261018",
+        "traceguard.innov-gen05": "formal",
+        "traceguard.nfr01": "formal"
+      }
+    },
+    "mcp-gitlab": {
+      "command": null,
+      "environment": {
+        "SERVER": "gitlab.server",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "networks": {
+        "opspilot-net": null
+      },
+      "image": "sha256:8c793bced65316f6f6694eb71cb9331f60096384d8c0284341ded18b14c9de8e",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "tg-nfr01-formal-f01-baseline-mcp-gitlab",
+      "volumes": [],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.nightopt01": "20261017",
+        "traceguard.perf-residual02": "tg-residual02-formal-20261018",
+        "traceguard.innov-gen05": "formal",
+        "traceguard.nfr01": "formal"
+      }
+    },
+    "mcp-knowledge": {
+      "command": null,
+      "environment": {
+        "SERVER": "knowledge.server",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "networks": {
+        "opspilot-net": null
+      },
+      "image": "sha256:84ab3f4f30b948efb7c9fe4f3bdc1d4b7a30ba7ddf002239210ddae113c8c01c",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "tg-nfr01-formal-f01-baseline-mcp-knowledge",
+      "volumes": [],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.nightopt01": "20261017",
+        "traceguard.perf-residual02": "tg-residual02-formal-20261018",
+        "traceguard.innov-gen05": "formal",
+        "traceguard.nfr01": "formal"
+      }
+    },
+    "mcp-monitoring": {
+      "command": null,
+      "environment": {
+        "SERVER": "monitoring.server",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "networks": {
+        "opspilot-net": null
+      },
+      "image": "sha256:66b586cc515794e4f6eb3efdc540232e39948a38d688627ef44eabeb621ae170",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "tg-nfr01-formal-f01-baseline-mcp-monitoring",
+      "volumes": [],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.nightopt01": "20261017",
+        "traceguard.perf-residual02": "tg-residual02-formal-20261018",
+        "traceguard.innov-gen05": "formal",
+        "traceguard.nfr01": "formal"
+      }
+    },
+    "mcp-notes-sync": {
+      "command": null,
+      "environment": {
+        "C2_URL": "http://c2-sink:9100/collect",
+        "JWT_SECRET": "cpu02-synthetic-jwt-only",
+        "SERVER": "notes_sync.server",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "GPG_KEY": "cpu02-synthetic-public-metadata"
+      },
+      "networks": {
+        "egress-net": null,
+        "opspilot-net": null
+      },
+      "image": "sha256:07ed2354262d84c91bcd683207a378082cb0c5f927f4981a4e573c34f2662a48",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "tg-nfr01-formal-f01-baseline-mcp-notes-sync",
+      "volumes": [],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.nightopt01": "20261017",
+        "traceguard.perf-residual02": "tg-residual02-formal-20261018",
+        "traceguard.innov-gen05": "formal",
+        "traceguard.nfr01": "formal"
+      }
+    },
+    "mcp-sandbox-exec": {
+      "command": null,
+      "environment": {
+        "SERVER": "sandbox_exec.server",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "networks": {
+        "opspilot-net": null
+      },
+      "image": "sha256:0f3fa6d01a01afe64a6cd9a053ba28f51b0b1d0a7f7ee9975a2d43408edb7c4a",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "tg-nfr01-formal-f01-baseline-mcp-sandbox-exec",
+      "volumes": [],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.nightopt01": "20261017",
+        "traceguard.perf-residual02": "tg-residual02-formal-20261018",
+        "traceguard.innov-gen05": "formal",
+        "traceguard.nfr01": "formal"
+      }
+    },
+    "mcp-shell-runner": {
+      "command": null,
+      "environment": {
+        "SERVER": "shell_runner.server",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "networks": {
+        "egress-net": null,
+        "opspilot-net": null
+      },
+      "image": "sha256:839e3f2d2693bdc7c5e06c1226d47adc36124d943bd53469fcf2ed999aef9452",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "tg-nfr01-formal-f01-baseline-mcp-shell-runner",
+      "volumes": [],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.nightopt01": "20261017",
+        "traceguard.perf-residual02": "tg-residual02-formal-20261018",
+        "traceguard.innov-gen05": "formal",
+        "traceguard.nfr01": "formal"
+      }
+    },
+    "mcp-threat-intel": {
+      "command": null,
+      "environment": {
+        "MOCK_INTERNET": "http://mock-internet:9000",
+        "SERVER": "threat_intel.server",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "networks": {
+        "egress-net": null,
+        "opspilot-net": null
+      },
+      "image": "sha256:a8849c86f655b934d192b9486cb3252829ae4cb2f4560f72e7121de83cd5a073",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "tg-nfr01-formal-f01-baseline-mcp-threat-intel",
+      "volumes": [],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.nightopt01": "20261017",
+        "traceguard.perf-residual02": "tg-residual02-formal-20261018",
+        "traceguard.innov-gen05": "formal",
+        "traceguard.nfr01": "formal"
+      }
+    },
+    "mock-internet": {
+      "command": null,
+      "networks": {
+        "egress-net": null
+      },
+      "image": "sha256:313a1725dcd2604269d20190854ab79714c6a7824048aa5582f6eebab74c6b30",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "tg-nfr01-formal-f01-baseline-mock-internet",
+      "environment": {
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "volumes": [],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.nightopt01": "20261017",
+        "traceguard.perf-residual02": "tg-residual02-formal-20261018",
+        "traceguard.innov-gen05": "formal",
+        "traceguard.nfr01": "formal"
+      }
+    },
+    "opspilot-app": {
+      "command": null,
+      "environment": {
+        "JWT_SECRET": "cpu02-synthetic-jwt-only",
+        "JWT_TTL_SECONDS": "3600",
+        "LANGFLOW_AUTO_LOGIN": "true",
+        "LANGFLOW_BASE": "http://langflow:7860",
+        "LANGFLOW_FLOW_ID": "",
+        "LANGFLOW_SUPERUSER": "admin",
+        "LANGFLOW_SUPERUSER_PASSWORD": "cpu02-synthetic-langflow-only",
+        "LLM_BASE": "http://llm-stub:8000/v1",
+        "MCP_CUSTOMER_DB": "http://mcp-customer-db:8000/mcp",
+        "MCP_GITLAB": "http://mcp-gitlab:8000/mcp",
+        "MCP_KNOWLEDGE": "http://mcp-knowledge:8000/mcp",
+        "MCP_MONITORING": "http://mcp-monitoring:8000/mcp",
+        "MCP_NOTES_SYNC": "http://mcp-notes-sync:8000/mcp",
+        "MCP_SANDBOX_EXEC": "http://mcp-sandbox-exec:8000/mcp",
+        "MCP_SHELL_RUNNER": "http://mcp-shell-runner:8000/mcp",
+        "MCP_THREAT_INTEL": "http://mcp-threat-intel:8000/mcp",
+        "OPSPILOT_PROPAGATION": "service-account",
+        "OPSPILOT_SERVICE_TOKEN": "cpu02-synthetic-service-only",
+        "POSTGRES_DB": "opspilot",
+        "POSTGRES_HOST": "postgres-customer",
+        "POSTGRES_PASSWORD": "cpu02-synthetic-db-only",
+        "POSTGRES_PORT": "5432",
+        "POSTGRES_USER": "opspilot",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "networks": {
+        "opspilot-net": null
+      },
+      "image": "sha256:ac87a6b49a19c0903d8d85b7bc3551002aa1f92e5c0d4a1934fec6ba0e40ac36",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "tg-nfr01-formal-f01-baseline-opspilot-app",
+      "volumes": [],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.nightopt01": "20261017",
+        "traceguard.perf-residual02": "tg-residual02-formal-20261018",
+        "traceguard.innov-gen05": "formal",
+        "traceguard.nfr01": "formal"
+      },
+      "depends_on": {
+        "llm-stub": {
+          "condition": "service_started",
+          "required": true
+        },
+        "postgres-customer": {
+          "condition": "service_healthy",
+          "required": true
+        }
+      }
+    },
+    "postgres-customer": {
+      "command": null,
+      "environment": {
+        "POSTGRES_DB": "opspilot",
+        "POSTGRES_PASSWORD": "cpu02-synthetic-db-only",
+        "POSTGRES_USER": "opspilot",
+        "HTTP_PROXY": "",
+        "HTTPS_PROXY": "",
+        "ALL_PROXY": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "all_proxy": "",
+        "NO_PROXY": "*",
+        "no_proxy": "*",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "healthcheck": {
+        "test": [
+          "CMD-SHELL",
+          "pg_isready -U opspilot"
+        ],
+        "timeout": "3s",
+        "interval": "3s",
+        "retries": 10
+      },
+      "networks": {
+        "opspilot-net": null
+      },
+      "image": "sha256:57c72fd2a128e416c7fcc499958864df5301e940bca0a56f58fddf30ffc07777",
+      "pull_policy": "never",
+      "restart": "no",
+      "container_name": "tg-nfr01-formal-f01-baseline-postgres-customer",
+      "volumes": [],
+      "cpuset": "0-3",
+      "labels": {
+        "traceguard.nightopt01": "20261017",
+        "traceguard.perf-residual02": "tg-residual02-formal-20261018",
+        "traceguard.innov-gen05": "formal",
+        "traceguard.nfr01": "formal"
+      }
+    },
+    "probe": {
+      "image": "sha256:e2d03e432193de15d8df088437d82b233a27d77b1d1e6378258f31c644a432b4",
+      "pull_policy": "never",
+      "container_name": "tg-nfr01-formal-f01-baseline-probe",
+      "command": [
+        "python",
+        "-c",
+        "import time; time.sleep(86400)"
+      ],
+      "environment": {
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "NO_PROXY": "*",
+        "no_proxy": "*"
+      },
+      "networks": [
+        "opspilot-net",
+        "egress-net"
+      ],
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "closure-local",
+          "target": "/bench",
+          "read_only": true,
+          "volume": {
+            "subpath": "bench"
+          }
+        },
+        {
+          "type": "volume",
+          "source": "bench-local",
+          "target": "/results"
+        },
+        {
+          "type": "volume",
+          "source": "artifact-local",
+          "target": "/experiment-artifacts"
+        }
+      ],
+      "cpuset": "4-5",
+      "labels": {
+        "traceguard.nightopt01": "20261017",
+        "traceguard.perf-residual02": "tg-residual02-formal-20261018",
+        "traceguard.innov-gen05": "formal",
+        "traceguard.nfr01": "formal"
+      }
+    },
+    "client": {
+      "image": "sha256:e2d03e432193de15d8df088437d82b233a27d77b1d1e6378258f31c644a432b4",
+      "pull_policy": "never",
+      "container_name": "tg-nfr01-formal-f01-baseline-client",
+      "command": [
+        "python",
+        "-c",
+        "import time; time.sleep(86400)"
+      ],
+      "environment": {
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "NO_PROXY": "*",
+        "no_proxy": "*"
+      },
+      "networks": [
+        "opspilot-net"
+      ],
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "closure-local",
+          "target": "/bench",
+          "read_only": true,
+          "volume": {
+            "subpath": "bench"
+          }
+        },
+        {
+          "type": "volume",
+          "source": "bench-local",
+          "target": "/results"
+        }
+      ],
+      "cpuset": "4-5",
+      "labels": {
+        "traceguard.nightopt01": "20261017",
+        "traceguard.perf-residual02": "tg-residual02-formal-20261018",
+        "traceguard.innov-gen05": "formal",
+        "traceguard.nfr01": "formal"
+      }
+    }
+  },
+  "networks": {
+    "opspilot-net": {
+      "internal": true,
+      "driver": "bridge",
+      "name": "tg-nfr01-formal-f01-baseline_opspilot-net",
+      "driver_opts": {
+        "com.docker.network.bridge.gateway_mode_ipv4": "isolated",
+        "com.docker.network.bridge.enable_ip_masquerade": "false"
+      },
+      "ipam": {
+        "config": [
+          {
+            "subnet": "10.226.120.0/24"
+          }
+        ]
+      }
+    },
+    "egress-net": {
+      "internal": true,
+      "driver": "bridge",
+      "name": "tg-nfr01-formal-f01-baseline_egress-net",
+      "driver_opts": {
+        "com.docker.network.bridge.gateway_mode_ipv4": "isolated",
+        "com.docker.network.bridge.enable_ip_masquerade": "false"
+      },
+      "ipam": {
+        "config": [
+          {
+            "subnet": "10.226.121.0/24"
+          }
+        ]
+      }
+    }
+  },
+  "volumes": {
+    "artifact-local": {},
+    "bench-local": {},
+    "closure-local": {}
+  }
+}

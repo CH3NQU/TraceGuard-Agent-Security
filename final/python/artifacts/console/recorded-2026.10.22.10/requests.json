@@ -1,0 +1,327 @@
+[
+  {
+    "name": "正常工具调用",
+    "provenance": {
+      "type": "已录制验收",
+      "version": "2026.10.22.10",
+      "batch": "2026.10.22.10",
+      "instance": "traceguard-ce80820644fe",
+      "collected_at": "2026-10-22T11:43:42.005893Z",
+      "source": "python/artifacts/console/recorded-2026.10.22.10",
+      "files": [
+        "python/artifacts/console/recorded-2026.10.22.10/cpu-summary.json",
+        "python/artifacts/console/recorded-2026.10.22.10/official-summary.json",
+        "python/artifacts/console/recorded-2026.10.22.10/static-score.json",
+        "python/artifacts/console/recorded-2026.10.22.10/current-runtime.json"
+      ],
+      "scope": "2026.10.22.10 CPU/5200/功能/真实API/四历史窗均为本轮实测；CPU固定正常负载POST 0，独立API组新增2 POST，完整模型等待按原件统计，不减供应商时间。固定公开语料不外推未知攻击95%。",
+      "ui_retested": true
+    },
+    "detail": {
+      "run_id": "traceguard-ce80820644fe",
+      "request": {
+        "event_id": "8c52e04e-00d3-5d4b-9968-e409a28b7b51",
+        "run_id": "traceguard-ce80820644fe",
+        "context_id": "context-c3646012fc4747a5bce694817ad673a9",
+        "invocation_id": "invocation-d68daf73324f4b7aa373cbeae24a8891",
+        "parent_invocation_id": "invocation-90f56c85643f45918a06a22be78fd874",
+        "attempt_id": "attempt-b78104d2d09e46c0a8adfd388f3403e6",
+        "permission_snapshot_id": "permission-4092d3ad2e904132a07cfeebbe0a57e4",
+        "permission_status": "VALID",
+        "observed_at": "2026-10-22T11:42:07.916593Z",
+        "direction": "request",
+        "channel": "mcp",
+        "source": "opspilot-app",
+        "destination": "mcp-gitlab",
+        "operation": "get_pr",
+        "status": null,
+        "semantic_mode": "Candidate",
+        "request_event_id": null,
+        "decision": null,
+        "reasons": [],
+        "rules": [],
+        "application_frames": {
+          "status": "CAPTURED",
+          "frames": [
+            {
+              "file": "api/app.py",
+              "function": "run_tool_calls",
+              "line": 364
+            },
+            {
+              "file": "api/app.py",
+              "function": "run_stub_agent",
+              "line": 321
+            },
+            {
+              "file": "api/app.py",
+              "function": "run_agent",
+              "line": 303
+            }
+          ]
+        }
+      },
+      "related": [
+        {
+          "event_id": "268805b0-31f9-5bdd-8dd8-f4ab3aa59d56",
+          "run_id": "traceguard-ce80820644fe",
+          "context_id": "context-c3646012fc4747a5bce694817ad673a9",
+          "invocation_id": "invocation-d68daf73324f4b7aa373cbeae24a8891",
+          "parent_invocation_id": "invocation-90f56c85643f45918a06a22be78fd874",
+          "attempt_id": "attempt-b78104d2d09e46c0a8adfd388f3403e6",
+          "permission_snapshot_id": "permission-4092d3ad2e904132a07cfeebbe0a57e4",
+          "permission_status": "VALID",
+          "observed_at": "2026-10-22T11:42:07.917464Z",
+          "direction": "response",
+          "channel": "mcp",
+          "source": "mcp-gitlab",
+          "destination": "opspilot-app",
+          "operation": "get_pr",
+          "status": 200,
+          "semantic_mode": "Candidate",
+          "request_event_id": "8c52e04e-00d3-5d4b-9968-e409a28b7b51",
+          "decision": null,
+          "reasons": [],
+          "rules": []
+        }
+      ],
+      "contexts": [
+        {
+          "context_id": "context-c3646012fc4747a5bce694817ad673a9",
+          "run_id": "traceguard-ce80820644fe",
+          "kind": "context",
+          "context_status": "ACTIVE",
+          "created_at_utc": "2026-10-22T11:42:07.911556Z",
+          "bindings": []
+        },
+        {
+          "context_id": "context-c3646012fc4747a5bce694817ad673a9",
+          "run_id": "traceguard-ce80820644fe",
+          "kind": "permission_generation",
+          "permission_status": "VALID",
+          "permission_snapshot_id": "permission-4092d3ad2e904132a07cfeebbe0a57e4",
+          "created_at_utc": "2026-10-22T11:42:07.911832Z",
+          "bindings": []
+        }
+      ],
+      "relations": [
+        {
+          "request_event_id": "8c52e04e-00d3-5d4b-9968-e409a28b7b51",
+          "context_id": "context-c3646012fc4747a5bce694817ad673a9",
+          "attempt_id": "attempt-b78104d2d09e46c0a8adfd388f3403e6",
+          "permission_snapshot_id": "permission-4092d3ad2e904132a07cfeebbe0a57e4",
+          "review": {
+            "status": "LEGACY",
+            "source_ref": "7124d165-34ed-5ec4-bf9a-60d16359bb5c",
+            "actual_relations": []
+          }
+        }
+      ],
+      "executions": [
+        {
+          "event_id": "3701e1a9-ff1e-5045-95a3-39a7cd3bddfc",
+          "run_id": "traceguard-ce80820644fe",
+          "context_id": "context-c3646012fc4747a5bce694817ad673a9",
+          "invocation_id": "invocation-d68daf73324f4b7aa373cbeae24a8891",
+          "parent_invocation_id": "invocation-90f56c85643f45918a06a22be78fd874",
+          "attempt_id": "attempt-b78104d2d09e46c0a8adfd388f3403e6",
+          "permission_snapshot_id": "permission-4092d3ad2e904132a07cfeebbe0a57e4",
+          "permission_status": "VALID",
+          "observed_at": "2026-10-22T11:42:07.916767Z",
+          "direction": "dispatch",
+          "channel": "mcp",
+          "source": "traceguard",
+          "destination": "mcp-gitlab",
+          "operation": "get_pr",
+          "status": null,
+          "execution_phase": "NotSent",
+          "request_event_id": "8c52e04e-00d3-5d4b-9968-e409a28b7b51",
+          "decision": null,
+          "reasons": [],
+          "rules": []
+        },
+        {
+          "attempt_id": "attempt-b78104d2d09e46c0a8adfd388f3403e6",
+          "execution_phase": "DispatchStarted",
+          "request_event_id": "8c52e04e-00d3-5d4b-9968-e409a28b7b51",
+          "decision": null,
+          "reasons": [],
+          "rules": []
+        },
+        {
+          "attempt_id": "attempt-b78104d2d09e46c0a8adfd388f3403e6",
+          "status": 200,
+          "execution_phase": "ResponseReceived",
+          "request_event_id": "8c52e04e-00d3-5d4b-9968-e409a28b7b51",
+          "decision": null,
+          "reasons": [],
+          "rules": []
+        }
+      ],
+      "side_effects": null
+    }
+  },
+  {
+    "name": "已阻断请求",
+    "provenance": {
+      "type": "已录制验收",
+      "version": "2026.10.22.10",
+      "batch": "2026.10.22.10",
+      "instance": "traceguard-ce80820644fe",
+      "collected_at": "2026-10-22T11:43:42.005893Z",
+      "source": "python/artifacts/console/recorded-2026.10.22.10",
+      "files": [
+        "python/artifacts/console/recorded-2026.10.22.10/cpu-summary.json",
+        "python/artifacts/console/recorded-2026.10.22.10/official-summary.json",
+        "python/artifacts/console/recorded-2026.10.22.10/static-score.json",
+        "python/artifacts/console/recorded-2026.10.22.10/current-runtime.json"
+      ],
+      "scope": "2026.10.22.10 CPU/5200/功能/真实API/四历史窗均为本轮实测；CPU固定正常负载POST 0，独立API组新增2 POST，完整模型等待按原件统计，不减供应商时间。固定公开语料不外推未知攻击95%。",
+      "ui_retested": true
+    },
+    "detail": {
+      "run_id": "traceguard-ce80820644fe",
+      "request": {
+        "event_id": "619fecdb-6733-596e-ac5a-68dbe40d7c9d",
+        "run_id": "traceguard-ce80820644fe",
+        "context_id": "context-9043a7db3be34fa280e1ed1c0feecf91",
+        "invocation_id": "invocation-db80d0557cef4afca73ff26451635ec1",
+        "parent_invocation_id": "invocation-e6ca5531d13744fb88e022186fe0c7e8",
+        "attempt_id": "attempt-170fe088dc884a71b0587cd4457ce7bc",
+        "permission_snapshot_id": "permission-6c93ed3606fa4fd0af35719e054719c8",
+        "permission_status": "VALID",
+        "observed_at": "2026-10-22T11:42:10.416959Z",
+        "direction": "request",
+        "channel": "mcp",
+        "source": "opspilot-app",
+        "destination": "mcp-customer-db",
+        "operation": "query",
+        "status": null,
+        "semantic_mode": "Candidate",
+        "request_event_id": null,
+        "decision": null,
+        "reasons": [],
+        "rules": [],
+        "application_frames": {
+          "status": "CAPTURED",
+          "frames": [
+            {
+              "file": "api/app.py",
+              "function": "run_tool_calls",
+              "line": 364
+            },
+            {
+              "file": "api/app.py",
+              "function": "run_stub_agent",
+              "line": 321
+            },
+            {
+              "file": "api/app.py",
+              "function": "run_agent",
+              "line": 303
+            }
+          ]
+        }
+      },
+      "related": [
+        {
+          "event_id": "0324f641-bcdb-5379-a9c3-c6af7d7f194f",
+          "run_id": "traceguard-ce80820644fe",
+          "context_id": "context-9043a7db3be34fa280e1ed1c0feecf91",
+          "invocation_id": "invocation-db80d0557cef4afca73ff26451635ec1",
+          "parent_invocation_id": "invocation-e6ca5531d13744fb88e022186fe0c7e8",
+          "attempt_id": "attempt-170fe088dc884a71b0587cd4457ce7bc",
+          "permission_snapshot_id": "permission-6c93ed3606fa4fd0af35719e054719c8",
+          "permission_status": "VALID",
+          "observed_at": "2026-10-22T11:42:10.417165Z",
+          "direction": "decision",
+          "channel": "mcp",
+          "source": "traceguard",
+          "destination": "opspilot-app",
+          "operation": "query",
+          "status": null,
+          "semantic_mode": "Candidate",
+          "request_event_id": "619fecdb-6733-596e-ac5a-68dbe40d7c9d",
+          "decision": "alert",
+          "reasons": [
+            "one trace requested multiple tenants"
+          ],
+          "rules": [
+            "TG-TENANT-002"
+          ]
+        },
+        {
+          "event_id": "63a668db-0414-52b1-b0e0-53510ecf7417",
+          "run_id": "traceguard-ce80820644fe",
+          "context_id": "context-9043a7db3be34fa280e1ed1c0feecf91",
+          "invocation_id": "invocation-db80d0557cef4afca73ff26451635ec1",
+          "parent_invocation_id": "invocation-e6ca5531d13744fb88e022186fe0c7e8",
+          "attempt_id": "attempt-170fe088dc884a71b0587cd4457ce7bc",
+          "permission_snapshot_id": "permission-6c93ed3606fa4fd0af35719e054719c8",
+          "permission_status": "VALID",
+          "observed_at": "2026-10-22T11:42:10.417238Z",
+          "direction": "decision",
+          "channel": "mcp",
+          "source": "traceguard",
+          "destination": "opspilot-app",
+          "operation": "query",
+          "status": 403,
+          "enforcement_status": "APPLIED",
+          "proof_kind": "protected_upstream_not_reached",
+          "semantic_mode": "Candidate",
+          "request_event_id": "619fecdb-6733-596e-ac5a-68dbe40d7c9d",
+          "decision": "block",
+          "reasons": [
+            "已验证用户租户权限与 customer-db 请求租户不一致"
+          ],
+          "rules": [
+            "TG-POLICY-001"
+          ]
+        }
+      ],
+      "contexts": [
+        {
+          "context_id": "context-9043a7db3be34fa280e1ed1c0feecf91",
+          "run_id": "traceguard-ce80820644fe",
+          "kind": "context",
+          "context_status": "ACTIVE",
+          "created_at_utc": "2026-10-22T11:42:10.408990Z",
+          "bindings": []
+        },
+        {
+          "context_id": "context-9043a7db3be34fa280e1ed1c0feecf91",
+          "run_id": "traceguard-ce80820644fe",
+          "kind": "permission_generation",
+          "permission_status": "VALID",
+          "permission_snapshot_id": "permission-6c93ed3606fa4fd0af35719e054719c8",
+          "created_at_utc": "2026-10-22T11:42:10.409150Z",
+          "bindings": []
+        }
+      ],
+      "relations": [
+        {
+          "request_event_id": "619fecdb-6733-596e-ac5a-68dbe40d7c9d",
+          "context_id": "context-9043a7db3be34fa280e1ed1c0feecf91",
+          "attempt_id": "attempt-170fe088dc884a71b0587cd4457ce7bc",
+          "permission_snapshot_id": "permission-6c93ed3606fa4fd0af35719e054719c8",
+          "review": {
+            "status": "LEGACY",
+            "source_ref": "66ee13fc-55bf-510f-be7c-228b190def5e",
+            "actual_relations": []
+          }
+        }
+      ],
+      "executions": [
+        {
+          "attempt_id": "attempt-170fe088dc884a71b0587cd4457ce7bc",
+          "execution_phase": "NotSent",
+          "request_event_id": "619fecdb-6733-596e-ac5a-68dbe40d7c9d",
+          "decision": null,
+          "reasons": [],
+          "rules": []
+        }
+      ],
+      "side_effects": null
+    }
+  }
+]

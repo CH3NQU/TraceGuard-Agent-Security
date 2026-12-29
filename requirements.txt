@@ -1,0 +1,4 @@
+# TraceGuard final Python modules. CPython 3.12.x only.
+# Host CLI and the offline smoke checks use the Python standard library.
+# Install with: python -m pip install --require-hashes -r requirements.txt
+-r final/python/requirements.txt
